@@ -1,0 +1,4291 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "commonlands",
+  "sourceRevision": "821687341a5e6753d41f9723d0aef418",
+  "sourceSha256": "7b6a767e7e13a496002d25441cd97b21fd054513a09db5b69490433f7588ecff",
+  "title": "Свободные земли",
+  "note": "Художественная геометрия: P95 3,47; проверить ориентиры и 18 отсутствующих ID.",
+  "pointCount": 428,
+  "points": [
+    {
+      "id": "o1032:0",
+      "uid": "29244",
+      "title": "Тифф Сквиланкл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2324.4171779141107,
+      "y": 308.14115458111235
+    },
+    {
+      "id": "o1032:1",
+      "uid": "29056",
+      "title": "Тифф Сквиланкл Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2325.673619631902,
+      "y": 306.9211671527709
+    },
+    {
+      "id": "o1032:2",
+      "uid": "28915",
+      "title": "Тифф Сквиланкл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2325.7992638036812,
+      "y": 307.6003354118476
+    },
+    {
+      "id": "o1033:1",
+      "uid": "30795",
+      "title": "Инженер Клааска",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2062.1098404907975,
+      "y": 252.71347832646077
+    },
+    {
+      "id": "o1034:0",
+      "uid": "29183",
+      "title": "Обозревательница Менак Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1981.32063803681,
+      "y": 259.6435100070402
+    },
+    {
+      "id": "o1035:0",
+      "uid": "25883",
+      "title": "Лагерь Дервишей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2237.722699386503,
+      "y": 449.00568238962086
+    },
+    {
+      "id": "o1035:1",
+      "uid": "29089",
+      "title": "Портвейн 999-летней выдержки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2237.722699386503,
+      "y": 449.00568238962086
+    },
+    {
+      "id": "o1036:0",
+      "uid": "32023",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2053.0430573535205,
+      "y": 1131.5991129676308
+    },
+    {
+      "id": "o1037:0",
+      "uid": "32022",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2053.0430573535205,
+      "y": 1137.0923125451438
+    },
+    {
+      "id": "o1038:0",
+      "uid": "1089",
+      "title": "Кладбищенские Равнины",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2058.5471942365057,
+      "y": 1417.2454909982953
+    },
+    {
+      "id": "o1039:0",
+      "uid": "28169",
+      "title": "Наследник Призывателей Врат",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2064.0513311194914,
+      "y": 845.952734936967
+    },
+    {
+      "id": "o1040:0",
+      "uid": "24315",
+      "title": "Колесо Ваники",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2322.745764619801,
+      "y": 1384.2862935332187
+    },
+    {
+      "id": "o1041:0",
+      "uid": "32019",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2075.059604885462,
+      "y": 1005.2555226848373
+    },
+    {
+      "id": "o1042:0",
+      "uid": "32021",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2091.5720155344175,
+      "y": 1213.9971066303224
+    },
+    {
+      "id": "o1043:0",
+      "uid": "19917",
+      "title": "Квест - Разъеденный ключ - Магическая руда",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2097.076152417403,
+      "y": 2120.37503691993
+    },
+    {
+      "id": "o1044:0",
+      "uid": "32020",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2113.5885630663593,
+      "y": 1142.5855121226566
+    },
+    {
+      "id": "o1045:0",
+      "uid": "29077",
+      "title": "Лукреция Домна",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1893.423087746947,
+      "y": 1087.653516347529
+    },
+    {
+      "id": "o1046:0",
+      "uid": "32015",
+      "title": "Тексианские бочки с водой",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 357.7688973940452,
+      "y": 1153.571911277682
+    },
+    {
+      "id": "o1047:0",
+      "uid": "32016",
+      "title": "Тексианские бочки с водой",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 352.26476051106,
+      "y": 1153.571911277682
+    },
+    {
+      "id": "o1048:0",
+      "uid": "1070",
+      "title": "Песчаный Лабиринт",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 346.76062362807454,
+      "y": 1032.7215205724012
+    },
+    {
+      "id": "o1049:0",
+      "uid": "1090",
+      "title": "Кладбище Просвещения Необходимо для квестов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1865.9024033320202,
+      "y": 1065.6807180374778
+    },
+    {
+      "id": "o1050:0",
+      "uid": "32014",
+      "title": "Тексианские бочки с водой",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 280.7109810322509,
+      "y": 1093.1467159250417
+    },
+    {
+      "id": "o1051:0",
+      "uid": "1073",
+      "title": "Капитанская палуба",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 258.6944335003095,
+      "y": 1719.3714677614976
+    },
+    {
+      "id": "o1052:0",
+      "uid": "27472",
+      "title": "Черные врата",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 170.6282433725445,
+      "y": 867.9255332470178
+    },
+    {
+      "id": "o1053:0",
+      "uid": "17536",
+      "title": "Квест - Прерванная встреча - орки и дервиши встречаются в 8PM",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1849.3899926830645,
+      "y": 455.9355649335601
+    },
+    {
+      "id": "o1054:0",
+      "uid": "29074",
+      "title": "Каменные жуки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1838.3817189170934,
+      "y": 1400.7658922657567
+    },
+    {
+      "id": "o1055:0",
+      "uid": "24025",
+      "title": "Квест - Прерванная встреча - Старый мавзолей, место встречи орков и дервишей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1832.8775820341082,
+      "y": 455.9355649335601
+    },
+    {
+      "id": "o1056:0",
+      "uid": "19919",
+      "title": "Квест - Разъеденный ключ - Магическая руда.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1832.8775820341082,
+      "y": 2136.854635652468
+    },
+    {
+      "id": "o1057:0",
+      "uid": "16210",
+      "title": "Стена Тароса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1832.8775820341082,
+      "y": 521.8539598637133
+    },
+    {
+      "id": "o1058:0",
+      "uid": "1088",
+      "title": "Забытый Для наследия",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1821.8693082681375,
+      "y": 1702.8918690289593
+    },
+    {
+      "id": "o1059:0",
+      "uid": "30283",
+      "title": "Камни Забытого для задания Воздвижение алтаря Доблести (Божество Митаниэль Марр - первое задание)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1816.3651713851523,
+      "y": 1691.905469873934
+    },
+    {
+      "id": "o1060:0",
+      "uid": "29294",
+      "title": "Забытая статуя",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1810.861034502167,
+      "y": 1691.905469873934
+    },
+    {
+      "id": "o1061:0",
+      "uid": "32024",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2009.0099622896385,
+      "y": 1038.2147201499138
+    },
+    {
+      "id": "o1062:0",
+      "uid": "1093",
+      "title": "Дорога Мертвеца.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1777.8362132042553,
+      "y": 955.8167264872222
+    },
+    {
+      "id": "o1063:0",
+      "uid": "1094",
+      "title": "Переулок Шива.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1772.3320763212698,
+      "y": 878.9119324020435
+    },
+    {
+      "id": "o1064:0",
+      "uid": "28662",
+      "title": "Стена Тароса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1739.307255023358,
+      "y": 741.5819429642243
+    },
+    {
+      "id": "o1065:0",
+      "uid": "19920",
+      "title": "Магическая руда - Квест - Разъеденный ключ.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1667.7534755445488,
+      "y": 2197.2798310051085
+    },
+    {
+      "id": "o1066:0",
+      "uid": "32025",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1998.0016885236676,
+      "y": 1016.2419218398629
+    },
+    {
+      "id": "o1067:0",
+      "uid": "28433",
+      "title": "Чистая вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1656.7452017785786,
+      "y": 1516.123083393525
+    },
+    {
+      "id": "o1068:0",
+      "uid": "31476",
+      "title": "Чистая вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1618.2162435976811,
+      "y": 1664.4394719863699
+    },
+    {
+      "id": "o1069:0",
+      "uid": "28460",
+      "title": "Северо-восточный волшебный страж - Необходимо починить",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1607.2079698317104,
+      "y": 1593.0278774787039
+    },
+    {
+      "id": "o1070:0",
+      "uid": "28461",
+      "title": "Восточный волшебный страж - Необходимо починить. для задание Сломанное снаряжение.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1590.6955591827546,
+      "y": 1768.8102639591123
+    },
+    {
+      "id": "o1071:0",
+      "uid": "28462",
+      "title": "Юго-восточный волшебный страж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1590.6955591827546,
+      "y": 1845.7150580442915
+    },
+    {
+      "id": "o1072:0",
+      "uid": "17870",
+      "title": "Wasp Mound",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1986.9934147576967,
+      "y": 1323.8610981805782
+    },
+    {
+      "id": "o1073:0",
+      "uid": "32010",
+      "title": "Грязная вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1557.6707378848428,
+      "y": 851.4459345144796
+    },
+    {
+      "id": "o1074:0",
+      "uid": "1082",
+      "title": "Руины Вал'Марра",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1535.6541903529014,
+      "y": 1779.796663114138
+    },
+    {
+      "id": "o1075:0",
+      "uid": "28052",
+      "title": "Связующая нить - 1",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1524.645916586931,
+      "y": 895.3915311345819
+    },
+    {
+      "id": "o1076:0",
+      "uid": "25715",
+      "title": "Water Flask Update",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1519.1417797039455,
+      "y": 878.9119324020435
+    },
+    {
+      "id": "o1077:0",
+      "uid": "32009",
+      "title": "Грязная вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1447.5880002251363,
+      "y": 961.3099260647351
+    },
+    {
+      "id": "o1078:0",
+      "uid": "16543",
+      "title": "Норрат-экспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1376.0342207463277,
+      "y": 2312.637022132877
+    },
+    {
+      "id": "o1079:0",
+      "uid": "31981",
+      "title": "каменная змея",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1365.025946980357,
+      "y": 1439.2182893083464
+    },
+    {
+      "id": "o1080:0",
+      "uid": "1096",
+      "title": "Озеро Прайда",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1359.5218100973718,
+      "y": 867.9255332470178
+    },
+    {
+      "id": "o1081:0",
+      "uid": "32011",
+      "title": "Грязная вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1359.5218100973718,
+      "y": 670.170348456558
+    },
+    {
+      "id": "o1082:0",
+      "uid": "19824",
+      "title": "Башня Вал'Марра",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1337.5052625654307,
+      "y": 1615.000675788755
+    },
+    {
+      "id": "o1083:0",
+      "uid": "28463",
+      "title": "Юго-западный волшебный страж - нужно починить",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1332.0011256824453,
+      "y": 1834.7286588892657
+    },
+    {
+      "id": "o1084:0",
+      "uid": "1079",
+      "title": "Забытая Долина",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1304.4804412675185,
+      "y": 1746.8374656490614
+    },
+    {
+      "id": "o1085:0",
+      "uid": "28407",
+      "title": "Северо-западный волшебный страж - нужно починить - для задания Сломанное снаряжение.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1293.4721675015483,
+      "y": 1576.5482787461654
+    },
+    {
+      "id": "o1086:0",
+      "uid": "28459",
+      "title": "Западный волшебный страж - нужно починить - для задания Сломанное снаряжение.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1287.9680306185626,
+      "y": 1735.8510664940356
+    },
+    {
+      "id": "o1087:0",
+      "uid": "32008",
+      "title": "Грязная вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1254.9432093206506,
+      "y": 791.0207391618393
+    },
+    {
+      "id": "o1088:0",
+      "uid": "20214",
+      "title": "Посох друида (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1183.3894298418418,
+      "y": 1235.9699049403737
+    },
+    {
+      "id": "o1089:0",
+      "uid": "28053",
+      "title": "Связующая нить - 2",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1073.3066921821355,
+      "y": 631.7179514139686
+    },
+    {
+      "id": "o1090:0",
+      "uid": "31591",
+      "title": "Дары земли",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1073.3066921821355,
+      "y": 659.1839493015325
+    },
+    {
+      "id": "o1091:0",
+      "uid": "16544",
+      "title": "Норрат-экспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1067.80255529915,
+      "y": 631.7179514139686
+    },
+    {
+      "id": "o1092:0",
+      "uid": "31590",
+      "title": "Дары земли",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1062.2984184161648,
+      "y": 620.7315522589431
+    },
+    {
+      "id": "o1093:0",
+      "uid": "19918",
+      "title": "Магическая руда - Квест - Разъеденный ключ",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1920.9437721618733,
+      "y": 2131.3614360749557
+    },
+    {
+      "id": "o1094:0",
+      "uid": "20000",
+      "title": "Заржавевшие механизмы (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 880.6619012776497,
+      "y": 725.1023442316857
+    },
+    {
+      "id": "o1095:0",
+      "uid": "19999",
+      "title": "старое надгробие",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 875.1577643946642,
+      "y": 730.5955438091986
+    },
+    {
+      "id": "o1096:0",
+      "uid": "32026",
+      "title": "Ядовитые грибы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1915.439635278888,
+      "y": 939.337127754684
+    },
+    {
+      "id": "o1097:0",
+      "uid": "1086",
+      "title": "Зарытый камень.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1915.439635278888,
+      "y": 2268.6914255127745
+    },
+    {
+      "id": "o1098:0",
+      "uid": "19655",
+      "title": "Обновление задания Утоление жажды",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1909.9354983959026,
+      "y": 955.8167264872222
+    },
+    {
+      "id": "o1099:0",
+      "uid": "27987",
+      "title": "ободранные крысы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2036.5306467045648,
+      "y": 1235.9699049403737
+    },
+    {
+      "id": "o1100:0",
+      "uid": "28115",
+      "title": "Орк-гонец",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2295.2250802048743,
+      "y": 1796.2762618466766
+    },
+    {
+      "id": "o1101:0",
+      "uid": "28116",
+      "title": "орк-гонец (точка маршрута)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2124.5968368323297,
+      "y": 1856.7014571993168
+    },
+    {
+      "id": "o1102:0",
+      "uid": "1067",
+      "title": "сокрытые в тенях-страж портала",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 765.0750267349581,
+      "y": 818.4867370494031
+    },
+    {
+      "id": "o1103:0",
+      "uid": "22291",
+      "title": "Кладбищенские воры",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1904.4313615129174,
+      "y": 1126.105913390118
+    },
+    {
+      "id": "o1104:0",
+      "uid": "28451",
+      "title": "лунные огоньки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1904.4313615129174,
+      "y": 851.4459345144796
+    },
+    {
+      "id": "o1105:0",
+      "uid": "27449",
+      "title": "дервиши-еретики, -чудотворецы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 688.0171103731639,
+      "y": 1582.0414783236786
+    },
+    {
+      "id": "o1106:0",
+      "uid": "21035",
+      "title": "дервишы-убийцы, дервиши-негодяи, и дервиши-фанатики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 440.33095063882496,
+      "y": 1235.9699049403737
+    },
+    {
+      "id": "o1107:0",
+      "uid": "1072",
+      "title": "дервиши-головорезы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 363.2730342770304,
+      "y": 1395.2726926882438
+    },
+    {
+      "id": "o1108:0",
+      "uid": "31263",
+      "title": "тексианские драгуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 324.7440760961334,
+      "y": 1043.7079197274268
+    },
+    {
+      "id": "o1109:0",
+      "uid": "1064",
+      "title": "Лагерь дервишей",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 297.2233916812068,
+      "y": 1735.8510664940356
+    },
+    {
+      "id": "o1110:0",
+      "uid": "1078",
+      "title": "великаны из песчаника",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 286.2151179152361,
+      "y": 1137.0923125451438
+    },
+    {
+      "id": "o1111:0",
+      "uid": "1077",
+      "title": "великаны из песчаника",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 203.65306467045662,
+      "y": 1488.657085505961
+    },
+    {
+      "id": "o1112:0",
+      "uid": "28518",
+      "title": "каменные жуки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1843.885855800079,
+      "y": 1625.9870749437803
+    },
+    {
+      "id": "o1113:0",
+      "uid": "22203",
+      "title": "дюнные кобры",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2009.0099622896385,
+      "y": 1428.2318901533208
+    },
+    {
+      "id": "o1114:0",
+      "uid": "31735",
+      "title": "Лагерь ополчения Фрипорта",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1761.3238025552994,
+      "y": 285.64637803066415
+    },
+    {
+      "id": "o1115:0",
+      "uid": "30946",
+      "title": "скальные львицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1728.2989812573874,
+      "y": 488.8947623986367
+    },
+    {
+      "id": "o1116:0",
+      "uid": "30674",
+      "title": "чудовищные вараны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1629.2245173636518,
+      "y": 1312.8746990255524
+    },
+    {
+      "id": "o1117:0",
+      "uid": "16785",
+      "title": "Равнинный слон",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1601.7038329487252,
+      "y": 1378.793093955706
+    },
+    {
+      "id": "o1118:0",
+      "uid": "1084",
+      "title": "Разлагающиеся останки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1464.1004108740924,
+      "y": 2098.4022386098786
+    },
+    {
+      "id": "o1119:0",
+      "uid": "26476",
+      "title": "охотники равнин",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1464.1004108740924,
+      "y": 1334.8474973356035
+    },
+    {
+      "id": "o1120:0",
+      "uid": "1081",
+      "title": "Павшие крестоносцы.",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1447.5880002251363,
+      "y": 1867.6878563543423
+    },
+    {
+      "id": "o1121:0",
+      "uid": "26412",
+      "title": "охотники равнин",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1447.5880002251363,
+      "y": 1395.2726926882438
+    },
+    {
+      "id": "o1122:0",
+      "uid": "20211",
+      "title": "Огоньки Вал'Марра, тени Вал'Марра и другие противники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1425.5714526931954,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1123:0",
+      "uid": "19025",
+      "title": "оса-часовой",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1970.481004108741,
+      "y": 1598.5210770562164
+    },
+    {
+      "id": "o1124:0",
+      "uid": "31948",
+      "title": "Дентер Лепидус",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1376.0342207463277,
+      "y": 2054.456641989776
+    },
+    {
+      "id": "o1125:0",
+      "uid": "27988",
+      "title": "носороги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1370.5300838633423,
+      "y": 653.69074972402
+    },
+    {
+      "id": "o1126:0",
+      "uid": "29197",
+      "title": "Равнинные слоны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1210.910114256768,
+      "y": 1373.2998943781931
+    },
+    {
+      "id": "o1127:0",
+      "uid": "16781",
+      "title": "Орк-посланник",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1122.8439241290032,
+      "y": 1642.4666736763188
+    },
+    {
+      "id": "o1128:0",
+      "uid": "25141",
+      "title": "Гигантские вараны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1034.7777340012383,
+      "y": 1565.5618795911398
+    },
+    {
+      "id": "o1129:0",
+      "uid": "31211",
+      "title": "гигантский грифостраус",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 952.2156807564587,
+      "y": 1565.5618795911398
+    },
+    {
+      "id": "o1130:0",
+      "uid": "31863",
+      "title": "саванные львицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 880.6619012776497,
+      "y": 1065.6807180374778
+    },
+    {
+      "id": "o1131:0",
+      "uid": "27719",
+      "title": "Четыре львицы саванны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 825.6205324477964,
+      "y": 1235.9699049403737
+    },
+    {
+      "id": "o1132:0",
+      "uid": "28523",
+      "title": "земляные кувыркальщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 820.1163955648111,
+      "y": 1790.7830622691638
+    },
+    {
+      "id": "o1133:0",
+      "uid": "17585",
+      "title": "заблудшие души",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1909.9354983959026,
+      "y": 1049.2011193049393
+    },
+    {
+      "id": "o1134:0",
+      "uid": "27150",
+      "title": "Краофла",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2234.679574492036,
+      "y": 340.5783738057919
+    },
+    {
+      "id": "o1135:0",
+      "uid": "28389",
+      "title": "Вурог Ма'гар",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2311.7374908538304,
+      "y": 2422.5010136831324
+    },
+    {
+      "id": "o1136:0",
+      "uid": "28732",
+      "title": "Ренайл Фефур",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2311.7374908538304,
+      "y": 1461.1910876183972
+    },
+    {
+      "id": "o1137:0",
+      "uid": "28452",
+      "title": "Древошкурень",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2108.084426183374,
+      "y": 686.6499471890966
+    },
+    {
+      "id": "o1138:0",
+      "uid": "28832",
+      "title": "Черепомол",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 754.0667529689875,
+      "y": 1428.2318901533208
+    },
+    {
+      "id": "o1139:0",
+      "uid": "31214",
+      "title": "Чешуйник",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1893.423087746947,
+      "y": 1439.2182893083464
+    },
+    {
+      "id": "o1140:0",
+      "uid": "19846",
+      "title": "Ладон",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 561.4219620645018,
+      "y": 928.3507285996584
+    },
+    {
+      "id": "o1141:0",
+      "uid": "20109",
+      "title": "Ланати Нока",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 440.33095063882496,
+      "y": 1549.0822808586017
+    },
+    {
+      "id": "o1142:0",
+      "uid": "20111",
+      "title": "Долфор Модре",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 379.78544492598627,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1143:0",
+      "uid": "28333",
+      "title": "Сандрик Игнолл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 379.78544492598627,
+      "y": 1851.2082576218043
+    },
+    {
+      "id": "o1144:0",
+      "uid": "20112",
+      "title": "Бекки Гейл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 313.7358023301627,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1145:0",
+      "uid": "20110",
+      "title": "Уингл Конногл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 269.7027072662802,
+      "y": 1571.0550791686526
+    },
+    {
+      "id": "o1146:0",
+      "uid": "1071",
+      "title": "Лейтенант Гомлек",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 198.1489277874711,
+      "y": 1521.6162829710377
+    },
+    {
+      "id": "o1147:0",
+      "uid": "28968",
+      "title": "Командир Ралио",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 170.1599018404909,
+      "y": 1645.486342653123
+    },
+    {
+      "id": "o1147:1",
+      "uid": "33779",
+      "title": "Командир Ралио",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": true,
+      "x": 170.6282433725445,
+      "y": 1647.9598732538316
+    },
+    {
+      "id": "o1148:0",
+      "uid": "19036",
+      "title": "Кивас Левайн",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1832.8775820341082,
+      "y": 450.4423653560473
+    },
+    {
+      "id": "o1149:0",
+      "uid": "31966",
+      "title": "призрак Одокса",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1810.861034502167,
+      "y": 1691.905469873934
+    },
+    {
+      "id": "o1150:0",
+      "uid": "1114",
+      "title": "Командир Ду'Нар",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1772.3320763212698,
+      "y": 1955.5790495945469
+    },
+    {
+      "id": "o1151:0",
+      "uid": "30900",
+      "title": "Солнечный Коготь",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1761.3238025552994,
+      "y": 472.41516366609835
+    },
+    {
+      "id": "o1152:0",
+      "uid": "31736",
+      "title": "Sergeant Gorak",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1739.307255023358,
+      "y": 422.9763674684835
+    },
+    {
+      "id": "o1153:0",
+      "uid": "19697",
+      "title": "Граг Гифр (бродит)",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1700.778296842461,
+      "y": 1466.68428719591
+    },
+    {
+      "id": "o1154:0",
+      "uid": "24071",
+      "title": "осквернитель лесов Кровавого Черепа",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2031.026509821579,
+      "y": 2010.5110453696745
+    },
+    {
+      "id": "o1155:0",
+      "uid": "19947",
+      "title": "Закатный змей",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1596.1996960657398,
+      "y": 933.8439281771712
+    },
+    {
+      "id": "o1156:0",
+      "uid": "23782",
+      "title": "Верховный жрец Вал'Марр",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1557.6707378848428,
+      "y": 1653.4530728313441
+    },
+    {
+      "id": "o1157:0",
+      "uid": "1083",
+      "title": "Огонек Марра",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1557.6707378848428,
+      "y": 1647.9598732538316
+    },
+    {
+      "id": "o1158:0",
+      "uid": "1080",
+      "title": "Леди Аньянка Полевши",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1491.6210952890187,
+      "y": 1972.058648327085
+    },
+    {
+      "id": "o1159:0",
+      "uid": "24272",
+      "title": "Динас Дрефелин (бродит)",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1464.1004108740924,
+      "y": 1834.7286588892657
+    },
+    {
+      "id": "o1160:0",
+      "uid": "20390",
+      "title": "Лагерь Краофлы",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1431.0755895761804,
+      "y": 274.65997887563867
+    },
+    {
+      "id": "o1161:0",
+      "uid": "20210",
+      "title": "Гретин Ральстром",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1425.5714526931954,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1162:0",
+      "uid": "19023",
+      "title": "Терратуд",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2031.026509821579,
+      "y": 401.0035691584324
+    },
+    {
+      "id": "o1163:0",
+      "uid": "31967",
+      "title": "призрак Одокса",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2031.026509821579,
+      "y": 455.9355649335601
+    },
+    {
+      "id": "o1164:0",
+      "uid": "20216",
+      "title": "Динас Дрефелин.",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1392.5466313952836,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1165:0",
+      "uid": "28837",
+      "title": "Пузогрыз",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1309.9845781505037,
+      "y": 1450.2046884633714
+    },
+    {
+      "id": "o1166:0",
+      "uid": "19756",
+      "title": "Рама'най",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1304.4804412675185,
+      "y": 1301.888299870527
+    },
+    {
+      "id": "o1167:0",
+      "uid": "16498",
+      "title": "Разлагающиеся останки",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1304.4804412675185,
+      "y": 1961.0722491720596
+    },
+    {
+      "id": "o1168:0",
+      "uid": "21075",
+      "title": "Обезумевший голем",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1238.4307986716947,
+      "y": 807.5003378943775
+    },
+    {
+      "id": "o1169:0",
+      "uid": "16757",
+      "title": "Желтый Клык",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1227.422524905724,
+      "y": 1279.9155015604758
+    },
+    {
+      "id": "o1170:0",
+      "uid": "1095",
+      "title": "Светоносный огонек",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1073.3066921821355,
+      "y": 1148.0787117001694
+    },
+    {
+      "id": "o1171:0",
+      "uid": "20005",
+      "title": "Замученная служанка",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 891.6701750436202,
+      "y": 719.6091446541732
+    },
+    {
+      "id": "o1172:0",
+      "uid": "19608",
+      "title": "Покоритель Ветров",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 886.1660381606349,
+      "y": 1790.7830622691638
+    },
+    {
+      "id": "o1173:0",
+      "uid": "19001",
+      "title": "Каменный бивень",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 886.1660381606349,
+      "y": 1422.7386905758078
+    },
+    {
+      "id": "o1174:0",
+      "uid": "16244",
+      "title": "Черепомолот",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 831.1246693307817,
+      "y": 2065.4430411448025
+    },
+    {
+      "id": "o1175:0",
+      "uid": "32322",
+      "title": "Рама'най",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 935.7032701075028,
+      "y": 1389.7794931107312
+    },
+    {
+      "id": "o1176:0",
+      "uid": "28114",
+      "title": "Раненый наемник Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2053.0430573535205,
+      "y": 1680.919070718908
+    },
+    {
+      "id": "o1177:0",
+      "uid": "28998",
+      "title": "Вентар Т'Кал",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2229.1754376090507,
+      "y": 346.0715733833047
+    },
+    {
+      "id": "o1179:0",
+      "uid": "29054",
+      "title": "Тартаний Кветалис",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2234.679574492036,
+      "y": 335.085174228279
+    },
+    {
+      "id": "o1180:0",
+      "uid": "28726",
+      "title": "Привратник Сцион",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2064.0513311194914,
+      "y": 845.952734936967
+    },
+    {
+      "id": "o1181:0",
+      "uid": "28387",
+      "title": "Арнизу Тобиан",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2328.249901502786,
+      "y": 2460.953410725722
+    },
+    {
+      "id": "o1182:0",
+      "uid": "20105",
+      "title": "Крегнок Ноголом Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 737.5543423200314,
+      "y": 499.8811615536622
+    },
+    {
+      "id": "o1183:0",
+      "uid": "1134",
+      "title": "Боевой Герцог Гезариус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 682.5129734901786,
+      "y": 873.4187328245307
+    },
+    {
+      "id": "o1184:0",
+      "uid": "1065",
+      "title": "Тундис Н'оксил",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 165.12410648955932,
+      "y": 878.9119324020435
+    },
+    {
+      "id": "o1185:0",
+      "uid": "1092",
+      "title": "Драммер Квикблэйд",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1788.8444869702257,
+      "y": 1038.2147201499138
+    },
+    {
+      "id": "o1186:0",
+      "uid": "1087",
+      "title": "Раненый разведчик Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1678.7617493105197,
+      "y": 2005.017845792162
+    },
+    {
+      "id": "o1187:0",
+      "uid": "31406",
+      "title": "Сэр Гроктог Предлагает 1-ый квест для линейки Мечи Судьбы",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1634.728654246637,
+      "y": 1669.9326715638826
+    },
+    {
+      "id": "o1188:0",
+      "uid": "29073",
+      "title": "Ханиф [Целитель Весны]",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1563.174874767828,
+      "y": 357.05797253833015
+    },
+    {
+      "id": "o1189:0",
+      "uid": "24275",
+      "title": "Орвен Неовра Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1541.1583272358869,
+      "y": 346.0715733833047
+    },
+    {
+      "id": "o1190:0",
+      "uid": "16734",
+      "title": "Гераса Кулнович Необходим для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1519.1417797039455,
+      "y": 357.05797253833015
+    },
+    {
+      "id": "o1191:0",
+      "uid": "29055",
+      "title": "загадочный адресат",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1486.1169584060335,
+      "y": 906.3779302896073
+    },
+    {
+      "id": "o1192:0",
+      "uid": "28386",
+      "title": "Тесера Валнос [Уничтожитель орков]",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1298.976304384533,
+      "y": 2252.211826780236
+    },
+    {
+      "id": "o1193:0",
+      "uid": "1063",
+      "title": "Маркус [Различные товары] Предлагает квест на доступ в Долину Мятежных Магов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1188.893566724827,
+      "y": 1922.6198521294702
+    },
+    {
+      "id": "o1194:0",
+      "uid": "20004",
+      "title": "Надзирательница Меличинн [Академия Тайного Знания]",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 897.1743119266055,
+      "y": 725.1023442316857
+    },
+    {
+      "id": "o1195:0",
+      "uid": "20003",
+      "title": "Ассистентка Д'Верин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 891.6701750436202,
+      "y": 714.1159450766604
+    },
+    {
+      "id": "o1196:0",
+      "uid": "35199",
+      "title": "Амулиус Рамио [Ополчение Фрипорта]",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2009.0099622896385,
+      "y": 2285.171024245313
+    },
+    {
+      "id": "o1197:0",
+      "uid": "28891",
+      "title": "Тартаний и 3286236195 для задания Копьё Часовых",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2234.679574492036,
+      "y": 340.5783738057919
+    },
+    {
+      "id": "o1198:0",
+      "uid": "28945",
+      "title": "Северный лагерь",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2311.7374908538304,
+      "y": 1691.905469873934
+    },
+    {
+      "id": "o1199:0",
+      "uid": "28944",
+      "title": "Южный лагерь",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2350.2664490347274,
+      "y": 1801.769461424189
+    },
+    {
+      "id": "o1200:0",
+      "uid": "24056",
+      "title": "Killer Wasp Mound",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2080.563741768447,
+      "y": 1389.7794931107312
+    },
+    {
+      "id": "o1201:0",
+      "uid": "29217",
+      "title": "Речная вода - для квеста Утоление жажды.",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2097.076152417403,
+      "y": 983.2827243747861
+    },
+    {
+      "id": "o1202:0",
+      "uid": "32090",
+      "title": "Беспокойные ящики",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 654.9922890752521,
+      "y": 917.3643294446329
+    },
+    {
+      "id": "o1203:0",
+      "uid": "28007",
+      "title": "Bounty of the Overlord Wanted плакат",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 506.38059323464864,
+      "y": 1043.7079197274268
+    },
+    {
+      "id": "o1204:0",
+      "uid": "16784",
+      "title": "Приказы",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 478.859908819722,
+      "y": 1801.769461424189
+    },
+    {
+      "id": "o1205:0",
+      "uid": "20215",
+      "title": "[] 'Завершить работу труса'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1871.4065402150056,
+      "y": 324.09877507325353
+    },
+    {
+      "id": "o1206:0",
+      "uid": "28918",
+      "title": "Беспокойные ящики",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 374.2813080430011,
+      "y": 1131.5991129676308
+    },
+    {
+      "id": "o1207:0",
+      "uid": "27085",
+      "title": "Бочка",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 346.76062362807454,
+      "y": 1702.8918690289593
+    },
+    {
+      "id": "o1208:0",
+      "uid": "23692",
+      "title": "Саботаж",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 264.198570383295,
+      "y": 1593.0278774787039
+    },
+    {
+      "id": "o1209:0",
+      "uid": "21798",
+      "title": "Останки Гайберга.",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1832.8775820341082,
+      "y": 439.4559662010218
+    },
+    {
+      "id": "o1210:0",
+      "uid": "29809",
+      "title": "жаровня Для 1-го квеста на поклонение Солусеку Ро",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2009.0099622896385,
+      "y": 444.9491657785345
+    },
+    {
+      "id": "o1211:0",
+      "uid": "17886",
+      "title": "Павший страж Блэкшилда.",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2009.0099622896385,
+      "y": 1708.3850686064718
+    },
+    {
+      "id": "o1212:0",
+      "uid": "20023",
+      "title": "останки Дездарна из ордена Мечей Пламени",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1722.7948443744021,
+      "y": 1686.4122702964207
+    },
+    {
+      "id": "o1213:0",
+      "uid": "22222",
+      "title": "Связующая нить",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1508.133505937975,
+      "y": 884.4051319795561
+    },
+    {
+      "id": "o1214:0",
+      "uid": "23797",
+      "title": "Озерная вода - для квеста Утоление жажды.",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1491.6210952890187,
+      "y": 878.9119324020435
+    },
+    {
+      "id": "o1215:0",
+      "uid": "31467",
+      "title": "Розовый слон",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1491.6210952890187,
+      "y": 955.8167264872222
+    },
+    {
+      "id": "o1216:0",
+      "uid": "22243",
+      "title": "Дерево, доступное для взаимодействия",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1480.6128215230483,
+      "y": 2098.4022386098786
+    },
+    {
+      "id": "o1218:0",
+      "uid": "19985",
+      "title": "Изрезанный пень",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1475.1086846400628,
+      "y": 2103.895438187391
+    },
+    {
+      "id": "o1219:0",
+      "uid": "19842",
+      "title": "Павшие ученики",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1293.4721675015483,
+      "y": 1972.058648327085
+    },
+    {
+      "id": "o1220:0",
+      "uid": "30842",
+      "title": "Беспокойные ящики",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1282.4638937355771,
+      "y": 2043.4702428347512
+    },
+    {
+      "id": "o1221:0",
+      "uid": "30178",
+      "title": "[25] 'Пробуждающаяся руна",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2025.5223729385941,
+      "y": 856.9391340919923
+    },
+    {
+      "id": "o1222:0",
+      "uid": "17522",
+      "title": "[13] 'Хихикающий орк'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1959.4727303427705,
+      "y": 1329.354297758091
+    },
+    {
+      "id": "o1223:0",
+      "uid": "30858",
+      "title": "Беспокойные ящики",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1205.405977373783,
+      "y": 1252.449503672912
+    },
+    {
+      "id": "o1224:0",
+      "uid": "20002",
+      "title": "[] 'Гниющий том'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 897.1743119266055,
+      "y": 714.1159450766604
+    },
+    {
+      "id": "o1226:0",
+      "uid": "29180",
+      "title": "Телепортатор.",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2069.5554680024766,
+      "y": 1378.793093955706
+    },
+    {
+      "id": "o1227:0",
+      "uid": "28727",
+      "title": "Врата в небесное царство",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2069.5554680024766,
+      "y": 851.4459345144796
+    },
+    {
+      "id": "o1228:0",
+      "uid": "20143",
+      "title": "Полигон боевых слонов",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2047.5389204705352,
+      "y": 2296.1574234003388
+    },
+    {
+      "id": "o1229:0",
+      "uid": "19839",
+      "title": "Обелиск Заблудших Душ",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 710.0336579051052,
+      "y": 807.5003378943775
+    },
+    {
+      "id": "o1230:0",
+      "uid": "1155",
+      "title": "древний мавзолей",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1513.6376428209603,
+      "y": 1834.7286588892657
+    },
+    {
+      "id": "o1232:0",
+      "uid": "1066",
+      "title": "Башня Зарвонна",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 902.6784488095909,
+      "y": 725.1023442316857
+    },
+    {
+      "id": "o1233:0",
+      "uid": "20001",
+      "title": "в Долину Зарвонна",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 902.6784488095909,
+      "y": 725.1023442316857
+    },
+    {
+      "id": "o1234:0",
+      "uid": "200800412",
+      "title": "Переход в Долину Мятежных Магов",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1188.893566724827,
+      "y": 1950.0858500170343
+    },
+    {
+      "id": "o1235:0",
+      "uid": "200800415",
+      "title": "Переход в Павшие Врата",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 176.13238025553,
+      "y": 862.4323336695052
+    },
+    {
+      "id": "o1236:2",
+      "uid": "20376",
+      "title": "Амура",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 3340.4059210896608,
+      "y": 1065.6807180374778
+    },
+    {
+      "id": "o1237:2",
+      "uid": "19033",
+      "title": "Брандус Левайн",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3347.562797546012,
+      "y": 559.3202157296591
+    },
+    {
+      "id": "o1237:3",
+      "uid": "20705",
+      "title": "Либеритус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3334.9481226993867,
+      "y": 572.9916212410742
+    },
+    {
+      "id": "o1237:4",
+      "uid": "22307",
+      "title": "часть 3 (Морская вода) - (LOC) для квеста Утоление их жажды",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3375.1416932515335,
+      "y": 555.345823695062
+    },
+    {
+      "id": "o1238:1",
+      "uid": "1115",
+      "title": "дровосеки Кровавого Черепа",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2190.656392638037,
+      "y": 2061.200203158001
+    },
+    {
+      "id": "o1238:2",
+      "uid": "17884",
+      "title": "[14] 'Остановить дровосеков Кровавого Черепа'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2176.5591165644173,
+      "y": 2042.4727672734589
+    },
+    {
+      "id": "o1239:1",
+      "uid": "21733",
+      "title": "груда камней",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3487.3545030674845,
+      "y": 1220.6162878406924
+    },
+    {
+      "id": "o1239:2",
+      "uid": "21734",
+      "title": "груда камней",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 3504.665503461474,
+      "y": 1181.037909165246
+    },
+    {
+      "id": "o1240:2",
+      "uid": "17683",
+      "title": "пресноводный краб",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3580.431705521473,
+      "y": 2103.346366790707
+    },
+    {
+      "id": "o1241:2",
+      "uid": "22142",
+      "title": "Осажденные Земли",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3664.8394601226996,
+      "y": 996.6919973850951
+    },
+    {
+      "id": "o1242:1",
+      "uid": "19018",
+      "title": "Мастер Едра",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3709.116466257669,
+      "y": 2115.760053303832
+    },
+    {
+      "id": "o1242:2",
+      "uid": "1119",
+      "title": "Одинокая башня",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3707.3825766871164,
+      "y": 2097.1080805591873
+    },
+    {
+      "id": "o1242:3",
+      "uid": "19015",
+      "title": "Капитан Иста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3695.747926380369,
+      "y": 2103.5979105903652
+    },
+    {
+      "id": "o1243:2",
+      "uid": "20033",
+      "title": "кости",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3712.78527607362,
+      "y": 1071.5765865432968
+    },
+    {
+      "id": "o1244:1",
+      "uid": "19016",
+      "title": "Кармен Шарлатан",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3717.3964171779144,
+      "y": 2098.8185783968624
+    },
+    {
+      "id": "o1244:2",
+      "uid": "19017",
+      "title": "Джеремия Халстеттер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3713.62709202454,
+      "y": 2095.586240571257
+    },
+    {
+      "id": "o1245:1",
+      "uid": "16741",
+      "title": "обгоревший кочевник",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2207.5932269938653,
+      "y": 352.3877089409636
+    },
+    {
+      "id": "o1245:2",
+      "uid": "19833",
+      "title": "факелы",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2236.2149693251536,
+      "y": 339.96144523785574
+    },
+    {
+      "id": "o1245:3",
+      "uid": "19948",
+      "title": "груда книг (изодранный журнал)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2230.674061349693,
+      "y": 327.9753831841497
+    },
+    {
+      "id": "o1245:4",
+      "uid": "22305",
+      "title": "древняя бочка",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2226.6911411042947,
+      "y": 332.26420496831935
+    },
+    {
+      "id": "o1246:3",
+      "uid": "16745",
+      "title": "Амура",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2280.793521472393,
+      "y": 1578.563114754099
+    },
+    {
+      "id": "o1246:4",
+      "uid": "16746",
+      "title": "Яхарин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2273.8328343558283,
+      "y": 1546.1013874082269
+    },
+    {
+      "id": "o1247:1",
+      "uid": "22298",
+      "title": "Vial of Interaction",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2340.0096196319023,
+      "y": 1362.1977154782264
+    },
+    {
+      "id": "o1248:2",
+      "uid": "16747",
+      "title": "Рики",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2416.1374233128836,
+      "y": 1365.2288182641055
+    },
+    {
+      "id": "o1249:2",
+      "uid": "21693",
+      "title": "дорожный указатель для квеста 'Саботаж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2451.280098159509,
+      "y": 945.4399482047672
+    },
+    {
+      "id": "o1250:2",
+      "uid": "1130",
+      "title": "Капитан Гаер",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2519.1080092305965,
+      "y": 1906.140253396932
+    },
+    {
+      "id": "o1251:1",
+      "uid": "1142",
+      "title": "Импелия Абеттус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2578.633030674847,
+      "y": 1024.2486206376348
+    },
+    {
+      "id": "o1252:1",
+      "uid": "19034",
+      "title": "В'тал Нарин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2639.746355828221,
+      "y": 949.464648999296
+    },
+    {
+      "id": "o1252:3",
+      "uid": "1144",
+      "title": "Янус Фиери",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2615.3588220858896,
+      "y": 948.6597088403903
+    },
+    {
+      "id": "o1253:1",
+      "uid": "1109",
+      "title": "носороги",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2623.139078066078,
+      "y": 516.3607602862006
+    },
+    {
+      "id": "o1253:2",
+      "uid": "22108",
+      "title": "убийцы Блэкшилда",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2628.1619631901845,
+      "y": 517.0608573871065
+    },
+    {
+      "id": "o1254:1",
+      "uid": "580",
+      "title": "Джерет Темнощит",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2641.6938404907974,
+      "y": 202.31667806497038
+    },
+    {
+      "id": "o1254:2",
+      "uid": "20375",
+      "title": "Яхарин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2641.6938404907974,
+      "y": 202.31667806497038
+    },
+    {
+      "id": "o1255:1",
+      "uid": "21367",
+      "title": "Мадам Ви",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2628.5891533742333,
+      "y": 1002.402041637333
+    },
+    {
+      "id": "o1255:3",
+      "uid": "1147",
+      "title": "Арконикус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2672.4264049079757,
+      "y": 973.3110012068795
+    },
+    {
+      "id": "o1256:1",
+      "uid": "1150",
+      "title": "надсмоторщик Кузьма",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2655.627779141105,
+      "y": 1042.1962707432365
+    },
+    {
+      "id": "o1256:2",
+      "uid": "1151",
+      "title": "Бабушка Твирлвиззер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2672.778208588957,
+      "y": 1042.0453444634416
+    },
+    {
+      "id": "o1257:1",
+      "uid": "1148",
+      "title": "Андерс Блэкхаммер",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2693.283337423313,
+      "y": 990.8184496630798
+    },
+    {
+      "id": "o1257:2",
+      "uid": "1149",
+      "title": "торговцы",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2699.980171779141,
+      "y": 986.0391174695766
+    },
+    {
+      "id": "o1259:1",
+      "uid": "22290",
+      "title": "Хейланна",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2743.5961051387408,
+      "y": 324.09877507325353
+    },
+    {
+      "id": "o1260:1",
+      "uid": "1126",
+      "title": "Marrow Sappers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3096.9026748466254,
+      "y": 141.95874333702116
+    },
+    {
+      "id": "o1260:2",
+      "uid": "19941",
+      "title": "Dragon Skeleton",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 3115.9178251815165,
+      "y": 142.82318901533216
+    },
+    {
+      "id": "o1261:4",
+      "uid": "22223",
+      "title": "точка обновления 3 для квеста Связующая нить",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3208.7008588957056,
+      "y": 1308.945893090617
+    },
+    {
+      "id": "o1262:2",
+      "uid": "21081",
+      "title": "невезучий путешественник (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2029.3544049079758,
+      "y": 412.73306647893
+    },
+    {
+      "id": "o1263:1",
+      "uid": "24315",
+      "title": "Древний бочонок щелочи",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2327.4718297968143,
+      "y": 1384.2862935332187
+    },
+    {
+      "id": "o1264:0",
+      "uid": "21608",
+      "title": "локация варанов для квеста Каталогизация существ Свободных Земель",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2037.279900939945,
+      "y": 1873.1810559318553
+    },
+    {
+      "id": "o1265:0",
+      "uid": "23973",
+      "title": "фляга с юм-юмом",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3291.1280463781172,
+      "y": 576.785955638841
+    },
+    {
+      "id": "o1266:0",
+      "uid": "21364",
+      "title": "точка обновления 1 для квеста Утоление их жажды - наберите воду с ближайшей речки (нужно войти в саму реку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2163.2122474250014,
+      "y": 1296.3951002930141
+    },
+    {
+      "id": "o1267:0",
+      "uid": "1100",
+      "title": "Рыбацкая пристань.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3334.930601677267,
+      "y": 549.3199577512771
+    },
+    {
+      "id": "o1268:0",
+      "uid": "28453",
+      "title": "записка на дереве дает квест Смертный приговор по указу владыки.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3428.011031687961,
+      "y": 1329.354297758091
+    },
+    {
+      "id": "o1269:0",
+      "uid": "21732",
+      "title": "груда камней",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3438.9616705127482,
+      "y": 1010.74872226235
+    },
+    {
+      "id": "o1270:0",
+      "uid": "24033",
+      "title": "ведро - выделяемый объект",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3444.4369899251424,
+      "y": 807.5003378943775
+    },
+    {
+      "id": "o1271:0",
+      "uid": "21735",
+      "title": "груда камней",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3532.042100523443,
+      "y": 1373.2998943781931
+    },
+    {
+      "id": "o1272:0",
+      "uid": "25663",
+      "title": "скопление морских водорослей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3575.8446558225924,
+      "y": 477.9083632436111
+    },
+    {
+      "id": "o1273:0",
+      "uid": "21736",
+      "title": "груда камней",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3586.79529464738,
+      "y": 1137.0923125451438
+    },
+    {
+      "id": "o1274:0",
+      "uid": "24907",
+      "title": "старая фрипортская решетка коллектора - выделяемый объект",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3636.0731693589237,
+      "y": 2164.320633540032
+    },
+    {
+      "id": "o1275:0",
+      "uid": "27647",
+      "title": "Barrage Meadows",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3663.4497664208934,
+      "y": 1054.694318882452
+    },
+    {
+      "id": "o1276:0",
+      "uid": "1103",
+      "title": "Осажденные земли",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3663.4497664208934,
+      "y": 1054.694318882452
+    },
+    {
+      "id": "o1277:0",
+      "uid": "1120",
+      "title": "Кладбище Хаоса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3718.20296054483,
+      "y": 1840.2218584667785
+    },
+    {
+      "id": "o1278:0",
+      "uid": "22121",
+      "title": "донные акулы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3729.153599369618,
+      "y": 258.1803801431003
+    },
+    {
+      "id": "o1279:0",
+      "uid": "23509",
+      "title": "лодки по обеим сторонам реки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2332.947149209208,
+      "y": 1389.7794931107312
+    },
+    {
+      "id": "o1280:0",
+      "uid": "30158",
+      "title": "фиал взаимодействия",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2338.422468621602,
+      "y": 1356.8202956456546
+    },
+    {
+      "id": "o1281:0",
+      "uid": "1098",
+      "title": "Гора Лукана",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2064.656498001914,
+      "y": 417.48316789097066
+    },
+    {
+      "id": "o1282:0",
+      "uid": "22297",
+      "title": "священная бутылка",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2398.650982157933,
+      "y": 1543.5890812810887
+    },
+    {
+      "id": "o1283:0",
+      "uid": "29093",
+      "title": "Долина Мертвеца",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2415.0769403951144,
+      "y": 708.6227454991476
+    },
+    {
+      "id": "o1284:0",
+      "uid": "1116",
+      "title": "Скрытая долина",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2415.0769403951144,
+      "y": 2356.5826187529788
+    },
+    {
+      "id": "o1285:0",
+      "uid": "29065",
+      "title": "одинокое надгробие",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2415.0769403951144,
+      "y": 2356.5826187529788
+    },
+    {
+      "id": "o1286:0",
+      "uid": "28055",
+      "title": "точка обновления 4 для квеста Связующая нить",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2634.089716890865,
+      "y": 999.7623231073242
+    },
+    {
+      "id": "o1287:0",
+      "uid": "26467",
+      "title": "Долина Мертвеца - точка обновления для квеста Перстень крестьянина",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2666.9416333652284,
+      "y": 324.09877507325353
+    },
+    {
+      "id": "o1288:0",
+      "uid": "21692",
+      "title": "дорожный указатель для квеста 'Саботаж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2760.0220633759213,
+      "y": 812.9935374718901
+    },
+    {
+      "id": "o1289:0",
+      "uid": "28143",
+      "title": "Оплакиваемый Паладин",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2776.448021613103,
+      "y": 582.2791552163538
+    },
+    {
+      "id": "o1290:0",
+      "uid": "27718",
+      "title": "Оплакиваемый Паладин",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2776.448021613103,
+      "y": 582.2791552163538
+    },
+    {
+      "id": "o1291:0",
+      "uid": "29840",
+      "title": "Статуя Оплакиваемый Паладин для квеста Mithaniel Marr Gods",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2781.923341025497,
+      "y": 565.7995564838154
+    },
+    {
+      "id": "o1292:0",
+      "uid": "29295",
+      "title": "Оплакиваемый Паладин",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2781.923341025497,
+      "y": 587.7723547938666
+    },
+    {
+      "id": "o1293:0",
+      "uid": "29296",
+      "title": "Оплакиваемый Паладин",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2781.923341025497,
+      "y": 587.7723547938666
+    },
+    {
+      "id": "o1294:0",
+      "uid": "16545",
+      "title": "Норрат-Экспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2787.398660437891,
+      "y": 401.0035691584324
+    },
+    {
+      "id": "o1295:0",
+      "uid": "27550",
+      "title": "Портвейн 999-летней выдержки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2809.2999380874658,
+      "y": 972.2963252197605
+    },
+    {
+      "id": "o1297:0",
+      "uid": "21691",
+      "title": "дорожный указатель для квеста 'Саботаж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2847.6271739742224,
+      "y": 1098.6399155025542
+    },
+    {
+      "id": "o1298:0",
+      "uid": "29016",
+      "title": "квест Сережка Хаддена",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3088.541228119547,
+      "y": 115.35719112776815
+    },
+    {
+      "id": "o1299:0",
+      "uid": "21690",
+      "title": "дорожный указатель для квеста 'Саботаж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3088.541228119547,
+      "y": 1274.4223019829633
+    },
+    {
+      "id": "o1300:0",
+      "uid": "28054",
+      "title": "точка обновления 3 для квеста Связующая нить - 3",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3203.522935779817,
+      "y": 1318.367898603065
+    },
+    {
+      "id": "o1301:0",
+      "uid": "1122",
+      "title": "Столпы Фрипорта.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3208.9982551922108,
+      "y": 1329.354297758091
+    },
+    {
+      "id": "o1302:0",
+      "uid": "19945",
+      "title": "Озеро Охотника на Гиен",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1993.477345640795,
+      "y": 494.3879619761496
+    },
+    {
+      "id": "o1303:0",
+      "uid": "28944",
+      "title": "Южный лагерь орков Кровавого Черепа для задания 'Bloodskull Disruption'",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2349.37310744639,
+      "y": 1801.769461424189
+    },
+    {
+      "id": "o1304:0",
+      "uid": "28945",
+      "title": "Северный лагерь орков Кровавого Черепа для задания 'Bloodskull Disruption'",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2305.570552147239,
+      "y": 1691.905469873934
+    },
+    {
+      "id": "o1305:0",
+      "uid": "28894",
+      "title": "щенки псов-падальщиков",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3291.1280463781172,
+      "y": 1104.133115080067
+    },
+    {
+      "id": "o1306:0",
+      "uid": "19946",
+      "title": "молодые грифостраусы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3313.029324027692,
+      "y": 1027.228320994888
+    },
+    {
+      "id": "o1307:0",
+      "uid": "24451",
+      "title": "павшие орки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3351.356559914448,
+      "y": 648.1975501465071
+    },
+    {
+      "id": "o1308:0",
+      "uid": "1105",
+      "title": "псы-падальщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3356.8318793268418,
+      "y": 1230.476705362861
+    },
+    {
+      "id": "o1309:0",
+      "uid": "20144",
+      "title": "павшие орки и павшие орки-лейтенанты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3395.159115213598,
+      "y": 807.5003378943775
+    },
+    {
+      "id": "o1310:0",
+      "uid": "24457",
+      "title": "воины и жрецы кровавого Черепа",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3406.1097540383857,
+      "y": 2059.9498415672897
+    },
+    {
+      "id": "o1311:0",
+      "uid": "1123",
+      "title": "гигантские изумрудные жуки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3411.58507345078,
+      "y": 1532.6026821260634
+    },
+    {
+      "id": "o1312:0",
+      "uid": "1099",
+      "title": "пираты Гантака",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3417.0603928631735,
+      "y": 302.12597676320235
+    },
+    {
+      "id": "o1313:0",
+      "uid": "26324",
+      "title": "вараны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3499.19018404908,
+      "y": 1884.1674550868804
+    },
+    {
+      "id": "o1314:0",
+      "uid": "1124",
+      "title": "крапчатые гремучие змеи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3564.894016997805,
+      "y": 1521.6162829710377
+    },
+    {
+      "id": "o1315:0",
+      "uid": "28465",
+      "title": "вараны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3575.8446558225924,
+      "y": 2103.895438187391
+    },
+    {
+      "id": "o1316:0",
+      "uid": "20146",
+      "title": "мечущаяся летучая мышь",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3597.7459334721675,
+      "y": 1724.8646673390103
+    },
+    {
+      "id": "o1317:0",
+      "uid": "21599",
+      "title": "акулы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3636.0731693589237,
+      "y": 93.3843928177171
+    },
+    {
+      "id": "o1318:0",
+      "uid": "1102",
+      "title": "Призрачные орки/Spectral Defenders",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3641.548488771318,
+      "y": 966.8031256422479
+    },
+    {
+      "id": "o1319:0",
+      "uid": "1495",
+      "title": "пловцы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3745.5795576067994,
+      "y": 142.82318901533216
+    },
+    {
+      "id": "o1320:0",
+      "uid": "1139",
+      "title": "керранские бродяги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2300.0952327348455,
+      "y": 1510.6298838160121
+    },
+    {
+      "id": "o1321:0",
+      "uid": "23750",
+      "title": "фермер",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2327.4718297968143,
+      "y": 1126.105913390118
+    },
+    {
+      "id": "o1322:0",
+      "uid": "1111",
+      "title": "слоны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2365.799065683571,
+      "y": 752.5683421192498
+    },
+    {
+      "id": "o1323:0",
+      "uid": "1113",
+      "title": "нищие лазутчики и нищие бродяги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2371.2743850959646,
+      "y": 1345.8338964906288
+    },
+    {
+      "id": "o1324:0",
+      "uid": "23778",
+      "title": "a mith deer",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2513.6326898182024,
+      "y": 390.0171700034068
+    },
+    {
+      "id": "o1325:0",
+      "uid": "29069",
+      "title": "Джерет Темнощит",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2524.58332864299,
+      "y": 263.67357972061296
+    },
+    {
+      "id": "o1326:0",
+      "uid": "16752",
+      "title": "каменщик Кровавого Черепа",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2546.484606292565,
+      "y": 2065.4430411448025
+    },
+    {
+      "id": "o1327:0",
+      "uid": "28742",
+      "title": "разведчики Кровавого Черепа",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2546.484606292565,
+      "y": 1796.2762618466766
+    },
+    {
+      "id": "o1328:0",
+      "uid": "28517",
+      "title": "черные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2546.484606292565,
+      "y": 774.5411404293009
+    },
+    {
+      "id": "o1329:0",
+      "uid": "29068",
+      "title": "амбалы, контрабандисты и убийцы Блэкшилда.",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2557.4352451173527,
+      "y": 296.63277718568963
+    },
+    {
+      "id": "o1330:0",
+      "uid": "25085",
+      "title": "группы ос-землероек",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2086.557775651489,
+      "y": 1362.3134952231676
+    },
+    {
+      "id": "o1331:0",
+      "uid": "23739",
+      "title": "фермеры",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2655.9909945404406,
+      "y": 1439.2182893083464
+    },
+    {
+      "id": "o1333:0",
+      "uid": "26464",
+      "title": "крапчатые гремучие змеи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2699.7935498395905,
+      "y": 1543.5890812810887
+    },
+    {
+      "id": "o1334:0",
+      "uid": "1125",
+      "title": "приливные ползуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2699.7935498395905,
+      "y": 170.28918690289586
+    },
+    {
+      "id": "o1335:0",
+      "uid": "1107",
+      "title": "древесные огоньки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2716.2195080767715,
+      "y": 697.6363463441219
+    },
+    {
+      "id": "o1336:0",
+      "uid": "1118",
+      "title": "гибельный скорпион",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2776.448021613103,
+      "y": 2136.854635652468
+    },
+    {
+      "id": "o1337:0",
+      "uid": "16072",
+      "title": "вараны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2814.7752574998594,
+      "y": 1505.1366842384996
+    },
+    {
+      "id": "o1338:0",
+      "uid": "28757",
+      "title": "гигантские пауки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2814.7752574998594,
+      "y": 1505.1366842384996
+    },
+    {
+      "id": "o1339:0",
+      "uid": "23805",
+      "title": "разведчики Кровавого Черепа",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2995.460798108854,
+      "y": 1505.1366842384996
+    },
+    {
+      "id": "o1340:0",
+      "uid": "28499",
+      "title": "жалохвосты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3000.9361175212475,
+      "y": 516.3607602862006
+    },
+    {
+      "id": "o1341:0",
+      "uid": "20219",
+      "title": "приливные ползуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3094.0165475319413,
+      "y": 340.5783738057919
+    },
+    {
+      "id": "o1342:0",
+      "uid": "28436",
+      "title": "Капитан Гаер",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3104.967186356729,
+      "y": 2202.7730305826217
+    },
+    {
+      "id": "o1343:0",
+      "uid": "29148",
+      "title": "линяющие скорпионы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3121.3931445939106,
+      "y": 1779.796663114138
+    },
+    {
+      "id": "o1344:0",
+      "uid": "29149",
+      "title": "Molting Scorpions",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3121.3931445939106,
+      "y": 1779.796663114138
+    },
+    {
+      "id": "o1345:0",
+      "uid": "20220",
+      "title": "Костяные саперы.",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3126.8684640063047,
+      "y": 82.39799366269145
+    },
+    {
+      "id": "o1346:0",
+      "uid": "23685",
+      "title": "жалохвосты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3154.245061068273,
+      "y": 615.2383526814303
+    },
+    {
+      "id": "o1347:0",
+      "uid": "29254",
+      "title": "линяющие скорпионы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3258.276129903754,
+      "y": 1499.6434846609866
+    },
+    {
+      "id": "o1348:0",
+      "uid": "17816",
+      "title": "Стадо носорогов.",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1922.2981932796758,
+      "y": 373.5375712708684
+    },
+    {
+      "id": "o1349:0",
+      "uid": "17815",
+      "title": "равнинные слоны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1922.2981932796758,
+      "y": 516.3607602862006
+    },
+    {
+      "id": "o1350:0",
+      "uid": "30270",
+      "title": "Xrinchel, именной ур.12^",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3466.338267574717,
+      "y": 1757.823864804087
+    },
+    {
+      "id": "o1351:0",
+      "uid": "1782",
+      "title": "Охргран Фаулгор",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3564.894016997805,
+      "y": 2136.854635652468
+    },
+    {
+      "id": "o1352:0",
+      "uid": "28357",
+      "title": "Сержант Реаг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3597.7459334721675,
+      "y": 1724.8646673390103
+    },
+    {
+      "id": "o1353:0",
+      "uid": "16467",
+      "title": "заблудшие души",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3707.2523217200433,
+      "y": 1790.7830622691638
+    },
+    {
+      "id": "o1354:0",
+      "uid": "23777",
+      "title": "мститель Шин'Ри",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2426.0275792199022,
+      "y": 236.20758183304923
+    },
+    {
+      "id": "o1355:0",
+      "uid": "28388",
+      "title": "Джирок Камень",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2431.5028986322964,
+      "y": 2406.021414950594
+    },
+    {
+      "id": "o1356:0",
+      "uid": "28568",
+      "title": "Ритаск",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2436.97821804469,
+      "y": 521.8539598637133
+    },
+    {
+      "id": "o1357:0",
+      "uid": "28458",
+      "title": "орк-посол",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2458.8794956942647,
+      "y": 2048.9634424122632
+    },
+    {
+      "id": "o1358:0",
+      "uid": "28492",
+      "title": "Капитан Гаргласс",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2458.8794956942647,
+      "y": 335.085174228279
+    },
+    {
+      "id": "o1359:0",
+      "uid": "1131",
+      "title": "Глан Мостин",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2508.1573704058087,
+      "y": 2147.841034807494
+    },
+    {
+      "id": "o1360:0",
+      "uid": "28398",
+      "title": "Капитан Врак Кна",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2535.5339674677775,
+      "y": 1944.592650439521
+    },
+    {
+      "id": "o1361:0",
+      "uid": "1024",
+      "title": "Лейтенант Врах'На",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2541.009286880171,
+      "y": 1944.592650439521
+    },
+    {
+      "id": "o1362:0",
+      "uid": "25692",
+      "title": "Покоритель Ветров",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2623.139078066078,
+      "y": 516.3607602862006
+    },
+    {
+      "id": "o1363:0",
+      "uid": "28397",
+      "title": "Сержант Фого и Капитан Огоф",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2628.6143974784713,
+      "y": 2224.7458288926728
+    },
+    {
+      "id": "o1364:0",
+      "uid": "1060",
+      "title": "Генерал Вар'Тауг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2727.1701469015593,
+      "y": 1917.1266525519572
+    },
+    {
+      "id": "o1365:0",
+      "uid": "24264",
+      "title": "Glan Mostyn",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2738.1207857263466,
+      "y": 1944.592650439521
+    },
+    {
+      "id": "o1366:0",
+      "uid": "29071",
+      "title": "Безмолвное Жало",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2792.8739798502843,
+      "y": 829.4731362044284
+    },
+    {
+      "id": "o1367:0",
+      "uid": "28260",
+      "title": "Безмолвное Жало",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2809.2999380874658,
+      "y": 972.2963252197605
+    },
+    {
+      "id": "o1368:0",
+      "uid": "27740",
+      "title": "Питус",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2989.9854786964597,
+      "y": 1197.5175078977843
+    },
+    {
+      "id": "o1369:0",
+      "uid": "23807",
+      "title": "капрал Кровавого Черепа",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3011.886756346035,
+      "y": 1851.2082576218043
+    },
+    {
+      "id": "o1370:0",
+      "uid": "28396",
+      "title": "Капитан Геар и сержант Раег",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3104.967186356729,
+      "y": 2213.7594297376468
+    },
+    {
+      "id": "o1371:0",
+      "uid": "1114",
+      "title": "Командир Ду'Нар",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2157.7369280126077,
+      "y": 2158.827433962519
+    },
+    {
+      "id": "o1372:0",
+      "uid": "32317",
+      "title": "Капитан Огоф",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2858.5778127990093,
+      "y": 1994.0314466371358
+    },
+    {
+      "id": "o1373:0",
+      "uid": "32582",
+      "title": "Командир Грик'Сна",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2929.7569651601284,
+      "y": 2016.0042449471873
+    },
+    {
+      "id": "o1374:1",
+      "uid": "16723",
+      "title": "лодка",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3366.208392638037,
+      "y": 1087.7634300512925
+    },
+    {
+      "id": "o1374:2",
+      "uid": "16724",
+      "title": "Мастер охоты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3396.0111901840496,
+      "y": 1074.01656139998
+    },
+    {
+      "id": "o1375:0",
+      "uid": "24655",
+      "title": "Лейтенант Силлиан",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3444.4369899251424,
+      "y": 1582.0414783236786
+    },
+    {
+      "id": "o1376:0",
+      "uid": "1101",
+      "title": "Этус Кэсию",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3581.3199752349865,
+      "y": 747.075142541737
+    },
+    {
+      "id": "o1377:0",
+      "uid": "28378",
+      "title": "Герун Понтиан [Патрульный Ополчения] Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3625.1225305341363,
+      "y": 1428.2318901533208
+    },
+    {
+      "id": "o1378:0",
+      "uid": "19932",
+      "title": "Нетет",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3630.5978499465305,
+      "y": 1450.2046884633714
+    },
+    {
+      "id": "o1379:0",
+      "uid": "24129",
+      "title": "Инквизитор Иризан",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3663.4497664208934,
+      "y": 1406.2590918432695
+    },
+    {
+      "id": "o1380:0",
+      "uid": "28391",
+      "title": "Дух Раэгнира",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3668.925085833287,
+      "y": 1021.7351214173756
+    },
+    {
+      "id": "o1381:0",
+      "uid": "29047",
+      "title": "Райнус Кантон [Охотник на орков]",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3685.3510440704677,
+      "y": 2125.8682364974425
+    },
+    {
+      "id": "o1382:0",
+      "uid": "19011",
+      "title": "Cержант Борус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3696.3016828952555,
+      "y": 2103.895438187391
+    },
+    {
+      "id": "o1383:0",
+      "uid": "23754",
+      "title": "Палач Селинди",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3718.20296054483,
+      "y": 1796.2762618466766
+    },
+    {
+      "id": "o1384:0",
+      "uid": "24331",
+      "title": "Ронам Оланск",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2234.3913997861205,
+      "y": 340.5783738057919
+    },
+    {
+      "id": "o1385:0",
+      "uid": "1137",
+      "title": "Кира",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2267.243316260483,
+      "y": 1510.6298838160121
+    },
+    {
+      "id": "o1386:0",
+      "uid": "1110",
+      "title": "Гимбл Когноггин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2305.570552147239,
+      "y": 593.2655543713793
+    },
+    {
+      "id": "o1387:0",
+      "uid": "16725",
+      "title": "Феринк",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2398.650982157933,
+      "y": 1439.2182893083464
+    },
+    {
+      "id": "o1388:0",
+      "uid": "1112",
+      "title": "Канникс Сильверфлейм",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2426.0275792199022,
+      "y": 917.3643294446329
+    },
+    {
+      "id": "o1389:0",
+      "uid": "19934",
+      "title": "Никора",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2513.6326898182024,
+      "y": 285.64637803066415
+    },
+    {
+      "id": "o1390:0",
+      "uid": "28390",
+      "title": "Captain Feralis",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2568.38588394214,
+      "y": 1016.2419218398629
+    },
+    {
+      "id": "o1391:0",
+      "uid": "22238",
+      "title": "Мадам Ви",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2623.139078066078,
+      "y": 999.7623231073242
+    },
+    {
+      "id": "o1392:0",
+      "uid": "1145",
+      "title": "Рыбак Сафия",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2628.6143974784713,
+      "y": 928.3507285996584
+    },
+    {
+      "id": "o1393:0",
+      "uid": "22237",
+      "title": "повариха Мушга",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2628.6143974784713,
+      "y": 933.8439281771712
+    },
+    {
+      "id": "o1394:0",
+      "uid": "22236",
+      "title": "Д.П. Фетерман",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2628.6143974784713,
+      "y": 1049.2011193049393
+    },
+    {
+      "id": "o1395:0",
+      "uid": "16109",
+      "title": "Дранок Байлблад",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2672.416952777621,
+      "y": 2241.225427625211
+    },
+    {
+      "id": "o1396:0",
+      "uid": "28392",
+      "title": "Рилкрик",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2683.367591602409,
+      "y": 988.7759239522991
+    },
+    {
+      "id": "o1397:1",
+      "uid": "1108",
+      "title": "Оплакиваемый Паладин",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2781.912736196319,
+      "y": 577.9218797143719
+    },
+    {
+      "id": "o1397:2",
+      "uid": "20601",
+      "title": "Краофла",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2773.2684171779138,
+      "y": 586.9019933621645
+    },
+    {
+      "id": "o1398:0",
+      "uid": "28048",
+      "title": "страдающий торговец",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3187.096977542635,
+      "y": 2048.9634424122632
+    },
+    {
+      "id": "o1399:0",
+      "uid": "847",
+      "title": "Джил МакМартин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3198.047616367423,
+      "y": 1389.7794931107312
+    },
+    {
+      "id": "o1400:0",
+      "uid": "1121",
+      "title": "Сиан Д'Иор",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3219.9488940169977,
+      "y": 1301.888299870527
+    },
+    {
+      "id": "o1401:0",
+      "uid": "24670",
+      "title": "Хертон Когкерриер",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3356.8318793268418,
+      "y": 571.2927560613283
+    },
+    {
+      "id": "o1402:0",
+      "uid": "28147",
+      "title": "записка на дереве",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3395.159115213598,
+      "y": 807.5003378943775
+    },
+    {
+      "id": "o1403:0",
+      "uid": "1474",
+      "title": "ведра (для квестов на Саботаж)",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3444.4369899251424,
+      "y": 812.9935374718901
+    },
+    {
+      "id": "o1404:0",
+      "uid": "28865",
+      "title": "Сэр Байден Колдторн",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3745.5795576067994,
+      "y": 939.337127754684
+    },
+    {
+      "id": "o1405:0",
+      "uid": "23971",
+      "title": "дорожный указатель для квеста Саботаж",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2311.0458715596333,
+      "y": 714.1159450766604
+    },
+    {
+      "id": "o1407:0",
+      "uid": "28385",
+      "title": "[20] 'Орочья Безделушка'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2551.9599257049586,
+      "y": 1939.099450862008
+    },
+    {
+      "id": "o1408:0",
+      "uid": "1141",
+      "title": "топор на стене",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2573.861203354534,
+      "y": 1021.7351214173756
+    },
+    {
+      "id": "o1409:0",
+      "uid": "1140",
+      "title": "щит на стене",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2579.3365227669274,
+      "y": 1016.2419218398629
+    },
+    {
+      "id": "o1410:0",
+      "uid": "29057",
+      "title": "Лагерь контрабандистов Блэкшилда",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2623.139078066078,
+      "y": 159.30278774787035
+    },
+    {
+      "id": "o1411:0",
+      "uid": "1143",
+      "title": "Спрятанный плакат 'Разыскивается'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2639.5650363032587,
+      "y": 994.2691235298117
+    },
+    {
+      "id": "o1412:0",
+      "uid": "31640",
+      "title": "Статуэтка сэра Вильяма Тароса",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2721.694827489165,
+      "y": 1906.140253396932
+    },
+    {
+      "id": "o1413:0",
+      "uid": "31402",
+      "title": "Freeport Bounty",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2239.866719198514,
+      "y": 2092.9090390323663
+    },
+    {
+      "id": "o1414:0",
+      "uid": "31403",
+      "title": "Freeport Bounty",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1988.002026228401,
+      "y": 1961.0722491720596
+    },
+    {
+      "id": "o1415:0",
+      "uid": "31404",
+      "title": "Freeport Bounty",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2283.669274497664,
+      "y": 1466.68428719591
+    },
+    {
+      "id": "o1416:0",
+      "uid": "31405",
+      "title": "Freeport Bounty",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2338.422468621602,
+      "y": 1378.793093955706
+    },
+    {
+      "id": "o1417:0",
+      "uid": "29258",
+      "title": "В Трущобы.",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3849.6106264422806,
+      "y": 1862.1946567768296
+    },
+    {
+      "id": "o1418:0",
+      "uid": "32770",
+      "title": "Вход в Пещеры Плача",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2294.619913322452,
+      "y": 225.2211826780236
+    },
+    {
+      "id": "o1419:0",
+      "uid": "200800217",
+      "title": "Фамильная усыпальница Стилбона",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3718.20296054483,
+      "y": 1796.2762618466766
+    },
+    {
+      "id": "o9232:base",
+      "uid": "",
+      "title": "Лагерь Дервишей",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 368.7771711600156,
+      "y": 1741.3442660715489
+    },
+    {
+      "id": "o9233:base",
+      "uid": "",
+      "title": "Озеро Охотника на Гиен",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2020.0182360556091,
+      "y": 450.4423653560473
+    },
+    {
+      "id": "o9234:base",
+      "uid": "",
+      "title": "Круг Друидов",
+      "layer": "under",
+      "category": "druid",
+      "uncertain": false,
+      "x": 1199.9018404907977,
+      "y": 1241.4631045178862
+    },
+    {
+      "id": "o9235:base",
+      "uid": "",
+      "title": "Восточный лагерь кочевников",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2256.6961220239773,
+      "y": 351.5647729608174
+    },
+    {
+      "id": "o9236:base",
+      "uid": "",
+      "title": "Забытая Долина",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1447.5880002251363,
+      "y": 1895.1538542419062
+    },
+    {
+      "id": "o9237:base",
+      "uid": "",
+      "title": "Озеро Прайда",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1398.0507682782688,
+      "y": 802.0071383168647
+    },
+    {
+      "id": "o9238:base",
+      "uid": "",
+      "title": "Ультеранские Шпили перемещают к порталу в Небесном Королевстве - портирует в Антонику или Свободные Земли",
+      "layer": "under",
+      "category": "spire",
+      "uncertain": false,
+      "x": 2080.563741768447,
+      "y": 812.9935374718901
+    },
+    {
+      "id": "o9239:base",
+      "uid": "",
+      "title": "Руины Вал'Марр",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1453.0921371081217,
+      "y": 1686.4122702964207
+    },
+    {
+      "id": "o9240:base",
+      "uid": "",
+      "title": "станция 'Затерянный Коньон'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 1403.5549051612543,
+      "y": 2312.637022132877
+    },
+    {
+      "id": "o9241:base",
+      "uid": "",
+      "title": "станция 'Нектулос'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 1095.3232397140766,
+      "y": 626.224751836456
+    },
+    {
+      "id": "o9242:base",
+      "uid": "",
+      "title": "в Темнолесье",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1777.8362132042553,
+      "y": 269.1667792981258
+    },
+    {
+      "id": "o9243:base",
+      "uid": "",
+      "title": "в Лес Нектулос",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 621.9674677773402,
+      "y": 560.3063569063027
+    },
+    {
+      "id": "o9246:base",
+      "uid": "",
+      "title": "Западный лагерь кочевников",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1568.6790116508134,
+      "y": 379.03077084838117
+    },
+    {
+      "id": "o9247:base",
+      "uid": "",
+      "title": "Перекресток",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2666.9416333652284,
+      "y": 994.2691235298117
+    },
+    {
+      "id": "o9248:base",
+      "uid": "",
+      "title": "Собачий Пруд",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 3362.307198739236,
+      "y": 1071.1739176149906
+    },
+    {
+      "id": "o9249:base",
+      "uid": "",
+      "title": "Восточный лагерь кочевников",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2256.2926774356956,
+      "y": 346.0715733833047
+    },
+    {
+      "id": "o9250:base",
+      "uid": "",
+      "title": "Пристань Фрипорта",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3384.208476388811,
+      "y": 521.8539598637133
+    },
+    {
+      "id": "o9251:base",
+      "uid": "",
+      "title": "Пристань контрабандистов",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 2814.7752574998594,
+      "y": 269.1667792981258
+    },
+    {
+      "id": "o9252:base",
+      "uid": "",
+      "title": "Ультеранские Шпили перемещают к порталу в Небесном Королевстве - портирует в Антонику или Свободные Земли",
+      "layer": "under",
+      "category": "spire",
+      "uncertain": false,
+      "x": 2064.656498001914,
+      "y": 802.0071383168647
+    },
+    {
+      "id": "o9253:base",
+      "uid": "",
+      "title": "станция 'Фрипорт'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 2787.398660437891,
+      "y": 373.5375712708684
+    },
+    {
+      "id": "o9254:base",
+      "uid": "",
+      "title": "Кладбище",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3778.431474081162,
+      "y": 939.337127754684
+    },
+    {
+      "id": "o9257:base",
+      "uid": "",
+      "title": "в Западный Фрипорт",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3701.7770023076496,
+      "y": 1417.2454909982953
+    },
+    {
+      "id": "o9258:base",
+      "uid": "",
+      "title": "Кладбище Хаоса",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 3701.7770023076496,
+      "y": 1790.7830622691638
+    },
+    {
+      "id": "o1261:3",
+      "uid": "20373",
+      "title": "Феринк",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2402.8442699386505,
+      "y": 1442.968429548426
+    }
+  ]
+}

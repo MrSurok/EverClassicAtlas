@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "statuses": {
+    "project_contribution": "Project contributor",
+    "source_attribution": "Attribution from source material",
+    "historical_attribution": "Historical attribution",
+    "historical_submission": "Historical submission record",
+    "historical_association_uncertain": "Historical contribution; association with specific material uncertain",
+    "attribution_uncertain": "Attribution uncertain",
+    "historical": "Historical background",
+    "collective_acknowledgment": "Collective acknowledgment",
+    "tool_not_author": "Tool credit only"
+  },
+  "contributors": [
+    {
+      "id": "surok",
+      "name": "Surok",
+      "contributions": [
+        {
+          "ru": "Автор и разработчик проекта",
+          "en": "Project creator and developer",
+          "status": "project_contribution",
+          "source": "Решение проекта / Project decision"
+        },
+        {
+          "ru": "Адаптация EQ2MAP для EverClassic GU34",
+          "en": "EQ2MAP adaptation for EverClassic GU34",
+          "status": "source_attribution",
+          "source": "EQ2MAP/eq2ui_skininfo.xml"
+        }
+      ]
+    },
+    {
+      "id": "@vool",
+      "name": "@vool",
+      "contributions": [
+        {
+          "ru": "Помощь в тестировании и доработке",
+          "en": "Assistance with testing and refinement",
+          "status": "project_contribution",
+          "source": "Решение проекта / Project decision"
+        }
+      ]
+    },
+    {
+      "id": "команда everclassic / everclassic team",
+      "name": "Команда EverClassic / EverClassic Team",
+      "contributions": [
+        {
+          "ru": "Поддержка сообщества",
+          "en": "Community support",
+          "status": "collective_acknowledgment",
+          "source": "Решение проекта / Project decision"
+        }
+      ]
+    },
+    {
+      "id": "игроки everclassic / everclassic players",
+      "name": "Игроки EverClassic / EverClassic players",
+      "contributions": [
+        {
+          "ru": "Поддержка сообщества",
+          "en": "Community support",
+          "status": "collective_acknowledgment",
+          "source": "Решение проекта / Project decision"
+        }
+      ]
+    },
+    {
+      "id": "sony online entertainment",
+      "name": "Sony Online Entertainment",
+      "contributions": [
+        {
+          "ru": "Создание оригинальной игры",
+          "en": "Original game development",
+          "status": "historical",
+          "source": "История игры / Game history"
+        }
+      ]
+    },
+    {
+      "id": "daybreak game company",
+      "name": "Daybreak Game Company",
+      "contributions": [
+        {
+          "ru": "Права на игру в пределах принадлежащих прав",
+          "en": "Game rights within its ownership",
+          "status": "historical",
+          "source": "История игры / Game history"
+        }
+      ]
+    },
+    {
+      "id": "akella / akella online",
+      "name": "Akella / Akella Online",
+      "contributions": [
+        {
+          "ru": "Историческое русское издание и локализация",
+          "en": "Historical Russian edition and localization",
+          "status": "historical",
+          "source": "История игры / Game history"
+        }
+      ]
+    },
+    {
+      "id": "deathbane27",
+      "name": "Deathbane27",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "diztorded",
+      "name": "diztorded",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        },
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "dolby",
+      "name": "Dolby",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "eloa",
+      "name": "Eloa",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "gm9",
+      "name": "gm9",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "jnils",
+      "name": "jnils",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        },
+        {
+          "ru": "Авторство исходного EQ2MAP",
+          "en": "Original EQ2MAP credit",
+          "status": "source_attribution",
+          "source": "EQ2MAP/eq2ui_skininfo.xml"
+        },
+        {
+          "ru": "Развитие POI Finder (Gregorin of Runnyeye)",
+          "en": "POI Finder development (Gregorin of Runnyeye)",
+          "status": "historical_attribution",
+          "source": "https://www.eq2interface.com/downloads/info4495-EQ2MapPOIFinder.html"
+        }
+      ]
+    },
+    {
+      "id": "landiin",
+      "name": "Landiin",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "othesus",
+      "name": "Othesus",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "quib",
+      "name": "Quib",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        },
+        {
+          "ru": "Авторство исходного EQ2MAP",
+          "en": "Original EQ2MAP credit",
+          "status": "source_attribution",
+          "source": "EQ2MAP/eq2ui_skininfo.xml"
+        }
+      ]
+    },
+    {
+      "id": "robertmaill",
+      "name": "RobertMaill",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "ruddles",
+      "name": "Ruddles",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "saintpeter",
+      "name": "SaintPeter",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        },
+        {
+          "ru": "Картография",
+          "en": "Cartography",
+          "status": "historical_attribution",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "taco-man",
+      "name": "taco-man",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "talyns",
+      "name": "Talyns",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "tonyis3l33t",
+      "name": "tonyis3l33t",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "zonx",
+      "name": "Zonx",
+      "contributions": [
+        {
+          "ru": "Команда EQ2MAP",
+          "en": "EQ2MAP team",
+          "status": "historical_attribution",
+          "source": "https://maps.eq2interface.com/index.php?action=credits"
+        }
+      ]
+    },
+    {
+      "id": "norrath.ru",
+      "name": "Norrath.ru",
+      "contributions": [
+        {
+          "ru": "Русский перевод EQ2MAP",
+          "en": "Russian EQ2MAP translation",
+          "status": "source_attribution",
+          "source": "EQ2MAP/eq2ui_skininfo.xml"
+        },
+        {
+          "ru": "Перевод обновлённого руководства",
+          "en": "Updated guide translation",
+          "status": "source_attribution",
+          "source": "infocenter/miscellany/tiwike.xml"
+        }
+      ]
+    },
+    {
+      "id": "treemos",
+      "name": "TreeMos",
+      "contributions": [
+        {
+          "ru": "Оригинальный POI Finder",
+          "en": "Original POI Finder",
+          "status": "historical_attribution",
+          "source": "https://www.eq2interface.com/downloads/info4495-EQ2MapPOIFinder.html"
+        }
+      ]
+    },
+    {
+      "id": "фай д. флоурайт",
+      "name": "Фай Д. Флоурайт",
+      "contributions": [
+        {
+          "ru": "Организация коллективного перевода",
+          "en": "Translation coordination",
+          "status": "historical_association_uncertain",
+          "source": "https://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/"
+        }
+      ]
+    },
+    {
+      "id": "fuego",
+      "name": "Fuego",
+      "contributions": [
+        {
+          "ru": "Русские редакции и инструменты перевода",
+          "en": "Russian editions and translation tools",
+          "status": "historical_association_uncertain",
+          "source": "https://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/"
+        }
+      ]
+    },
+    {
+      "id": "гротмог",
+      "name": "Гротмог",
+      "contributions": [
+        {
+          "ru": "Перевод",
+          "en": "Translation",
+          "status": "historical_association_uncertain",
+          "source": "https://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/"
+        }
+      ]
+    },
+    {
+      "id": "blinna",
+      "name": "Blinna",
+      "contributions": [
+        {
+          "ru": "Перевод",
+          "en": "Translation",
+          "status": "historical_association_uncertain",
+          "source": "https://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/"
+        }
+      ]
+    },
+    {
+      "id": "lionzi",
+      "name": "Lionzi",
+      "contributions": [
+        {
+          "ru": "Перевод POI Finder",
+          "en": "POI Finder translation",
+          "status": "historical_association_uncertain",
+          "source": "https://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/"
+        }
+      ]
+    },
+    {
+      "id": "ever2quest",
+      "name": "Ever2Quest",
+      "contributions": [
+        {
+          "ru": "Историческая русская редакция",
+          "en": "Historical Russian edition",
+          "status": "source_attribution",
+          "source": "EQ2MAP/EQ2MAP-README.txt"
+        }
+      ]
+    },
+    {
+      "id": "tarindel",
+      "name": "Tarindel",
+      "contributions": [
+        {
+          "ru": "Оригинальное руководство «Хочу все знать»",
+          "en": "Original guide",
+          "status": "source_attribution",
+          "source": "infocenter/miscellany/tiwike.xml"
+        }
+      ]
+    },
+    {
+      "id": "lodrelhai",
+      "name": "Lodrelhai",
+      "contributions": [
+        {
+          "ru": "Переработка руководства",
+          "en": "Guide revision",
+          "status": "source_attribution",
+          "source": "infocenter/miscellany/tiwike.xml"
+        }
+      ]
+    },
+    {
+      "id": "dinheru",
+      "name": "Dinheru",
+      "contributions": [
+        {
+          "ru": "Русский перевод руководства",
+          "en": "Russian guide translation",
+          "status": "source_attribution",
+          "source": "infocenter/miscellany/tiwike.xml"
+        }
+      ]
+    },
+    {
+      "id": "darryl c. burgdorf (dburgdorf)",
+      "name": "Darryl C. Burgdorf (DBurgdorf)",
+      "contributions": [
+        {
+          "ru": "Оригинальный Инфоцентр",
+          "en": "Original Info Center",
+          "status": "historical_attribution",
+          "source": "https://eq2interface.com/downloads/info4153-MilquetowstInfoCenter.html"
+        }
+      ]
+    },
+    {
+      "id": "eq2interface",
+      "name": "EQ2Interface",
+      "contributions": [
+        {
+          "ru": "Поддержка сообщества",
+          "en": "Community hosting",
+          "status": "historical",
+          "source": "https://www.eq2interface.com/"
+        }
+      ]
+    },
+    {
+      "id": "anthony phipps",
+      "name": "Anthony Phipps",
+      "contributions": [
+        {
+          "ru": "Картография",
+          "en": "Cartography",
+          "status": "historical_attribution",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "trip",
+      "name": "Trip",
+      "contributions": [
+        {
+          "ru": "Картография",
+          "en": "Cartography",
+          "status": "historical_attribution",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "ertoocs mysterywind",
+      "name": "Ertoocs Mysterywind",
+      "contributions": [
+        {
+          "ru": "Картография",
+          "en": "Cartography",
+          "status": "historical_attribution",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "sascha ‘raetsel’ reissner",
+      "name": "Sascha ‘Raetsel’ Reissner",
+      "contributions": [
+        {
+          "ru": "Картография",
+          "en": "Cartography",
+          "status": "historical_attribution",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "braust",
+      "name": "braust",
+      "contributions": [
+        {
+          "ru": "Сбор координат, вариант написания имени",
+          "en": "Coordinate collection; name spelling uncertain",
+          "status": "attribution_uncertain",
+          "source": "Map_Signatures_Evidence.png"
+        }
+      ]
+    },
+    {
+      "id": "sstair",
+      "name": "sstair",
+      "contributions": [
+        {
+          "ru": "Исторические публикации карт KoS; Steve ‘Dormal’ Stair",
+          "en": "Historical KoS map publications; Steve ‘Dormal’ Stair",
+          "status": "historical_association_uncertain",
+          "source": "https://eq2interface.com/forums/showthread.php?p=56474"
+        },
+        {
+          "ru": "Публикация POI: 2 UID в выборке Свободных Земель",
+          "en": "POI submission: 2 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "mythgarr",
+      "name": "Mythgarr",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "geist27",
+      "name": "geist27",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 7 UID в выборке Свободных Земель",
+          "en": "POI submission: 7 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "humudce",
+      "name": "Humudce",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 45 UID в выборке Свободных Земель",
+          "en": "POI submission: 45 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "itanius",
+      "name": "Itanius",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 14 UID в выборке Свободных Земель",
+          "en": "POI submission: 14 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "hemotem",
+      "name": "hemotem",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "kwippie",
+      "name": "kwippie",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "bachaco",
+      "name": "bachaco",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "bfs",
+      "name": "bfs",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "debillus",
+      "name": "Debillus",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "daimyotx",
+      "name": "DaimyoTX",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "derringer",
+      "name": "Derringer",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "dimuyen",
+      "name": "Dimuyen",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "farquhar1975",
+      "name": "farquhar1975",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 2 UID в выборке Свободных Земель",
+          "en": "POI submission: 2 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "rrys",
+      "name": "Rrys",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 4 UID в выборке Свободных Земель",
+          "en": "POI submission: 4 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "wrog",
+      "name": "Wrog",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "slackmessiah",
+      "name": "slackmessiah",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 3 UID в выборке Свободных Земель",
+          "en": "POI submission: 3 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "gmping",
+      "name": "gmping",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "akalia",
+      "name": "Akalia",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "adeyler",
+      "name": "adeyler",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "mydnyt_alyas",
+      "name": "mydnyt_alyas",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "odaalu",
+      "name": "Odaalu",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "mystearia",
+      "name": "Mystearia",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 4 UID в выборке Свободных Земель",
+          "en": "POI submission: 4 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "ccarro63",
+      "name": "ccarro63",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "xiadarkelf",
+      "name": "Xiadarkelf",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "mottoko",
+      "name": "Mottoko",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "sirveyor",
+      "name": "Sirveyor",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 2 UID в выборке Свободных Земель",
+          "en": "POI submission: 2 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "numi",
+      "name": "Numi",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "buyirugh",
+      "name": "Buyirugh",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "ashketsolecist",
+      "name": "AshketSolecist",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "eralynn",
+      "name": "Eralynn",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "sucksuck",
+      "name": "sucksuck",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "nativwomn",
+      "name": "nativwomn",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "xiane",
+      "name": "Xiane",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 14 UID в выборке Свободных Земель",
+          "en": "POI submission: 14 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "patchwork rogue",
+      "name": "patchwork rogue",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "mr_mc_me",
+      "name": "Mr_Mc_Me",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "beano",
+      "name": "beano",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "veruka247",
+      "name": "veruka247",
+      "contributions": [
+        {
+          "ru": "Публикация POI: 1 UID в выборке Свободных Земель",
+          "en": "POI submission: 1 UIDs in the Commonlands sample",
+          "status": "historical_submission",
+          "source": "Atlas_POI_Credits.csv"
+        }
+      ]
+    },
+    {
+      "id": "openai / chatgpt",
+      "name": "OpenAI / ChatGPT",
+      "contributions": [
+        {
+          "ru": "Участие в проектировании архитектуры приложения, разработке программного кода, исследовании игровых данных, подготовке документации и дизайне пользовательского интерфейса.",
+          "en": "Assistance with application architecture, software development, game data research, documentation, and user interface design.",
+          "status": "tool_not_author",
+          "source": "Решение проекта / Project decision"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "contributions": [
+        {
+          "ru": "Хранение кода и сборка",
+          "en": "Code hosting and builds",
+          "status": "tool_not_author",
+          "source": "Решение проекта / Project decision"
+        }
+      ]
+    }
+  ]
+}

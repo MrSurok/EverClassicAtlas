@@ -1,0 +1,5718 @@
+[
+  {
+    "id": "map:tutorial_island02",
+    "name": "Остров Спасения — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Остров Спасения",
+      "The Queen's Colony",
+      "tutorial_island02"
+    ],
+    "levelMin": 1,
+    "levelMax": 6,
+    "action": "open_map",
+    "parentId": "node:2"
+  },
+  {
+    "id": "map:tutorial_island02_epic01",
+    "name": "Испытание Грозмага",
+    "aliases": [
+      "Испытание Грозмага",
+      "Grozmags Trial",
+      "tutorial_island02_epic01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:2"
+  },
+  {
+    "id": "map:qeynos",
+    "name": "Кейнос — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Кейнос",
+      "Qeynos",
+      "qeynos"
+    ],
+    "levelMin": 1,
+    "levelMax": 14,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village06",
+    "name": "Кейнос — Бобблшир",
+    "aliases": [
+      "Бобблшир",
+      "Кейнос: Бобблшир",
+      "Qeynos: The Baubbleshire",
+      "qey_village06"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village03",
+    "name": "Кейнос — Булыжный Двор",
+    "aliases": [
+      "Булыжный Двор",
+      "Кейнос: Булыжный Двор",
+      "Qeynos: Graystone Yard",
+      "qey_village03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_harbor",
+    "name": "Кейнос — Гавань Кейноса",
+    "aliases": [
+      "Гавань Кейноса",
+      "Кейнос: Гавань Кейноса",
+      "Qeynos: Qeynos Harbor",
+      "qey_harbor"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_catacomb02",
+    "name": "Гнездо Паразитов",
+    "aliases": [
+      "Гнездо Паразитов",
+      "Vermins Snye",
+      "qey_catacomb02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village04",
+    "name": "Кейнос — Деревня-у-Замка",
+    "aliases": [
+      "Деревня-у-Замка",
+      "Кейнос: Деревня-у-Замка",
+      "Qeynos: Castleview Hamlet",
+      "qey_village04"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village02",
+    "name": "Кейнос — Звездная Вершина",
+    "aliases": [
+      "Звездная Вершина",
+      "Кейнос: Звездная Вершина",
+      "Qeynos: Starcrest Commune",
+      "qey_village02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village05",
+    "name": "Кейнос — Ивовая Роща",
+    "aliases": [
+      "Ивовая Роща",
+      "Кейнос: Ивовая Роща",
+      "Qeynos: The Willow Wood",
+      "qey_village05"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_adv03_caves_0",
+    "name": "Кейнос: Пещеры — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Кейнос: Пещеры. Уровень 1",
+      "The Caves Level 1",
+      "qey_adv03_caves_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:14"
+  },
+  {
+    "id": "map:qey_adv03_caves_1",
+    "name": "Кейнос: Пещеры — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Кейнос: Пещеры. Уровень 2",
+      "The Caves Level 2",
+      "qey_adv03_caves_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:14"
+  },
+  {
+    "id": "map:qey_catacomb01",
+    "name": "Кейносские Катакомбы",
+    "aliases": [
+      "Кейносские Катакомбы",
+      "The Down Below",
+      "qey_catacomb01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_village01",
+    "name": "Кейнос — Крапивные Трущобы",
+    "aliases": [
+      "Крапивные Трущобы",
+      "Кейнос: Крапивные Трущобы",
+      "Qeynos: Nettleville Hovel",
+      "qey_village01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_adv02_ruins",
+    "name": "Кейнос — Руины",
+    "aliases": [
+      "Руины",
+      "Кейнос: Руины",
+      "The Forest Ruins",
+      "qey_adv02_ruins"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_catacomb03",
+    "name": "Склеп Предательства",
+    "aliases": [
+      "Склеп Предательства",
+      "The Crypt of Betrayal",
+      "qey_catacomb03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_adv01_oakmyst",
+    "name": "Кейнос — Туманная Дубрава",
+    "aliases": [
+      "Туманная Дубрава",
+      "Кейнос: Туманная Дубрава",
+      "Oakmyst Forest",
+      "qey_adv01_oakmyst"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_elddar",
+    "name": "Кейнос — Эльддарская Роща",
+    "aliases": [
+      "Эльддарская Роща",
+      "Кейнос: Эльддарская Роща",
+      "Qeynos: The Elddar Grove",
+      "qey_elddar"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:freeport",
+    "name": "Фрипорт — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Фрипорт",
+      "Freeport",
+      "freeport"
+    ],
+    "levelMin": 1,
+    "levelMax": 14,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_hood05",
+    "name": "Фрипорт — Аллея Длинных Теней",
+    "aliases": [
+      "Аллея Длинных Теней",
+      "Фрипорт: Аллея Длинных Теней",
+      "Freeport: Longshadow Alley",
+      "fprt_hood05"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_sewer03_0",
+    "name": "Береговые Стоки — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Береговые Стоки. Уровень 1",
+      "Edgewater Drains I",
+      "fprt_sewer03_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:26"
+  },
+  {
+    "id": "map:fprt_sewer03_1",
+    "name": "Береговые Стоки — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Береговые Стоки. Уровень 2",
+      "Edgewater Drains II",
+      "fprt_sewer03_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:26"
+  },
+  {
+    "id": "map:fprt_sewer03_2",
+    "name": "Береговые Стоки — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Береговые Стоки. Уровень 3",
+      "Edgewater Drains III",
+      "fprt_sewer03_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:26"
+  },
+  {
+    "id": "map:fprt_hood01",
+    "name": "Фрипорт — Большой Изгиб",
+    "aliases": [
+      "Большой Изгиб",
+      "Фрипорт: Большой Изгиб",
+      "Freeport: Big Bend",
+      "fprt_hood01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_sewer01",
+    "name": "Воровской Путь",
+    "aliases": [
+      "Воровской Путь",
+      "The Thieves Way",
+      "fprt_sewer01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_east",
+    "name": "Фрипорт — Восточный Фрипорт",
+    "aliases": [
+      "Восточный Фрипорт",
+      "Фрипорт: Восточный Фрипорт",
+      "Freeport: East Freeport",
+      "fprt_east"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_adv01_sunken",
+    "name": "Фрипорт — Затопленный Город",
+    "aliases": [
+      "Затопленный Город",
+      "Фрипорт: Затопленный Город",
+      "Freeport: Sunken City",
+      "fprt_adv01_sunken"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_hood02",
+    "name": "Фрипорт — Каменные Ступени",
+    "aliases": [
+      "Каменные Ступени",
+      "Фрипорт: Каменные Ступени",
+      "Freeport: Stonestair Byway",
+      "fprt_hood02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_hood04",
+    "name": "Фрипорт — Квартал Нищих",
+    "aliases": [
+      "Квартал Нищих",
+      "Фрипорт: Квартал Нищих",
+      "Freeport: Beggars Court",
+      "fprt_hood04"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_hood06",
+    "name": "Фрипорт — Квартал Рептилий",
+    "aliases": [
+      "Квартал Рептилий",
+      "Фрипорт: Квартал Рептилий",
+      "Freeport: Scale Yard",
+      "fprt_hood06"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_adv04_ruins",
+    "name": "Фрипорт — Руины",
+    "aliases": [
+      "Руины",
+      "Фрипорт: Руины",
+      "Freeport: The Ruins",
+      "fprt_adv04_ruins"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_north",
+    "name": "Фрипорт — Северный Фрипорт",
+    "aliases": [
+      "Северный Фрипорт",
+      "Фрипорт: Северный Фрипорт",
+      "Freeport: North Freeport",
+      "fprt_north"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "node:39",
+    "name": "Укрытие Гобблрока",
+    "aliases": [
+      "Укрытие Гобблрока",
+      "Gobblerocks Hideout",
+      "fprt_sewer02_"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "folder:problem_maps"
+  },
+  {
+    "id": "map:fprt_hood03",
+    "name": "Фрипорт — Храмовая Улица",
+    "aliases": [
+      "Храмовая Улица",
+      "Фрипорт: Храмовая Улица",
+      "Freeport: Temple Street",
+      "fprt_hood03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_south",
+    "name": "Фрипорт — Южный Фрипорт",
+    "aliases": [
+      "Южный Фрипорт",
+      "Фрипорт: Южный Фрипорт",
+      "Freeport: South Freeport",
+      "fprt_south"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:tutorial_island02_evil",
+    "name": "Аванпост Владыки",
+    "aliases": [
+      "Аванпост Владыки",
+      "Outpost of the Overlord",
+      "tutorial_island02_evil"
+    ],
+    "levelMin": 1,
+    "levelMax": 6,
+    "action": "open_map",
+    "parentId": "node:1"
+  },
+  {
+    "id": "node:44",
+    "name": "Бездна Робких — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 1,
+    "levelMax": 20,
+    "action": "unavailable",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_0",
+    "name": "Бездна Робких — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_1",
+    "name": "Бездна Робких — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_2",
+    "name": "Бездна Робких — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_3",
+    "name": "Бездна Робких — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_4",
+    "name": "Бездна Робких — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_5",
+    "name": "Бездна Робких — Часть 6",
+    "aliases": [
+      "Часть 6",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_5"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "map:exp04_rgn_timorous_deep_6",
+    "name": "Бездна Робких — Часть 7",
+    "aliases": [
+      "Часть 7",
+      "Бездна Робких",
+      "exp04_rgn_timorous_deep_6"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:43"
+  },
+  {
+    "id": "node:53",
+    "name": "Великий Фейдарк — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 1,
+    "levelMax": 20,
+    "action": "unavailable",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_rgn_greater_faydark_0",
+    "name": "Великий Фейдарк — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Великий Фейдарк",
+      "Greater Faydark",
+      "exp03_rgn_greater_faydark_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_rgn_greater_faydark_1",
+    "name": "Великий Фейдарк — Великий Фейдарк (зона для новичков)",
+    "aliases": [
+      "Великий Фейдарк (зона для новичков)",
+      "Greater Faydark (Newbie)",
+      "exp03_rgn_greater_faydark_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_rgn_greater_faydark_2",
+    "name": "Келетин — часть 1",
+    "aliases": [
+      "Келетин",
+      "Kelethin",
+      "exp03_rgn_greater_faydark_2",
+      "Великий Фейдарк — Келетин"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_rgn_greater_faydark_3",
+    "name": "Келетин — часть 2",
+    "aliases": [
+      "Келетин",
+      "Kelethin",
+      "exp03_rgn_greater_faydark_3",
+      "Великий Фейдарк — Келетин"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_rgn_greater_faydark_4",
+    "name": "Келетин — часть 3",
+    "aliases": [
+      "Келетин",
+      "Kelethin",
+      "exp03_rgn_greater_faydark_4",
+      "Великий Фейдарк — Келетин"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_dun_crushbone_keep_epic02_boss",
+    "name": "Акадехизм",
+    "aliases": [
+      "Акадехизм",
+      "The Acadechism",
+      "exp03_dun_crushbone_keep_epic02_boss"
+    ],
+    "levelMin": 60,
+    "levelMax": 66,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_dun_crushbone_keep_0",
+    "name": "Крепость Костоломов (основной этаж)",
+    "aliases": [
+      "Крепость Костоломов (основной этаж)",
+      "Crushbone Keep (Main Floor)",
+      "exp03_dun_crushbone_keep_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_dun_felwithe",
+    "name": "Новая Тунария (Фелвит)",
+    "aliases": [
+      "Новая Тунария (Фелвит)",
+      "Felwithe",
+      "exp03_dun_felwithe"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:darklight_wood",
+    "name": "Темнолесье",
+    "aliases": [
+      "Темнолесье",
+      "Darklight Wood",
+      "darklight_wood"
+    ],
+    "levelMin": 1,
+    "levelMax": 20,
+    "action": "open_map",
+    "parentId": "node:1"
+  },
+  {
+    "id": "node:64",
+    "name": "Антоника — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 10,
+    "levelMax": 20,
+    "action": "unavailable",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:antonica_0",
+    "name": "Антоника — Западная часть",
+    "aliases": [
+      "Западная часть",
+      "Антоника (Запад)",
+      "Antonica West",
+      "antonica_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:antonica_1",
+    "name": "Антоника — Восточная часть",
+    "aliases": [
+      "Восточная часть",
+      "Антоника (Восток)",
+      "Antonica East",
+      "antonica_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:antonica_2",
+    "name": "Антоника — Пещера гноллов",
+    "aliases": [
+      "Пещера гноллов",
+      "Антоника (Пещера гноллов)",
+      "Antonica Gnoll Cave",
+      "antonica_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:antonica_epic02_firemyst",
+    "name": "Ров Огненных Туманов",
+    "aliases": [
+      "Ров Огненных Туманов",
+      "Firemyst Gully",
+      "antonica_epic02_firemyst"
+    ],
+    "levelMin": 15,
+    "levelMax": 20,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:befallen_0",
+    "name": "Крепость Бурь — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Крепость Бурь. Уровень 1",
+      "Stormhold Level 1",
+      "befallen_0"
+    ],
+    "levelMin": 16,
+    "levelMax": 24,
+    "action": "open_map",
+    "parentId": "node:69"
+  },
+  {
+    "id": "map:befallen_1",
+    "name": "Крепость Бурь — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Крепость Бурь. Уровень 2",
+      "Stormhold Level 2",
+      "befallen_1"
+    ],
+    "levelMin": 16,
+    "levelMax": 24,
+    "action": "open_map",
+    "parentId": "node:69"
+  },
+  {
+    "id": "map:befallen_2",
+    "name": "Крепость Бурь — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Крепость Бурь. Уровень 3",
+      "Stormhold Level 3",
+      "befallen_2"
+    ],
+    "levelMin": 16,
+    "levelMax": 24,
+    "action": "open_map",
+    "parentId": "node:69"
+  },
+  {
+    "id": "map:befallen_3",
+    "name": "Крепость Бурь — Уровень 4",
+    "aliases": [
+      "Уровень 4",
+      "Крепость Бурь. Уровень 4",
+      "Stormhold Level 4",
+      "befallen_3"
+    ],
+    "levelMin": 16,
+    "levelMax": 24,
+    "action": "open_map",
+    "parentId": "node:69"
+  },
+  {
+    "id": "node:74",
+    "name": "Катакомбы Обречённых",
+    "aliases": [
+      "Катакомбы Обречённых",
+      "Condemned Catacombs",
+      "qey_catacomb01_"
+    ],
+    "levelMin": 25,
+    "levelMax": 32,
+    "action": "open_map",
+    "parentId": "folder:problem_maps"
+  },
+  {
+    "id": "map:antonica_catacomb01",
+    "name": "Антоника — катакомбы",
+    "aliases": [
+      "Антоника — катакомбы",
+      "antonica_catacomb01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "map:antonica_epic01_vale",
+    "name": "Расколотый Дол",
+    "aliases": [
+      "Расколотый Дол",
+      "Shattered Vale",
+      "antonica_epic01_vale"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:63"
+  },
+  {
+    "id": "node:78",
+    "name": "Свободные Земли — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 10,
+    "levelMax": 20,
+    "action": "unavailable",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:commonlands_0",
+    "name": "Свободные Земли — Западная часть",
+    "aliases": [
+      "Западная часть",
+      "Свободные Земли (Запад)",
+      "Commonlands West",
+      "commonlands_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:commonlands_1",
+    "name": "Свободные Земли — Восточная часть",
+    "aliases": [
+      "Восточная часть",
+      "Свободные Земли (Восток)",
+      "Commonlands East",
+      "commonlands_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:wailingcaves_0",
+    "name": "Пещеры Плача — (Запад)",
+    "aliases": [
+      "(Запад)",
+      "Пещеры Плача (Запад)",
+      "The Wailing Caves (West)",
+      "wailingcaves_0"
+    ],
+    "levelMin": 11,
+    "levelMax": 18,
+    "action": "open_map",
+    "parentId": "node:81"
+  },
+  {
+    "id": "map:wailingcaves_1",
+    "name": "Пещеры Плача — (Восток)",
+    "aliases": [
+      "(Восток)",
+      "Пещеры Плача (Восток)",
+      "The Wailing Caves (East)",
+      "wailingcaves_1"
+    ],
+    "levelMin": 11,
+    "levelMax": 18,
+    "action": "open_map",
+    "parentId": "node:81"
+  },
+  {
+    "id": "map:blackburrow_0",
+    "name": "Черная Нора — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Черная Нора. Уровень 1",
+      "Blackburrow Level 1",
+      "blackburrow_0"
+    ],
+    "levelMin": 12,
+    "levelMax": 19,
+    "action": "open_map",
+    "parentId": "node:84"
+  },
+  {
+    "id": "map:blackburrow_1",
+    "name": "Черная Нора — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Черная Нора. Уровень 2",
+      "Blackburrow Level 2",
+      "blackburrow_1"
+    ],
+    "levelMin": 12,
+    "levelMax": 19,
+    "action": "open_map",
+    "parentId": "node:84"
+  },
+  {
+    "id": "map:blackburrow_2",
+    "name": "Черная Нора — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Черная Нора. Уровень 3",
+      "Blackburrow Level 3",
+      "blackburrow_2"
+    ],
+    "levelMin": 12,
+    "levelMax": 19,
+    "action": "open_map",
+    "parentId": "node:84"
+  },
+  {
+    "id": "map:cmmn_epic02_mage",
+    "name": "Извечное Ущелье",
+    "aliases": [
+      "Извечное Ущелье",
+      "The Eternal Gorge",
+      "cmmn_epic02_mage"
+    ],
+    "levelMin": 17,
+    "levelMax": 22,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:fallengate",
+    "name": "Павшие Врата",
+    "aliases": [
+      "Павшие Врата",
+      "Fallen Gate",
+      "fallengate"
+    ],
+    "levelMin": 18,
+    "levelMax": 26,
+    "action": "open_map",
+    "parentId": "node:89"
+  },
+  {
+    "id": "map:exp05_dun_befallen_forsaken",
+    "name": "Befallen — Forsaken (TSO)",
+    "aliases": [
+      "Befallen — инстансы TSO",
+      "exp05_dun_befallen_forsaken"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:cmmn_epic01_orc",
+    "name": "Долина Кровавого Черепа",
+    "aliases": [
+      "Долина Кровавого Черепа",
+      "Blood Skull Valley",
+      "cmmn_epic01_orc"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:fprt_sewer02",
+    "name": "Змеиная Канализация",
+    "aliases": [
+      "Змеиная Канализация",
+      "The Serpent Sewer",
+      "fprt_sewer02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:commonlands_sewer01",
+    "name": "Свободные земли — канализация",
+    "aliases": [
+      "Свободные земли — канализация",
+      "commonlands_sewer01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:77"
+  },
+  {
+    "id": "map:exp03_rgn_butcherblock",
+    "name": "Горы Батчерблока — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Горы Батчерблока",
+      "Butcherblock Mountains",
+      "exp03_rgn_butcherblock"
+    ],
+    "levelMin": 20,
+    "levelMax": 35,
+    "action": "open_map",
+    "parentId": "node:95"
+  },
+  {
+    "id": "map:exp03_dun_kaladim",
+    "name": "Каладим",
+    "aliases": [
+      "Каладим",
+      "Kaladim",
+      "exp03_dun_kaladim"
+    ],
+    "levelMin": 30,
+    "levelMax": 40,
+    "action": "open_map",
+    "parentId": "node:97"
+  },
+  {
+    "id": "map:exp03_dun_estate_of_unrest_0",
+    "name": "Поместье Беспокойства / Estate of Unrest — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Поместье Беспокойства / Estate of Unrest",
+      "exp03_dun_estate_of_unrest_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:99"
+  },
+  {
+    "id": "map:exp03_dun_estate_of_unrest_1",
+    "name": "Поместье Беспокойства / Estate of Unrest — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Поместье Беспокойства / Estate of Unrest",
+      "exp03_dun_estate_of_unrest_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:99"
+  },
+  {
+    "id": "map:exp03_dun_estate_of_unrest_2",
+    "name": "Поместье Беспокойства / Estate of Unrest — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Поместье Беспокойства / Estate of Unrest",
+      "exp03_dun_estate_of_unrest_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:99"
+  },
+  {
+    "id": "map:exp03_dun_estate_of_unrest_3",
+    "name": "Поместье Беспокойства / Estate of Unrest — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Поместье Беспокойства / Estate of Unrest",
+      "exp03_dun_estate_of_unrest_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:99"
+  },
+  {
+    "id": "map:exp03_dun_estate_of_unrest_4",
+    "name": "Поместье Беспокойства / Estate of Unrest — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Поместье Беспокойства / Estate of Unrest",
+      "exp03_dun_estate_of_unrest_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:99"
+  },
+  {
+    "id": "map:steppes",
+    "name": "Громовые Степи — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Громовые Степи",
+      "Thundering Steppes",
+      "steppes"
+    ],
+    "levelMin": 20,
+    "levelMax": 30,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:steppes_epic01_cove",
+    "name": "Бухта разложения",
+    "aliases": [
+      "Бухта разложения",
+      "Cove of Decay",
+      "steppes_epic01_cove"
+    ],
+    "levelMin": 25,
+    "levelMax": 30,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:varsoon_0",
+    "name": "Руины Варсуна — (Восток)",
+    "aliases": [
+      "(Восток)",
+      "Руины Варсуна (Восток)",
+      "Ruins of Varsoon (East)",
+      "varsoon_0"
+    ],
+    "levelMin": 26,
+    "levelMax": 34,
+    "action": "open_map",
+    "parentId": "node:108"
+  },
+  {
+    "id": "map:varsoon_1",
+    "name": "Руины Варсуна — (центр)",
+    "aliases": [
+      "(центр)",
+      "Руины Варсуна (центр)",
+      "Ruins of Varsoon (Center)",
+      "varsoon_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:108"
+  },
+  {
+    "id": "map:varsoon_2",
+    "name": "Руины Варсуна — (Запад)",
+    "aliases": [
+      "(Запад)",
+      "Руины Варсуна (Запад)",
+      "Ruins of Varsoon (West)",
+      "varsoon_2"
+    ],
+    "levelMin": 26,
+    "levelMax": 34,
+    "action": "open_map",
+    "parentId": "node:108"
+  },
+  {
+    "id": "map:orcishwastes_mini01_0",
+    "name": "Залы Таллонской Орды",
+    "aliases": [
+      "Залы Таллонской Орды",
+      "Tallon Hording Halls",
+      "orcishwastes_mini01_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_3",
+    "name": "Расколотая Лапа — дополнительные этажи",
+    "aliases": [
+      "Расколотая Лапа — дополнительные этажи",
+      "adv02_dun_sundered_splitpaw_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:steppes_mini01_pirate",
+    "name": "Тайник пиратов",
+    "aliases": [
+      "Тайник пиратов",
+      "A Pirates Hidden Stash",
+      "steppes_mini01_pirate"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:exile_city",
+    "name": "Убежище",
+    "aliases": [
+      "Убежище",
+      "Haven",
+      "exile_city"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:steppes_mini01",
+    "name": "A Pirates Hidden Stash",
+    "aliases": [
+      "A Pirates Hidden Stash",
+      "steppes_mini01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:nektulos",
+    "name": "Лес Нектулос — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Лес Нектулос",
+      "Nektulos Forest",
+      "nektulos"
+    ],
+    "levelMin": 20,
+    "levelMax": 30,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:nektulos_epic01_cauldroncove",
+    "name": "Котелковая Низина",
+    "aliases": [
+      "Котелковая Низина",
+      "Cauldron Cove and Hollow",
+      "nektulos_epic01_cauldroncove"
+    ],
+    "levelMin": 29,
+    "levelMax": 36,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:nektropos_castle_0",
+    "name": "Замок Нектропос — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Замок Нектропос. Уровень 1",
+      "Nektropos Castle Level 1",
+      "nektropos_castle_0"
+    ],
+    "levelMin": 30,
+    "levelMax": 38,
+    "action": "open_map",
+    "parentId": "node:120"
+  },
+  {
+    "id": "map:nektulos_mini03",
+    "name": "Гнилостные Пещеры",
+    "aliases": [
+      "Гнилостные Пещеры",
+      "Underrot Caverns Moldy Crypt",
+      "nektulos_mini03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:shard_of_hate",
+    "name": "Осколок Ненависти / Shard of Hate",
+    "aliases": [
+      "Осколок Ненависти / Shard of Hate",
+      "shard_of_hate"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:nektulos_mini01",
+    "name": "Склеп Д'Морте",
+    "aliases": [
+      "Склеп Д'Морте",
+      "Unearthing",
+      "nektulos_mini01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:nektulos_mini02",
+    "name": "Ужасная Лощина",
+    "aliases": [
+      "Ужасная Лощина",
+      "Dire Hollow - Grim Tidings",
+      "nektulos_mini02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:117"
+  },
+  {
+    "id": "map:mod01_dun_tombs_of_night_0",
+    "name": "Усыпальницы Ночи — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Усыпальницы Ночи. Уровень 1",
+      "Tombs of Night I",
+      "mod01_dun_tombs_of_night_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:126"
+  },
+  {
+    "id": "map:mod01_dun_tombs_of_night_1",
+    "name": "Усыпальницы Ночи — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Усыпальницы Ночи. Уровень 2",
+      "Tombs of Night II",
+      "mod01_dun_tombs_of_night_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:126"
+  },
+  {
+    "id": "map:mod01_dun_tombs_of_night_2",
+    "name": "Усыпальницы Ночи — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Усыпальницы Ночи. Уровень 3",
+      "Tombs of Night III",
+      "mod01_dun_tombs_of_night_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:126"
+  },
+  {
+    "id": "node:131",
+    "name": "Зачарованные Земли — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 30,
+    "levelMax": 40,
+    "action": "unavailable",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:enchanted_0",
+    "name": "Зачарованные Земли — Восточная часть",
+    "aliases": [
+      "Восточная часть",
+      "Зачарованные Земли (Восток)",
+      "The Enchanted Lands East",
+      "enchanted_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:enchanted_1",
+    "name": "Зачарованные Земли — Западная часть",
+    "aliases": [
+      "Западная часть",
+      "Зачарованные Земли (Запад)",
+      "The Enchanted Lands West",
+      "enchanted_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:enchanted_mini01_1",
+    "name": "Пещера Спутанных Стеблей",
+    "aliases": [
+      "Пещера Спутанных Стеблей",
+      "Cavern of Tangled Weeds",
+      "enchanted_mini01_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:runnyeye",
+    "name": "Цитадель Плачущего Ока",
+    "aliases": [
+      "Цитадель Плачущего Ока",
+      "Runnyeye Citadel",
+      "runnyeye"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:enchanted_mini01_0",
+    "name": "The Caves of Wonder",
+    "aliases": [
+      "The Caves of Wonder",
+      "enchanted_mini01_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:130"
+  },
+  {
+    "id": "map:orcishwastes",
+    "name": "Зек, Орочьи Пустоши — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Зек, Орочьи Пустоши",
+      "Zek",
+      "orcishwastes"
+    ],
+    "levelMin": 30,
+    "levelMax": 40,
+    "action": "open_map",
+    "parentId": "node:137"
+  },
+  {
+    "id": "map:orcishwastes_0",
+    "name": "Зек, Орочьи Пустоши — Шахта Алого Кулака. Уровень 1",
+    "aliases": [
+      "Шахта Алого Кулака. Уровень 1",
+      "Zek Mines Level 1",
+      "orcishwastes_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:137"
+  },
+  {
+    "id": "map:orcishwastes_1",
+    "name": "Зек, Орочьи Пустоши — Шахта Алого Кулака. Уровень 2",
+    "aliases": [
+      "Шахта Алого Кулака. Уровень 2",
+      "Zek Mines Level 2",
+      "orcishwastes_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:137"
+  },
+  {
+    "id": "map:orcishwastes_2",
+    "name": "Зек, Орочьи Пустоши — Шахта Алого Кулака. Уровень 3",
+    "aliases": [
+      "Шахта Алого Кулака. Уровень 3",
+      "Zek Mines Level 3",
+      "orcishwastes_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:137"
+  },
+  {
+    "id": "map:orcishwastes_mini01_1",
+    "name": "Суллонские Шахты",
+    "aliases": [
+      "Суллонские Шахты",
+      "Sullon Mines",
+      "orcishwastes_mini01_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:137"
+  },
+  {
+    "id": "node:144",
+    "name": "Речной Дол — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 35,
+    "levelMax": 45,
+    "action": "unavailable",
+    "parentId": "node:143"
+  },
+  {
+    "id": "map:rivervale_0",
+    "name": "Речной Дол — Западная часть",
+    "aliases": [
+      "Западная часть",
+      "Речной Дол (Запад)",
+      "Rivervale (West)",
+      "rivervale_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:143"
+  },
+  {
+    "id": "map:rivervale_1",
+    "name": "Речной Дол — Восточная часть",
+    "aliases": [
+      "Восточная часть",
+      "Речной Дол (Восток)",
+      "Rivervale (East)",
+      "rivervale_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:143"
+  },
+  {
+    "id": "map:drafling_tower_0",
+    "name": "Башня Драфлинга — (Восток)",
+    "aliases": [
+      "(Восток)",
+      "Башня Драфлинга (Восток)",
+      "Drafling Tower East",
+      "drafling_tower_0"
+    ],
+    "levelMin": 41,
+    "levelMax": 47,
+    "action": "open_map",
+    "parentId": "node:147"
+  },
+  {
+    "id": "map:drafling_tower_1",
+    "name": "Башня Драфлинга — (Запад)",
+    "aliases": [
+      "(Запад)",
+      "Башня Драфлинга (Запад)",
+      "Drafling Tower West",
+      "drafling_tower_1"
+    ],
+    "levelMin": 41,
+    "levelMax": 47,
+    "action": "open_map",
+    "parentId": "node:147"
+  },
+  {
+    "id": "map:drafling_tower_2",
+    "name": "Башня Драфлинга — (Запад)",
+    "aliases": [
+      "(Запад)",
+      "Башня Драфлинга (Запад)",
+      "Drafling Tower West",
+      "drafling_tower_2"
+    ],
+    "levelMin": 41,
+    "levelMax": 47,
+    "action": "open_map",
+    "parentId": "node:147"
+  },
+  {
+    "id": "map:rivervale_epic01_ph01",
+    "name": "rivervale_epic01_ph01",
+    "aliases": [
+      "rivervale_epic01_ph01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:143"
+  },
+  {
+    "id": "map:rivervale_epic02_ph02",
+    "name": "rivervale_epic02_ph02",
+    "aliases": [
+      "rivervale_epic02_ph02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:143"
+  },
+  {
+    "id": "map:exp03_rgn_steamfont",
+    "name": "Стимфонтские Горы — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Стимфонтские горы",
+      "Steamfont Mountains",
+      "exp03_rgn_steamfont"
+    ],
+    "levelMin": 35,
+    "levelMax": 48,
+    "action": "open_map",
+    "parentId": "node:153"
+  },
+  {
+    "id": "map:exp03_rgn_steamfont_0",
+    "name": "Стимфонтские шахты — часть 1",
+    "aliases": [
+      "Стимфонтские шахты",
+      "Steamfont Mines",
+      "exp03_rgn_steamfont_0",
+      "Стимфонтские Горы — Стимфонтские шахты"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:153"
+  },
+  {
+    "id": "map:exp03_rgn_steamfont_1",
+    "name": "Стимфонтские шахты — часть 2",
+    "aliases": [
+      "Стимфонтские шахты",
+      "Steamfont Mines",
+      "exp03_rgn_steamfont_1",
+      "Стимфонтские Горы — Стимфонтские шахты"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:153"
+  },
+  {
+    "id": "map:exp03_dun_klakanon",
+    "name": "Клак'Анон",
+    "aliases": [
+      "Клак'Анон",
+      "Klak’Anon",
+      "exp03_dun_klakanon"
+    ],
+    "levelMin": 45,
+    "levelMax": 55,
+    "action": "open_map",
+    "parentId": "node:157"
+  },
+  {
+    "id": "map:exp03_rgn_steamfont_epic01_mines",
+    "name": "Шахты Мелдрата",
+    "aliases": [
+      "Шахты Мелдрата",
+      "The Mines of Meldrath",
+      "exp03_rgn_steamfont_epic01_mines"
+    ],
+    "levelMin": 50,
+    "levelMax": 55,
+    "action": "open_map",
+    "parentId": "node:153"
+  },
+  {
+    "id": "node:161",
+    "name": "Фиррот — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 35,
+    "levelMax": 45,
+    "action": "unavailable",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:feerrott_0",
+    "name": "Фиррот — Западная часть",
+    "aliases": [
+      "Западная часть",
+      "Фиррот (Запад)",
+      "Feerrott (West)",
+      "feerrott_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:feerrott_1",
+    "name": "Фиррот — Восточная часть",
+    "aliases": [
+      "Восточная часть",
+      "Фиррот (Восток)",
+      "Feerrott (East)",
+      "feerrott_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:obelisk_of_lostsouls_1",
+    "name": "Обелиск Заблудших Душ — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Обелиск Заблудших Душ. Уровень 1",
+      "Obelisk of Lost Souls - Level 1",
+      "obelisk_of_lostsouls_1"
+    ],
+    "levelMin": 36,
+    "levelMax": 48,
+    "action": "open_map",
+    "parentId": "node:164"
+  },
+  {
+    "id": "map:obelisk_of_lostsouls_2",
+    "name": "Уровень 1а",
+    "aliases": [
+      "Уровень 1",
+      "Обелиск Заблудших Душ. Уровень 1",
+      "Obelisk of Lost Souls - Level 1",
+      "obelisk_of_lostsouls_2",
+      "Обелиск Заблудших Душ — Уровень 1"
+    ],
+    "levelMin": 36,
+    "levelMax": 48,
+    "action": "open_map",
+    "parentId": "node:164"
+  },
+  {
+    "id": "map:obelisk_of_lostsouls_3",
+    "name": "Обелиск Заблудших Душ — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Обелиск Заблудших Душ. Уровень 2",
+      "Obelisk of Lost Souls - Level 2",
+      "obelisk_of_lostsouls_3"
+    ],
+    "levelMin": 36,
+    "levelMax": 48,
+    "action": "open_map",
+    "parentId": "node:164"
+  },
+  {
+    "id": "map:obelisk_of_lostsouls_4",
+    "name": "Обелиск Заблудших Душ — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Обелиск Заблудших Душ. Уровень 3",
+      "Obelisk of Lost Souls - Level 3",
+      "obelisk_of_lostsouls_4"
+    ],
+    "levelMin": 36,
+    "levelMax": 48,
+    "action": "open_map",
+    "parentId": "node:164"
+  },
+  {
+    "id": "map:feerrott_epic02_froglok",
+    "name": "Затерянная деревня Кугуп",
+    "aliases": [
+      "Затерянная деревня Кугуп",
+      "Lost Village of Kugup",
+      "feerrott_epic02_froglok"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:obelisk_of_lostsouls_0",
+    "name": "Обелиск Заблудших Душ (пещера)",
+    "aliases": [
+      "Обелиск Заблудших Душ (пещера)",
+      "Obelisk of Lost Souls - Cave",
+      "obelisk_of_lostsouls_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:feerrott_epic01_temple",
+    "name": "The Trembling Lagoon",
+    "aliases": [
+      "The Trembling Lagoon",
+      "feerrott_epic01_temple"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:160"
+  },
+  {
+    "id": "map:lavastorm",
+    "name": "Лавасторм — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Лавасторм",
+      "Lavastorm",
+      "lavastorm"
+    ],
+    "levelMin": 40,
+    "levelMax": 50,
+    "action": "open_map",
+    "parentId": "node:172"
+  },
+  {
+    "id": "map:lavastorm_0",
+    "name": "Лавасторм — Храм Солусека Ро. Уровень 1",
+    "aliases": [
+      "Храм Солусека Ро. Уровень 1",
+      "Temple of Ro Level 1",
+      "lavastorm_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:172"
+  },
+  {
+    "id": "map:lavastorm_1",
+    "name": "Лавасторм — Храм Солусека Ро. Уровень 2",
+    "aliases": [
+      "Храм Солусека Ро. Уровень 2",
+      "Temple of Ro Level 2",
+      "lavastorm_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:172"
+  },
+  {
+    "id": "node:176",
+    "name": "Лавасторм — Temple of Ro Level 2",
+    "aliases": [
+      "Temple of Ro Level 2",
+      "lavastorm_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "folder:problem_maps"
+  },
+  {
+    "id": "map:solusekseye_0",
+    "name": "Око Солусека — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Око Солусека. Уровень 1",
+      "Soluseks Eye Level 1",
+      "solusekseye_0"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_1",
+    "name": "Око Солусека — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Око Солусека. Уровень 2",
+      "Soluseks Eye Level 2",
+      "solusekseye_1"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_2",
+    "name": "Око Солусека — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Око Солусека. Уровень 3",
+      "Soluseks Eye Level 3",
+      "solusekseye_2"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_3",
+    "name": "Око Солусека — Уровень 4",
+    "aliases": [
+      "Уровень 4",
+      "Око Солусека. Уровень 4",
+      "Soluseks Eye Level 4",
+      "solusekseye_3"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_4",
+    "name": "Око Солусека — Уровень 5",
+    "aliases": [
+      "Уровень 5",
+      "Око Солусека. Уровень 5",
+      "Soluseks Eye Level 5",
+      "solusekseye_4"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_5",
+    "name": "Око Солусека — Уровень 6",
+    "aliases": [
+      "Уровень 6",
+      "Око Солусека. Уровень 6",
+      "Soluseks Eye Level 6",
+      "solusekseye_5"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_6",
+    "name": "Око Солусека — Уровень 7",
+    "aliases": [
+      "Уровень 7",
+      "Око Солусека. Уровень 7",
+      "Soluseks Eye Level 7",
+      "solusekseye_6"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:solusekseye_7",
+    "name": "Око Солусека — Уровень 8",
+    "aliases": [
+      "Уровень 8",
+      "Око Солусека. Уровень 8",
+      "Soluseks Eye Level 8",
+      "solusekseye_7"
+    ],
+    "levelMin": 45,
+    "levelMax": 52,
+    "action": "open_map",
+    "parentId": "node:177"
+  },
+  {
+    "id": "map:lavastorm_epic01_sanctum",
+    "name": "lavastorm_epic01_sanctum",
+    "aliases": [
+      "lavastorm_epic01_sanctum"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:172"
+  },
+  {
+    "id": "map:lavastorm_epic02_gulch",
+    "name": "lavastorm_epic02_gulch",
+    "aliases": [
+      "lavastorm_epic02_gulch"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:172"
+  },
+  {
+    "id": "map:everfrost",
+    "name": "Эверфрост — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Эверфрост",
+      "Everfrost",
+      "everfrost"
+    ],
+    "levelMin": 40,
+    "levelMax": 50,
+    "action": "open_map",
+    "parentId": "node:188"
+  },
+  {
+    "id": "map:permafrost_0",
+    "name": "Пермафрост — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Пермафрост. Уровень 1",
+      "Permafrost Level 1",
+      "permafrost_0"
+    ],
+    "levelMin": 45,
+    "levelMax": 50,
+    "action": "open_map",
+    "parentId": "node:190"
+  },
+  {
+    "id": "map:permafrost_1",
+    "name": "Пермафрост — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Пермафрост. Уровень 2",
+      "Permafrost Level 2",
+      "permafrost_1"
+    ],
+    "levelMin": 45,
+    "levelMax": 50,
+    "action": "open_map",
+    "parentId": "node:190"
+  },
+  {
+    "id": "map:permafrost_2",
+    "name": "Пермафрост — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Пермафрост. Уровень 3",
+      "Permafrost Level 3",
+      "permafrost_2"
+    ],
+    "levelMin": 45,
+    "levelMax": 50,
+    "action": "open_map",
+    "parentId": "node:190"
+  },
+  {
+    "id": "map:everfrost_epic01_menagerie",
+    "name": "Зверинец Мирагула",
+    "aliases": [
+      "Зверинец Мирагула",
+      "Miraguls Menagerie",
+      "everfrost_epic01_menagerie"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:188"
+  },
+  {
+    "id": "map:everfrost_epic02_icespire",
+    "name": "Ледяной Пик",
+    "aliases": [
+      "Ледяной Пик",
+      "Forbidden Sepulcher",
+      "everfrost_epic02_icespire"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:188"
+  },
+  {
+    "id": "map:everfrost_frostfell",
+    "name": "Эверфрост — Frostfell и лабиринт",
+    "aliases": [
+      "Эверфрост — Frostfell и лабиринт",
+      "everfrost_frostfell"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:188"
+  },
+  {
+    "id": "map:everfrost_frostfell_maze_future",
+    "name": "Эверфрост — Frostfell и лабиринт",
+    "aliases": [
+      "Эверфрост — Frostfell и лабиринт",
+      "everfrost_frostfell_maze_future"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:188"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands",
+    "name": "Зыбучие Пески — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Зыбучие Пески",
+      "Sinking Sands",
+      "exp01_rgn_sinking_sands"
+    ],
+    "levelMin": 45,
+    "levelMax": 54,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_0",
+    "name": "Зыбучие Пески — Зыбучие Пески (Крокодильи Пещеры)",
+    "aliases": [
+      "Зыбучие Пески (Крокодильи Пещеры)",
+      "The Croc Caves",
+      "exp01_rgn_sinking_sands_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_1",
+    "name": "Зыбучие Пески — Зыбучие Пески (Крокодильи Пещеры)",
+    "aliases": [
+      "Зыбучие Пески (Крокодильи Пещеры)",
+      "The Croc Caves",
+      "exp01_rgn_sinking_sands_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_2",
+    "name": "Зыбучие Пески — Зыбучие Пески (Крокодильи Пещеры)",
+    "aliases": [
+      "Зыбучие Пески (Крокодильи Пещеры)",
+      "The Croc Caves",
+      "exp01_rgn_sinking_sands_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_3",
+    "name": "Зыбучие Пески — Зыбучие Пески (Крокодильи Пещеры)",
+    "aliases": [
+      "Зыбучие Пески (Крокодильи Пещеры)",
+      "The Croc Caves",
+      "exp01_rgn_sinking_sands_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_4",
+    "name": "Зыбучие Пески — Зыбучие Пески (Крокодильи Пещеры)",
+    "aliases": [
+      "Зыбучие Пески (Крокодильи Пещеры)",
+      "The Croc Caves",
+      "exp01_rgn_sinking_sands_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_dun_living_tombs_0",
+    "name": "Гробницы Неспящих: Торговый Двор",
+    "aliases": [
+      "Гробницы Неспящих: Торговый Двор",
+      "Living Tombs: Trade Court",
+      "exp01_dun_living_tombs_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_rgn_sinking_sands_epic01_lockjaw",
+    "name": "Vault of Dust",
+    "aliases": [
+      "Vault of Dust",
+      "exp01_rgn_sinking_sands_epic01_lockjaw"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp03_rgn_lesser_faydark",
+    "name": "Малый Фейдарк",
+    "aliases": [
+      "Малый Фейдарк",
+      "Lesser Faydark",
+      "exp03_rgn_lesser_faydark"
+    ],
+    "levelMin": 50,
+    "levelMax": 60,
+    "action": "open_map",
+    "parentId": "node:1"
+  },
+  {
+    "id": "map:exp01_rgn_pillars_of_flame",
+    "name": "Столпы Пламени — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Столпы Пламени",
+      "Pillars of Flame",
+      "exp01_rgn_pillars_of_flame"
+    ],
+    "levelMin": 52,
+    "levelMax": 60,
+    "action": "open_map",
+    "parentId": "node:208"
+  },
+  {
+    "id": "map:exp01_dun_clefts_of_rujark_0",
+    "name": "Расселины Руярка — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Расселины Руярка. Уровень 1",
+      "Clefts of Rujark 1",
+      "exp01_dun_clefts_of_rujark_0"
+    ],
+    "levelMin": 50,
+    "levelMax": 57,
+    "action": "open_map",
+    "parentId": "node:210"
+  },
+  {
+    "id": "map:exp01_dun_clefts_of_rujark_1",
+    "name": "Расселины Руярка — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Расселины Руярка. Уровень 2",
+      "Clefts of Rujark 2",
+      "exp01_dun_clefts_of_rujark_1"
+    ],
+    "levelMin": 50,
+    "levelMax": 57,
+    "action": "open_map",
+    "parentId": "node:210"
+  },
+  {
+    "id": "map:exp01_dun_clefts_of_rujark_2",
+    "name": "Расселины Руярка — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Расселины Руярка. Уровень 3",
+      "Clefts of Rujark 3",
+      "exp01_dun_clefts_of_rujark_2"
+    ],
+    "levelMin": 50,
+    "levelMax": 57,
+    "action": "open_map",
+    "parentId": "node:210"
+  },
+  {
+    "id": "map:exp01_rgn_pillars_of_flame_epic01_cazel",
+    "name": "Пристанище Презренного Пера",
+    "aliases": [
+      "Пристанище Презренного Пера",
+      "Scornfeather Roost/Cazel",
+      "exp01_rgn_pillars_of_flame_epic01_cazel"
+    ],
+    "levelMin": 55,
+    "levelMax": 60,
+    "action": "open_map",
+    "parentId": "node:208"
+  },
+  {
+    "id": "map:exp01_dun_shimmering_citadel_0",
+    "name": "Мерцающая Цитадель — подвал (1)",
+    "aliases": [
+      "Мерцающая Цитадель (подвал)",
+      "Shimmering Citadel: Basement",
+      "exp01_dun_shimmering_citadel_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:208"
+  },
+  {
+    "id": "map:adv04_rgn_mystic_lake",
+    "name": "Мистическое Озеро — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Мистическое Озеро",
+      "The Mystic Lake",
+      "adv04_rgn_mystic_lake"
+    ],
+    "levelMin": 55,
+    "levelMax": 66,
+    "action": "open_map",
+    "parentId": "node:216"
+  },
+  {
+    "id": "map:adv04_rgn_village",
+    "name": "Деревня Шин",
+    "aliases": [
+      "Деревня Шин",
+      "Village of Shin",
+      "adv04_rgn_village"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:216"
+  },
+  {
+    "id": "map:exp02_rgn_realm_of_twilight",
+    "name": "Тенистый Лабиринт — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Tenebrous Tangle (Realm of Twilight)",
+      "exp02_rgn_realm_of_twilight"
+    ],
+    "levelMin": 55,
+    "levelMax": 62,
+    "action": "open_map",
+    "parentId": "node:219"
+  },
+  {
+    "id": "map:exp02_dun_lair_of_scale_0",
+    "name": "Храм Чешуи — (верхний уровень)",
+    "aliases": [
+      "(верхний уровень)",
+      "Храм Чешуи (верхний уровень)",
+      "Sanctum of Scaleborne - Upper",
+      "exp02_dun_lair_of_scale_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:221"
+  },
+  {
+    "id": "map:exp02_dun_lair_of_scale_1",
+    "name": "Храм Чешуи — (нижний уровень)",
+    "aliases": [
+      "(нижний уровень)",
+      "Храм Чешуи (нижний уровень)",
+      "Sanctum of Scaleborne - Lower",
+      "exp02_dun_lair_of_scale_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:221"
+  },
+  {
+    "id": "map:exp03_rgn_loping_plains",
+    "name": "Волчьи Равнины — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Волчьи Равнины",
+      "The Loping Plains",
+      "exp03_rgn_loping_plains"
+    ],
+    "levelMin": 60,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:224"
+  },
+  {
+    "id": "map:exp03_dun_mistmoore_catacombs_0",
+    "name": "Катакомбы Мистмура — (нижний уровень)",
+    "aliases": [
+      "(нижний уровень)",
+      "Катакомбы Мистмура (нижний уровень)",
+      "Mistmoore Catacombs (Lower)",
+      "exp03_dun_mistmoore_catacombs_0"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:226"
+  },
+  {
+    "id": "map:exp03_dun_castle_mistmoore_0",
+    "name": "Замок Мистмура (основной этаж)",
+    "aliases": [
+      "Замок Мистмура (основной этаж)",
+      "Castle Mistmoore (Main Floor)",
+      "exp03_dun_castle_mistmoore_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:224"
+  },
+  {
+    "id": "map:exp03_dun_mistmoore_catacombs_1",
+    "name": "Катакомбы Мистмура (основной уровень)",
+    "aliases": [
+      "Катакомбы Мистмура (основной уровень)",
+      "Mistmoore Catacombs (Main)",
+      "exp03_dun_mistmoore_catacombs_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:224"
+  },
+  {
+    "id": "map:exp02_rgn_realm_of_dawn",
+    "name": "Пустынные Небеса — общая карта",
+    "aliases": [
+      "Общая карта",
+      "The Barren Sky (Realm of Dawn)",
+      "exp02_rgn_realm_of_dawn"
+    ],
+    "levelMin": 60,
+    "levelMax": 67,
+    "action": "open_map",
+    "parentId": "node:230"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic02_nest_0",
+    "name": "Гнездо Великого Яйца — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Гнездо Великого Яйца. Уровень 1",
+      "The Nest of the Great Egg Level 1",
+      "exp02_dun_shrines_of_sky_epic02_nest_0"
+    ],
+    "levelMin": 60,
+    "levelMax": 66,
+    "action": "open_map",
+    "parentId": "node:232"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic02_nest_1",
+    "name": "Гнездо Великого Яйца — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Гнездо Великого Яйца. Уровень 2",
+      "The Nest of the Great Egg Level 2",
+      "exp02_dun_shrines_of_sky_epic02_nest_1"
+    ],
+    "levelMin": 60,
+    "levelMax": 66,
+    "action": "open_map",
+    "parentId": "node:232"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic02_nest_2",
+    "name": "Гнездо Великого Яйца — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Гнездо Великого Яйца. Уровень 3",
+      "The Nest of the Great Egg Level 3",
+      "exp02_dun_shrines_of_sky_epic02_nest_2"
+    ],
+    "levelMin": 60,
+    "levelMax": 66,
+    "action": "open_map",
+    "parentId": "node:232"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_0",
+    "name": "Дворец Пробужденных — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Дворец Пробужденных. Уровень 1",
+      "Palace of the Awakened Level 1",
+      "exp02_dun_shrines_of_sky_0"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_1",
+    "name": "Дворец Пробужденных — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Дворец Пробужденных. Уровень 2",
+      "Palace of the Awakened Level 2",
+      "exp02_dun_shrines_of_sky_1"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_2",
+    "name": "Дворец Пробужденных — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Дворец Пробужденных. Уровень 3",
+      "Palace of the Awakened Level 3",
+      "exp02_dun_shrines_of_sky_2"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_3",
+    "name": "Дворец Пробужденных — Уровень 4",
+    "aliases": [
+      "Уровень 4",
+      "Дворец Пробужденных. Уровень 4",
+      "Palace of the Awakened Level 4",
+      "exp02_dun_shrines_of_sky_3"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_4",
+    "name": "Дворец Пробужденных — Уровень 5",
+    "aliases": [
+      "Уровень 5",
+      "Дворец Пробужденных. Уровень 5",
+      "Palace of the Awakened Level 5",
+      "exp02_dun_shrines_of_sky_4"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_5",
+    "name": "Дворец Пробужденных — Уровень 6",
+    "aliases": [
+      "Уровень 6",
+      "Дворец Пробужденных. Уровень 6",
+      "Palace of the Awakened Level 6",
+      "exp02_dun_shrines_of_sky_5"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_6",
+    "name": "Дворец Пробужденных — Уровень 7",
+    "aliases": [
+      "Уровень 7",
+      "Дворец Пробужденных. Уровень 7",
+      "Palace of the Awakened Level 7",
+      "exp02_dun_shrines_of_sky_6"
+    ],
+    "levelMin": 65,
+    "levelMax": 71,
+    "action": "open_map",
+    "parentId": "node:236"
+  },
+  {
+    "id": "map:exp02_rgn_realm_of_night",
+    "name": "Костяная Трясина — общая карта",
+    "aliases": [
+      "Общая карта",
+      "The Bonemire (Realm of Night)",
+      "exp02_rgn_realm_of_night"
+    ],
+    "levelMin": 63,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:244"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_epic01_sepulcher",
+    "name": "Гробница Черной Чешуи",
+    "aliases": [
+      "Гробница Черной Чешуи",
+      "The Blackscale Sepulcher",
+      "exp02_dun_halls_of_fate_epic01_sepulcher"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:244"
+  },
+  {
+    "id": "node:248",
+    "name": "Килонгские Равнины — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 67,
+    "levelMax": 72,
+    "action": "unavailable",
+    "parentId": "node:247"
+  },
+  {
+    "id": "map:exp04_rgn_kylong_plains_0",
+    "name": "Килонгские Равнины — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Килонгские Равнины",
+      "exp04_rgn_kylong_plains_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:247"
+  },
+  {
+    "id": "map:exp04_rgn_kylong_plains_1",
+    "name": "Килонгские Равнины — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Килонгские Равнины",
+      "exp04_rgn_kylong_plains_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:247"
+  },
+  {
+    "id": "map:exp04_rgn_kylong_plains_2",
+    "name": "Килонгские Равнины — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Килонгские Равнины",
+      "exp04_rgn_kylong_plains_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:247"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_0",
+    "name": "Замок Карнора — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Замок Карнора",
+      "exp04_dun_karnors_castle_0"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:252"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_1",
+    "name": "Замок Карнора — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Замок Карнора",
+      "exp04_dun_karnors_castle_1"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:252"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_2",
+    "name": "Замок Карнора — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Замок Карнора",
+      "exp04_dun_karnors_castle_2"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:252"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_3",
+    "name": "Замок Карнора — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Замок Карнора",
+      "exp04_dun_karnors_castle_3"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:252"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_4",
+    "name": "Замок Карнора — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Замок Карнора",
+      "exp04_dun_karnors_castle_4"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:252"
+  },
+  {
+    "id": "map:exp04_dun_chardok_0",
+    "name": "Чардок — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Чардок",
+      "exp04_dun_chardok_0"
+    ],
+    "levelMin": 74,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:258"
+  },
+  {
+    "id": "map:exp04_dun_chardok_1",
+    "name": "Чардок — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Чардок",
+      "exp04_dun_chardok_1"
+    ],
+    "levelMin": 74,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:258"
+  },
+  {
+    "id": "map:exp04_dun_chardok_epic01_throne",
+    "name": "Чардок — тронный зал",
+    "aliases": [
+      "Чардок",
+      "exp04_dun_chardok_epic01_throne"
+    ],
+    "levelMin": 74,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:258"
+  },
+  {
+    "id": "map:exp04_dun_chardok_epic02_prison",
+    "name": "Чардок — тюрьма",
+    "aliases": [
+      "Чардок",
+      "exp04_dun_chardok_epic02_prison"
+    ],
+    "levelMin": 74,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:258"
+  },
+  {
+    "id": "map:exp04_rgn_fens_of_nathsar",
+    "name": "Нафсарские Болота — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Нафсарские Болота",
+      "exp04_rgn_fens_of_nathsar"
+    ],
+    "levelMin": 70,
+    "levelMax": 75,
+    "action": "open_map",
+    "parentId": "node:263"
+  },
+  {
+    "id": "map:exp05_dun_veksar",
+    "name": "Вексар / Veksar",
+    "aliases": [
+      "Вексар / Veksar",
+      "exp05_dun_veksar"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:263"
+  },
+  {
+    "id": "map:exp04_rgn_kunzar_jungle",
+    "name": "Кунзарские Джунгли — общая карта",
+    "aliases": [
+      "Общая карта",
+      "Джунгли Кунзара",
+      "exp04_rgn_kunzar_jungle"
+    ],
+    "levelMin": 72,
+    "levelMax": 77,
+    "action": "open_map",
+    "parentId": "node:266"
+  },
+  {
+    "id": "map:exp04_dun_sebilis_0",
+    "name": "Себилис — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Себилис",
+      "exp04_dun_sebilis_0"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:268"
+  },
+  {
+    "id": "map:exp04_dun_sebilis_epic01_crypt_0",
+    "name": "Себилис — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Себилис",
+      "exp04_dun_sebilis_epic01_crypt_0"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:268"
+  },
+  {
+    "id": "map:exp04_dun_sebilis_1",
+    "name": "Себилис — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Себилис",
+      "exp04_dun_sebilis_1"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:268"
+  },
+  {
+    "id": "map:exp04_dun_sebilis_epic01_crypt_1",
+    "name": "Себилис — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Себилис",
+      "exp04_dun_sebilis_epic01_crypt_1"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:268"
+  },
+  {
+    "id": "map:exp04_dun_sebilis_epic01_crypt_2",
+    "name": "Себилис — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Себилис",
+      "exp04_dun_sebilis_epic01_crypt_2"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "open_map",
+    "parentId": "node:268"
+  },
+  {
+    "id": "node:275",
+    "name": "Ярсатские Пустоши — общая карта",
+    "aliases": [
+      "Общая карта"
+    ],
+    "levelMin": 75,
+    "levelMax": 80,
+    "action": "unavailable",
+    "parentId": "node:274"
+  },
+  {
+    "id": "map:exp04_rgn_jarsath_wastes_0",
+    "name": "Ярсатские Пустоши — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Ярсатские Пустоши",
+      "exp04_rgn_jarsath_wastes_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:274"
+  },
+  {
+    "id": "map:exp04_rgn_jarsath_wastes_1",
+    "name": "Ярсатские Пустоши — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Ярсатские Пустоши",
+      "exp04_rgn_jarsath_wastes_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:274"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_0",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_1",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_2",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_3",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_4",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_veeshans_peak_5",
+    "name": "Пик Виишан / Veeshan’s Peak — Часть 6",
+    "aliases": [
+      "Часть 6",
+      "Пик Виишан / Veeshan’s Peak",
+      "exp04_dun_veeshans_peak_5"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:278"
+  },
+  {
+    "id": "map:exp04_dun_chelsith_epic01_behemoth",
+    "name": "Челсит — рейдовый инстанс (Behemoth)",
+    "aliases": [
+      "Челсит / Chelsith",
+      "exp04_dun_chelsith_epic01_behemoth"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:274"
+  },
+  {
+    "id": "map:neriak",
+    "name": "Нериак",
+    "aliases": [
+      "Нериак",
+      "Neriak",
+      "neriak"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:1"
+  },
+  {
+    "id": "map:nektropos_castle_1",
+    "name": "Замок Нектропос — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Замок Нектропос. Уровень 2",
+      "Nektropos Castle Level 2",
+      "nektropos_castle_1"
+    ],
+    "levelMin": 30,
+    "levelMax": 38,
+    "action": "open_map",
+    "parentId": "node:288"
+  },
+  {
+    "id": "map:nektropos_castle_2",
+    "name": "Замок Нектропос — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Замок Нектропос. Уровень 3",
+      "Nektropos Castle Level 3",
+      "nektropos_castle_2"
+    ],
+    "levelMin": 30,
+    "levelMax": 38,
+    "action": "open_map",
+    "parentId": "node:288"
+  },
+  {
+    "id": "map:deathfist_0",
+    "name": "Цитадель Алого Кулака — (верхний уровень)",
+    "aliases": [
+      "(верхний уровень)",
+      "Цитадель Алого Кулака (верхний уровень)",
+      "Deathfist Citadel Top",
+      "deathfist_0"
+    ],
+    "levelMin": 35,
+    "levelMax": 43,
+    "action": "open_map",
+    "parentId": "node:291"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic01_vaults_0",
+    "name": "Библиотека эль-Арада — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Библиотека эль-Арада. Уровень 1",
+      "The Vaults of El'Arad Level 1",
+      "exp02_dun_shrines_of_sky_epic01_vaults_0"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:293"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic01_vaults_1",
+    "name": "Библиотека эль-Арада — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Библиотека эль-Арада. Уровень 2",
+      "The Vaults of El'Arad Level 2",
+      "exp02_dun_shrines_of_sky_epic01_vaults_1"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:293"
+  },
+  {
+    "id": "map:exp02_dun_shrines_of_sky_epic01_vaults_2",
+    "name": "Библиотека эль-Арада — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Библиотека эль-Арада. Уровень 3",
+      "The Vaults of El'Arad Level 3",
+      "exp02_dun_shrines_of_sky_epic01_vaults_2"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:293"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_1",
+    "name": "Залы Рока — (Север)",
+    "aliases": [
+      "(Север)",
+      "Залы Рока (Север)",
+      "Halls of Fate (North)",
+      "exp02_dun_halls_of_fate_1"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:297"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_2",
+    "name": "Залы Рока — (Юг)",
+    "aliases": [
+      "(Юг)",
+      "Залы Рока (Юг)",
+      "Halls of Fate (South)",
+      "exp02_dun_halls_of_fate_2"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:297"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_epic02_devourer",
+    "name": "Логово Пожирателя",
+    "aliases": [
+      "Логово Пожирателя",
+      "The Den of the Devourer",
+      "exp02_dun_halls_of_fate_epic02_devourer"
+    ],
+    "levelMin": 65,
+    "levelMax": 70,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_obelisk_epic01_blight",
+    "name": "Обелиск Упадка",
+    "aliases": [
+      "Обелиск Упадка",
+      "The Obelisk of Blight",
+      "exp03_dun_obelisk_epic01_blight"
+    ],
+    "levelMin": 67,
+    "levelMax": 72,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_mistmoore_catacombs_epic02_oldcatacombs",
+    "name": "Склеп Вальдуна",
+    "aliases": [
+      "Склеп Вальдуна",
+      "Crypt of Valdoon",
+      "exp03_dun_mistmoore_catacombs_epic02_oldcatacombs"
+    ],
+    "levelMin": 68,
+    "levelMax": 73,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_catacomb_epic01",
+    "name": "Воронье Гнездо",
+    "aliases": [
+      "Воронье Гнездо",
+      "Crows Resting Place",
+      "qey_catacomb_epic01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_catacomb_epic03",
+    "name": "Гнездо Смертоносных Скарабеев",
+    "aliases": [
+      "Гнездо Смертоносных Скарабеев",
+      "The Deathly Scarab Hive",
+      "qey_catacomb_epic03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_catacomb_epic02",
+    "name": "Гробница Йанды",
+    "aliases": [
+      "Гробница Йанды",
+      "Sepulcher of Jhanda",
+      "qey_catacomb_epic02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp04_dun_karnors_castle_epic01_pawbuster",
+    "name": "Замок Карнора — Pawbuster",
+    "aliases": [
+      "Замок Карнора — Pawbuster",
+      "exp04_dun_karnors_castle_epic01_pawbuster"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_castle_mistmoore_epic01_coffinchamber",
+    "name": "Замок Мистмур — Coffin Chamber",
+    "aliases": [
+      "Замок Мистмур — Coffin Chamber",
+      "exp03_dun_castle_mistmoore_epic01_coffinchamber"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_klakanon_epic02_court",
+    "name": "Клак’Анон — Court",
+    "aliases": [
+      "Клак’Анон — Court",
+      "exp03_dun_klakanon_epic02_court"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_x4",
+    "name": "Лаборатория Лорда Виемма",
+    "aliases": [
+      "Лаборатория Лорда Виемма",
+      "The Laboratory of Lord Vyemm",
+      "exp02_dun_halls_of_fate_x4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp02_dun_lair_of_scale_epic02_hallowed_0",
+    "name": "Лекторий Отвращения — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Лекторий Отвращения. Уровень 1",
+      "The Lyceum of Abhorrence Level 1",
+      "exp02_dun_lair_of_scale_epic02_hallowed_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:310"
+  },
+  {
+    "id": "map:exp02_dun_lair_of_scale_epic02_hallowed_1",
+    "name": "Лекторий Отвращения — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Лекторий Отвращения. Уровень 2",
+      "The Lyceum of Abhorrence Level 2",
+      "exp02_dun_lair_of_scale_epic02_hallowed_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:310"
+  },
+  {
+    "id": "map:solusekseye_epic01_nagafen",
+    "name": "Логово Нагафена",
+    "aliases": [
+      "Логово Нагафена",
+      "Soluseks Eye - Nagafens Lair",
+      "solusekseye_epic01_nagafen"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic04",
+    "name": "Логово убийц Темных Клинков",
+    "aliases": [
+      "Логово убийц Темных Клинков",
+      "Darkblade Den",
+      "fprt_sewer_epic04"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:solusekseye_epic03_thyr",
+    "name": "Око Солусека - Thyrs Lair",
+    "aliases": [
+      "Око Солусека - Thyrs Lair",
+      "Soluseks Eye - Thyrs Lair",
+      "solusekseye_epic03_thyr"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:vrsn_epic01_boss",
+    "name": "Палата Бессмертия",
+    "aliases": [
+      "Палата Бессмертия",
+      "Chamber of Immortalilty",
+      "vrsn_epic01_boss"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:runnyeye_epic01_eye",
+    "name": "Палаты Рулгакса",
+    "aliases": [
+      "Палаты Рулгакса",
+      "Chamber of Rulgax",
+      "runnyeye_epic01_eye"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_mistmoore_catacombs_epic01_freethinker",
+    "name": "Тайное Укрытие Вольнодумцев",
+    "aliases": [
+      "Тайное Укрытие Вольнодумцев",
+      "Freethinker Hideout",
+      "exp03_dun_mistmoore_catacombs_epic01_freethinker"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_crushbone_keep_epic01_throne",
+    "name": "Трон Д'Винна",
+    "aliases": [
+      "Трон Д'Винна",
+      "The D'Vinnian Throne",
+      "exp03_dun_crushbone_keep_epic01_throne"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:befallen_epic01",
+    "name": "Усыпальница Доблести",
+    "aliases": [
+      "Усыпальница Доблести",
+      "The Tomb of Valor",
+      "befallen_epic01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp03_dun_felwithe_epic01_throne_0",
+    "name": "Фелвит — тронный зал — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Фелвит — тронный зал",
+      "exp03_dun_felwithe_epic01_throne_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:321"
+  },
+  {
+    "id": "map:exp03_dun_felwithe_epic01_throne_1",
+    "name": "Фелвит — тронный зал — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Фелвит — тронный зал",
+      "exp03_dun_felwithe_epic01_throne_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:321"
+  },
+  {
+    "id": "map:fprt_epic01_storeroom01",
+    "name": "fprt_epic01_storeroom01",
+    "aliases": [
+      "fprt_epic01_storeroom01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_epic02_a01_dungeon01",
+    "name": "fprt_epic02_a01_dungeon01",
+    "aliases": [
+      "fprt_epic02_a01_dungeon01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_epic03_a01_dungeon02",
+    "name": "fprt_epic03_a01_dungeon02",
+    "aliases": [
+      "fprt_epic03_a01_dungeon02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_epic04_a04_academy01",
+    "name": "fprt_epic04_a04_academy01",
+    "aliases": [
+      "fprt_epic04_a04_academy01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_epic05_a02_temple01",
+    "name": "fprt_epic05_a02_temple01",
+    "aliases": [
+      "fprt_epic05_a02_temple01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_hood_epic01",
+    "name": "fprt_hood_epic01",
+    "aliases": [
+      "fprt_hood_epic01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_hood_epic02",
+    "name": "fprt_hood_epic02",
+    "aliases": [
+      "fprt_hood_epic02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_hood_epic03",
+    "name": "fprt_hood_epic03",
+    "aliases": [
+      "fprt_hood_epic03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_hood_epic04",
+    "name": "fprt_hood_epic04",
+    "aliases": [
+      "fprt_hood_epic04"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic01",
+    "name": "fprt_sewer_epic01",
+    "aliases": [
+      "fprt_sewer_epic01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic02",
+    "name": "fprt_sewer_epic02",
+    "aliases": [
+      "fprt_sewer_epic02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic05",
+    "name": "fprt_sewer_epic05",
+    "aliases": [
+      "fprt_sewer_epic05"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic06",
+    "name": "fprt_sewer_epic06",
+    "aliases": [
+      "fprt_sewer_epic06"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic07",
+    "name": "fprt_sewer_epic07",
+    "aliases": [
+      "fprt_sewer_epic07"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic08",
+    "name": "fprt_sewer_epic08",
+    "aliases": [
+      "fprt_sewer_epic08"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic09",
+    "name": "fprt_sewer_epic09",
+    "aliases": [
+      "fprt_sewer_epic09"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp02_dun_lair_of_scale_epic01_seeing",
+    "name": "Lair of Scale — Seeing",
+    "aliases": [
+      "Lair of Scale — Seeing",
+      "exp02_dun_lair_of_scale_epic01_seeing"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:permafrost_epic01_icebound",
+    "name": "permafrost_epic01_icebound",
+    "aliases": [
+      "permafrost_epic01_icebound"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:permafrost_epic02_crypt",
+    "name": "permafrost_epic02_crypt",
+    "aliases": [
+      "permafrost_epic02_crypt"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_catacomb_epic04",
+    "name": "qey_catacomb_epic04",
+    "aliases": [
+      "qey_catacomb_epic04"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_catacomb_epic05",
+    "name": "qey_catacomb_epic05",
+    "aliases": [
+      "qey_catacomb_epic05"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic01_int_p19_cache",
+    "name": "qey_epic01_int_p19_cache",
+    "aliases": [
+      "qey_epic01_int_p19_cache"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic02_village02_bank",
+    "name": "qey_epic02_village02_bank",
+    "aliases": [
+      "qey_epic02_village02_bank"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic03_village03_ph",
+    "name": "qey_epic03_village03_ph",
+    "aliases": [
+      "qey_epic03_village03_ph"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic04_village05_bank",
+    "name": "qey_epic04_village05_bank",
+    "aliases": [
+      "qey_epic04_village05_bank"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic05_village06_scribe",
+    "name": "qey_epic05_village06_scribe",
+    "aliases": [
+      "qey_epic05_village06_scribe"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic06_p12_irontoes",
+    "name": "qey_epic06_p12_irontoes",
+    "aliases": [
+      "qey_epic06_p12_irontoes"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic07_p08_sneeds",
+    "name": "qey_epic07_p08_sneeds",
+    "aliases": [
+      "qey_epic07_p08_sneeds"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic08_p06_voleens",
+    "name": "qey_epic08_p06_voleens",
+    "aliases": [
+      "qey_epic08_p06_voleens"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic09_p02_steel",
+    "name": "qey_epic09_p02_steel",
+    "aliases": [
+      "qey_epic09_p02_steel"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic10_p01_bank",
+    "name": "qey_epic10_p01_bank",
+    "aliases": [
+      "qey_epic10_p01_bank"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic11_p10_arbor",
+    "name": "qey_epic11_p10_arbor",
+    "aliases": [
+      "qey_epic11_p10_arbor"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:qey_epic12_p08_sanctum",
+    "name": "qey_epic12_p08_sanctum",
+    "aliases": [
+      "qey_epic12_p08_sanctum"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:runnyeye_epic02_goblin",
+    "name": "runnyeye_epic02_goblin",
+    "aliases": [
+      "runnyeye_epic02_goblin"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fprt_sewer_epic03",
+    "name": "Serpents Lair",
+    "aliases": [
+      "Serpents Lair",
+      "fprt_sewer_epic03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:solusekseye_epic02_goblin",
+    "name": "solusekseye_epic02_goblin",
+    "aliases": [
+      "solusekseye_epic02_goblin"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:fallengate_epic01_boss",
+    "name": "The Vault of the Fallen",
+    "aliases": [
+      "The Vault of the Fallen",
+      "fallengate_epic01_boss"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:287"
+  },
+  {
+    "id": "map:exp05_dun_befallen_asylum",
+    "name": "Befallen — Asylum (TSO)",
+    "aliases": [
+      "Befallen — инстансы TSO",
+      "exp05_dun_befallen_asylum"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_befallen_cavern",
+    "name": "Befallen — Cavern (TSO)",
+    "aliases": [
+      "Befallen — инстансы TSO",
+      "exp05_dun_befallen_cavern"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp04_world",
+    "name": "Rise of Kunark — общая карта мира",
+    "aliases": [
+      "Rise of Kunark — общая карта мира",
+      "exp04_world"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_silent_city_2",
+    "name": "Безмолвный Город: Двор Храма",
+    "aliases": [
+      "Безмолвный Город: Двор Храма",
+      "Silent City - West (Epic)",
+      "exp01_dun_silent_city_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_silent_city_0",
+    "name": "Безмолвный Город: Залы Войны",
+    "aliases": [
+      "Безмолвный Город: Залы Войны",
+      "Silent City - East",
+      "exp01_dun_silent_city_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_silent_city_1",
+    "name": "Безмолвный Город: Залы Учения",
+    "aliases": [
+      "Безмолвный Город: Залы Учения",
+      "Silent City - Center",
+      "exp01_dun_silent_city_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_guildhall_tier1",
+    "name": "Гильдейский зал Кейноса — Tier 1",
+    "aliases": [
+      "Гильдейский зал Кейноса — Tier 1",
+      "qey_guildhall_tier1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_guildhall_tier2",
+    "name": "Гильдейский зал Кейноса — Tier 2",
+    "aliases": [
+      "Гильдейский зал Кейноса — Tier 2",
+      "qey_guildhall_tier2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_living_tombs_2",
+    "name": "Гробницы Неспящих: Двор Жрицы",
+    "aliases": [
+      "Гробницы Неспящих: Двор Жрицы",
+      "Living Tombs: Princess Court",
+      "exp01_dun_living_tombs_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_dun_living_tombs_1",
+    "name": "Гробницы Неспящих: Двор Резиденции",
+    "aliases": [
+      "Гробницы Неспящих: Двор Резиденции",
+      "Living Tombs: Residence Court",
+      "exp01_dun_living_tombs_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp01_dun_living_tombs_3",
+    "name": "Гробницы Неспящих: Двор Статуи",
+    "aliases": [
+      "Гробницы Неспящих: Двор Статуи",
+      "Living Tombs: Statue Court",
+      "exp01_dun_living_tombs_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:198"
+  },
+  {
+    "id": "map:exp05_dun_guk_stronghold",
+    "name": "Гук — Stronghold (TSO)",
+    "aliases": [
+      "Гук — инстансы TSO",
+      "exp05_dun_guk_stronghold"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_guk_stronghold_raid_0",
+    "name": "Гук — инстансы TSO — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Гук — инстансы TSO",
+      "exp05_dun_guk_stronghold_raid_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:374"
+  },
+  {
+    "id": "map:exp05_dun_guk_stronghold_raid_1",
+    "name": "Гук — инстансы TSO — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Гук — инстансы TSO",
+      "exp05_dun_guk_stronghold_raid_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:374"
+  },
+  {
+    "id": "map:exp05_dun_guk_stronghold_raid_2",
+    "name": "Гук — инстансы TSO — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Гук — инстансы TSO",
+      "exp05_dun_guk_stronghold_raid_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:374"
+  },
+  {
+    "id": "map:exp05_dun_guk_upper",
+    "name": "Гук — Upper (TSO)",
+    "aliases": [
+      "Гук — инстансы TSO",
+      "exp05_dun_guk_upper"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_poets_palace_0",
+    "name": "Дворец Поэтов. Этаж 1",
+    "aliases": [
+      "Дворец Поэтов. Этаж 1",
+      "Poets Palace - First Floor",
+      "exp01_dun_poets_palace_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_poets_palace_1",
+    "name": "Дворец Поэтов. Этаж 2",
+    "aliases": [
+      "Дворец Поэтов. Этаж 2",
+      "Poets Palace - Second Floor",
+      "exp01_dun_poets_palace_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_poets_palace_2",
+    "name": "Дворец Поэтов. Этаж 3",
+    "aliases": [
+      "Дворец Поэтов. Этаж 3",
+      "Poets Palace - Third Floor",
+      "exp01_dun_poets_palace_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_poets_palace_3",
+    "name": "Дворец Поэтов. Этаж 4",
+    "aliases": [
+      "Дворец Поэтов. Этаж 4",
+      "Poets Palace - Forth Floor",
+      "exp01_dun_poets_palace_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_void_palace_0",
+    "name": "Дворец Пустоты / Void Palace — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Дворец Пустоты / Void Palace",
+      "exp05_dun_void_palace_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:383"
+  },
+  {
+    "id": "map:exp05_dun_void_palace_1",
+    "name": "Дворец Пустоты / Void Palace — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Дворец Пустоты / Void Palace",
+      "exp05_dun_void_palace_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:383"
+  },
+  {
+    "id": "map:exp05_dun_void_palace_2",
+    "name": "Дворец Пустоты / Void Palace — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Дворец Пустоты / Void Palace",
+      "exp05_dun_void_palace_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:383"
+  },
+  {
+    "id": "map:exp05_dun_void_palace_raid",
+    "name": "Дворец Пустоты / Void Palace",
+    "aliases": [
+      "Дворец Пустоты / Void Palace",
+      "exp05_dun_void_palace_raid"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp02_dun_halls_of_fate_0",
+    "name": "Залы Рока: Вход",
+    "aliases": [
+      "Залы Рока: Вход",
+      "Halls of Fate (Entrance)",
+      "exp02_dun_halls_of_fate_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:297"
+  },
+  {
+    "id": "map:exp03_dun_castle_mistmoore_2",
+    "name": "Замок Мистмура (подвал)",
+    "aliases": [
+      "Замок Мистмура (подвал)",
+      "Castle Mistmoore (Basement)",
+      "exp03_dun_castle_mistmoore_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:224"
+  },
+  {
+    "id": "map:nektropos_castle_4",
+    "name": "Замок Нектропос — подвал (1)",
+    "aliases": [
+      "Замок Нектропос (подвал)",
+      "Nektropos Castle Basement",
+      "nektropos_castle_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:120"
+  },
+  {
+    "id": "map:nektropos_castle_5",
+    "name": "Замок Нектропос — подвал (2)",
+    "aliases": [
+      "Замок Нектропос (подвал)",
+      "Nektropos Castle Basement",
+      "nektropos_castle_5"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:120"
+  },
+  {
+    "id": "map:adv02_dun_drowned_caverns_0",
+    "name": "Затопленные пещеры / Drowned Caverns — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Затопленные пещеры / Drowned Caverns",
+      "adv02_dun_drowned_caverns_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:392"
+  },
+  {
+    "id": "map:adv02_dun_drowned_caverns_1",
+    "name": "Затопленные пещеры / Drowned Caverns — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Затопленные пещеры / Drowned Caverns",
+      "adv02_dun_drowned_caverns_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:392"
+  },
+  {
+    "id": "map:adv02_dun_drowned_caverns_2",
+    "name": "Затопленные пещеры / Drowned Caverns — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Затопленные пещеры / Drowned Caverns",
+      "adv02_dun_drowned_caverns_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:392"
+  },
+  {
+    "id": "map:adv02_dun_drowned_caverns_3",
+    "name": "Затопленные пещеры / Drowned Caverns — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Затопленные пещеры / Drowned Caverns",
+      "adv02_dun_drowned_caverns_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:392"
+  },
+  {
+    "id": "map:exp03_rgn_emerald_halls_0",
+    "name": "Изумрудные залы / Emerald Halls — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Изумрудные залы / Emerald Halls",
+      "exp03_rgn_emerald_halls_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:397"
+  },
+  {
+    "id": "map:exp03_rgn_emerald_halls_1",
+    "name": "Изумрудные залы / Emerald Halls — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Изумрудные залы / Emerald Halls",
+      "exp03_rgn_emerald_halls_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:397"
+  },
+  {
+    "id": "map:exp03_rgn_emerald_halls_2",
+    "name": "Изумрудные залы / Emerald Halls — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Изумрудные залы / Emerald Halls",
+      "exp03_rgn_emerald_halls_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:397"
+  },
+  {
+    "id": "map:exp03_rgn_emerald_halls_3",
+    "name": "Изумрудные залы / Emerald Halls — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Изумрудные залы / Emerald Halls",
+      "exp03_rgn_emerald_halls_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:397"
+  },
+  {
+    "id": "map:exp05_rgn_innothule_0",
+    "name": "Иннотул / Innothule — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Иннотул / Innothule",
+      "exp05_rgn_innothule_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:402"
+  },
+  {
+    "id": "map:exp05_rgn_innothule_1",
+    "name": "Иннотул / Innothule — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Иннотул / Innothule",
+      "exp05_rgn_innothule_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:402"
+  },
+  {
+    "id": "map:exp05_dun_korsha",
+    "name": "К’Орша / Korsha",
+    "aliases": [
+      "К’Орша / Korsha",
+      "exp05_dun_korsha"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_2r02",
+    "name": "Кейнос: двухкомнатные апартаменты",
+    "aliases": [
+      "Кейнос: двухкомнатные апартаменты",
+      "Qeynos: 2 Room Apartment",
+      "qey_ph_2r02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_0",
+    "name": "Кейнос — залы гильдий — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_1",
+    "name": "Кейнос — залы гильдий — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_2",
+    "name": "Кейнос — залы гильдий — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_3",
+    "name": "Кейнос — залы гильдий — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_4",
+    "name": "Кейнос — залы гильдий — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_guildhall_tier3_5",
+    "name": "Кейнос — залы гильдий — Часть 6",
+    "aliases": [
+      "Часть 6",
+      "Кейнос — залы гильдий",
+      "qey_guildhall_tier3_5"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:407"
+  },
+  {
+    "id": "map:qey_north",
+    "name": "Кейнос: Северный Кейнос",
+    "aliases": [
+      "Кейнос: Северный Кейнос",
+      "Qeynos: North Qeynos",
+      "qey_north"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_adv04_bog",
+    "name": "Кейнос: Торфяное Болото",
+    "aliases": [
+      "Кейнос: Торфяное Болото",
+      "The Peat Bog",
+      "qey_adv04_bog"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:qey_south",
+    "name": "Кейнос: Южный Кейнос",
+    "aliases": [
+      "Кейнос: Южный Кейнос",
+      "Qeynos: South Qeynos",
+      "qey_south"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:5"
+  },
+  {
+    "id": "map:exp03_dun_crushbone_keep_1",
+    "name": "Крепость Костоломов (подвал)",
+    "aliases": [
+      "Крепость Костоломов (подвал)",
+      "Crushbone Keep (Basement)",
+      "exp03_dun_crushbone_keep_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp03_dun_crushbone_keep_2",
+    "name": "Крепость Костоломов (верхний этаж)",
+    "aliases": [
+      "Крепость Костоломов (верхний этаж)",
+      "Crushbone Keep (Upstairs)",
+      "exp03_dun_crushbone_keep_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:52"
+  },
+  {
+    "id": "map:exp01_cty_majdul",
+    "name": "Мадж'Дул",
+    "aliases": [
+      "Мадж'Дул",
+      "MajDul",
+      "exp01_cty_majdul"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_cty_majdul_blades_0",
+    "name": "Мадж’Дул — внутренние помещения — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_blades_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_library_0",
+    "name": "Мадж’Дул — внутренние помещения — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_library_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_truth_0",
+    "name": "Мадж’Дул — внутренние помещения — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_truth_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_blades_1",
+    "name": "Мадж’Дул — внутренние помещения — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_blades_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_library_1",
+    "name": "Мадж’Дул — внутренние помещения — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_library_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_truth_1",
+    "name": "Мадж’Дул — внутренние помещения — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_truth_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_blades_2",
+    "name": "Мадж’Дул — внутренние помещения — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_blades_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:420"
+  },
+  {
+    "id": "map:exp01_cty_majdul_coin",
+    "name": "Мадж’Дул — внутренние помещения",
+    "aliases": [
+      "Мадж’Дул — внутренние помещения",
+      "exp01_cty_majdul_coin"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp01_dun_shimmering_citadel_2",
+    "name": "Мерцающая Цитадель (Дворец)",
+    "aliases": [
+      "Мерцающая Цитадель (Дворец)",
+      "Shimmering Citadel: Palace",
+      "exp01_dun_shimmering_citadel_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:208"
+  },
+  {
+    "id": "map:exp01_dun_shimmering_citadel_1",
+    "name": "Мерцающая Цитадель — подвал (2)",
+    "aliases": [
+      "Мерцающая Цитадель (подвал)",
+      "Shimmering Citadel: Basement",
+      "exp01_dun_shimmering_citadel_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:208"
+  },
+  {
+    "id": "map:world",
+    "name": "Мир",
+    "aliases": [
+      "Мир",
+      "World",
+      "world"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_miragul_lower",
+    "name": "Мирагул — Lower (TSO)",
+    "aliases": [
+      "Мирагул — инстансы TSO",
+      "exp05_dun_miragul_lower"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_miragul_shard",
+    "name": "Мирагул — Shard (TSO)",
+    "aliases": [
+      "Мирагул — инстансы TSO",
+      "exp05_dun_miragul_shard"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_miragul_upper_0",
+    "name": "Мирагул — инстансы TSO — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мирагул — инстансы TSO",
+      "exp05_dun_miragul_upper_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:434"
+  },
+  {
+    "id": "map:exp05_dun_miragul_upper_1",
+    "name": "Мирагул — инстансы TSO — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мирагул — инстансы TSO",
+      "exp05_dun_miragul_upper_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:434"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_abbey_0",
+    "name": "Мистмур — Abbey, часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_abbey_0",
+      "Мистмур — инстансы TSO — Часть 1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:437"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_repository_0",
+    "name": "Мистмур — Repository, часть 1",
+    "aliases": [
+      "Часть 1",
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_repository_0",
+      "Мистмур — инстансы TSO — Часть 1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:437"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_abbey_1",
+    "name": "Мистмур — Abbey, часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_abbey_1",
+      "Мистмур — инстансы TSO — Часть 2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:437"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_repository_1",
+    "name": "Мистмур — Repository, часть 2",
+    "aliases": [
+      "Часть 2",
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_repository_1",
+      "Мистмур — инстансы TSO — Часть 2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:437"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_dragon_raid",
+    "name": "Мистмур — Dragon Raid (TSO)",
+    "aliases": [
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_dragon_raid"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_mistmoore_manor",
+    "name": "Мистмур — Manor (TSO)",
+    "aliases": [
+      "Мистмур — инстансы TSO",
+      "exp05_dun_mistmoore_manor"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_najena_atheneum",
+    "name": "Наджена — Атенеум",
+    "aliases": [
+      "Наджена — Атенеум",
+      "exp05_dun_najena_atheneum"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_najena_forge",
+    "name": "Наджена — инстансы TSO",
+    "aliases": [
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_forge"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp05_dun_najena_hollow_0",
+    "name": "Наджена — инстансы TSO — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_hollow_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:446"
+  },
+  {
+    "id": "map:exp05_dun_najena_hollow_1",
+    "name": "Наджена — инстансы TSO — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_hollow_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:446"
+  },
+  {
+    "id": "map:exp05_dun_najena_hollow_2",
+    "name": "Наджена — инстансы TSO — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_hollow_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:446"
+  },
+  {
+    "id": "map:exp05_dun_najena_hollow_3",
+    "name": "Наджена — инстансы TSO — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_hollow_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:446"
+  },
+  {
+    "id": "map:exp05_dun_najena_hollow_4",
+    "name": "Наджена — инстансы TSO — Часть 5",
+    "aliases": [
+      "Часть 5",
+      "Наджена — инстансы TSO",
+      "exp05_dun_najena_hollow_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:446"
+  },
+  {
+    "id": "map:shard_of_fear",
+    "name": "Осколок Страха / Shard of Fear",
+    "aliases": [
+      "Осколок Страха / Shard of Fear",
+      "shard_of_fear"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:permafrost_3",
+    "name": "Пермафрост (подвал)",
+    "aliases": [
+      "Пермафрост (подвал)",
+      "Permafrost Basement",
+      "permafrost_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:190"
+  },
+  {
+    "id": "map:adv04_dun_endless_0",
+    "name": "Покинутый Город — Уровень 1",
+    "aliases": [
+      "Уровень 1",
+      "Покинутый Город. Уровень 1",
+      "The Forsaken City Level 1",
+      "adv04_dun_endless_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:454"
+  },
+  {
+    "id": "map:adv04_dun_endless_1",
+    "name": "Покинутый Город — Уровень 2",
+    "aliases": [
+      "Уровень 2",
+      "Покинутый Город. Уровень 2",
+      "The Forsaken City Level 2",
+      "adv04_dun_endless_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:454"
+  },
+  {
+    "id": "map:adv04_dun_endless_2",
+    "name": "Покинутый Город — Уровень 3",
+    "aliases": [
+      "Уровень 3",
+      "Покинутый Город. Уровень 3",
+      "The Forsaken City Level 3",
+      "adv04_dun_endless_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:454"
+  },
+  {
+    "id": "map:adv04_dun_endless_3",
+    "name": "Покинутый Город — Уровень 4",
+    "aliases": [
+      "Уровень 4",
+      "Покинутый Город. Уровень 4",
+      "The Forsaken City Level 4",
+      "adv04_dun_endless_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:454"
+  },
+  {
+    "id": "map:adv04_dun_endless_4",
+    "name": "Покинутый Город — Уровень 5",
+    "aliases": [
+      "Уровень 5",
+      "Покинутый Город. Уровень 5",
+      "The Forsaken City Level 5",
+      "adv04_dun_endless_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:454"
+  },
+  {
+    "id": "map:runnyeye_advanced",
+    "name": "Ранниай — усложнённый вариант",
+    "aliases": [
+      "Ранниай — усложнённый вариант",
+      "runnyeye_advanced"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_4",
+    "name": "Расколотая Лапа — дополнительные этажи",
+    "aliases": [
+      "Расколотая Лапа — дополнительные этажи",
+      "adv02_dun_sundered_splitpaw_4"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:mod01_dun_crypt_of_thaen_0",
+    "name": "Склеп Тэна / Crypt of Thaen — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Склеп Тэна / Crypt of Thaen",
+      "mod01_dun_crypt_of_thaen_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:462"
+  },
+  {
+    "id": "map:mod01_dun_crypt_of_thaen_1",
+    "name": "Склеп Тэна / Crypt of Thaen — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Склеп Тэна / Crypt of Thaen",
+      "mod01_dun_crypt_of_thaen_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:462"
+  },
+  {
+    "id": "map:mod01_dun_crypt_of_thaen_2",
+    "name": "Склеп Тэна / Crypt of Thaen — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Склеп Тэна / Crypt of Thaen",
+      "mod01_dun_crypt_of_thaen_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:462"
+  },
+  {
+    "id": "map:fprt_guildhall_tier1",
+    "name": "Фрипорт — залы гильдий",
+    "aliases": [
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_guildhall_tier2_0",
+    "name": "Фрипорт — залы гильдий — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier2_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_guildhall_tier3_0",
+    "name": "Фрипорт — залы гильдий — Часть 1",
+    "aliases": [
+      "Часть 1",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier3_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_guildhall_tier2_1",
+    "name": "Фрипорт — залы гильдий — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier2_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_guildhall_tier3_1",
+    "name": "Фрипорт — залы гильдий — Часть 2",
+    "aliases": [
+      "Часть 2",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier3_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_guildhall_tier3_2",
+    "name": "Фрипорт — залы гильдий — Часть 3",
+    "aliases": [
+      "Часть 3",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier3_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_guildhall_tier3_3",
+    "name": "Фрипорт — залы гильдий — Часть 4",
+    "aliases": [
+      "Часть 4",
+      "Фрипорт — залы гильдий",
+      "fprt_guildhall_tier3_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:467"
+  },
+  {
+    "id": "map:fprt_west",
+    "name": "Фрипорт: Западный Фрипорт",
+    "aliases": [
+      "Фрипорт: Западный Фрипорт",
+      "Freeport: West Freeport",
+      "fprt_west"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_adv02_graveyard",
+    "name": "Фрипорт: Кладбище",
+    "aliases": [
+      "Фрипорт: Кладбище",
+      "Freeport: The Graveyard",
+      "fprt_adv02_graveyard"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:fprt_adv03_sprawl",
+    "name": "Фрипорт: Трущобы",
+    "aliases": [
+      "Фрипорт: Трущобы",
+      "Freeport: The Sprawl",
+      "fprt_adv03_sprawl"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:23"
+  },
+  {
+    "id": "map:cazicthule_0",
+    "name": "Храм Казик-Туле — (Юг)",
+    "aliases": [
+      "(Юг)",
+      "Храм Казик-Туле (Юг)",
+      "Cazic Thule South",
+      "cazicthule_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:477"
+  },
+  {
+    "id": "map:cazicthule_1",
+    "name": "Храм Казик-Туле — (Север)",
+    "aliases": [
+      "(Север)",
+      "Храм Казик-Туле (Север)",
+      "Cazic Thule North",
+      "cazicthule_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:477"
+  },
+  {
+    "id": "map:cazicthule_2",
+    "name": "Храм Казик-Туле (внутренние помещения)",
+    "aliases": [
+      "Храм Казик-Туле (внутренние помещения)",
+      "Cazic Thule Inside",
+      "cazicthule_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:deathfist_1",
+    "name": "Цитадель Алого Кулака (двор)",
+    "aliases": [
+      "Цитадель Алого Кулака (двор)",
+      "Deathfist Citadel Ground",
+      "deathfist_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:291"
+  },
+  {
+    "id": "map:deathfist_2",
+    "name": "Цитадель Алого Кулака (канализация, тюрьма)",
+    "aliases": [
+      "Цитадель Алого Кулака (канализация, тюрьма)",
+      "Deathfist Citadel Sewer - Jail",
+      "deathfist_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:291"
+  },
+  {
+    "id": "map:deathfist_3",
+    "name": "Цитадель Алого Кулака (подвал)",
+    "aliases": [
+      "Цитадель Алого Кулака (подвал)",
+      "Deathfist Citadel Basement",
+      "deathfist_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:291"
+  },
+  {
+    "id": "map:exp04_dun_charasis_north",
+    "name": "Чарасис — север",
+    "aliases": [
+      "Чарасис / Charasis",
+      "exp04_dun_charasis_north"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp04_dun_charasis_south",
+    "name": "Чарасис — юг",
+    "aliases": [
+      "Чарасис / Charasis",
+      "exp04_dun_charasis_south"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:exp04_dun_chelsith",
+    "name": "Челсит",
+    "aliases": [
+      "Челсит / Chelsith",
+      "exp04_dun_chelsith"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:274"
+  },
+  {
+    "id": "node:487",
+    "name": "0rubase",
+    "aliases": [
+      "0rubase"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "folder:problem_maps"
+  },
+  {
+    "id": "map:exp03_dun_castle_mistmoore_1",
+    "name": "Замок Мистмура (верхний этаж)",
+    "aliases": [
+      "Замок Мистмура (верхний этаж)",
+      "Castle Mistmoore (Upstairs)",
+      "exp03_dun_castle_mistmoore_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:224"
+  },
+  {
+    "id": "node:489",
+    "name": "exp03_dun_kaladim.xml",
+    "aliases": [
+      "exp03_dun_kaladim.xml"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "folder:problem_maps"
+  },
+  {
+    "id": "map:fprt_arena",
+    "name": "fprt_arena",
+    "aliases": [
+      "fprt_arena"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_backalley",
+    "name": "fprt_backalley",
+    "aliases": [
+      "fprt_backalley"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_10r_keep001",
+    "name": "fprt_ph_10r_keep001",
+    "aliases": [
+      "fprt_ph_10r_keep001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_1r_innroom001",
+    "name": "fprt_ph_1r_innroom001",
+    "aliases": [
+      "fprt_ph_1r_innroom001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_3r_suiteroom001",
+    "name": "fprt_ph_3r_suiteroom001",
+    "aliases": [
+      "fprt_ph_3r_suiteroom001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_3r01",
+    "name": "fprt_ph_3r01",
+    "aliases": [
+      "fprt_ph_3r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_3r02",
+    "name": "fprt_ph_3r02",
+    "aliases": [
+      "fprt_ph_3r02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_3r03",
+    "name": "fprt_ph_3r03",
+    "aliases": [
+      "fprt_ph_3r03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_4r",
+    "name": "fprt_ph_4r",
+    "aliases": [
+      "fprt_ph_4r"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_4r_residence001",
+    "name": "fprt_ph_4r_residence001",
+    "aliases": [
+      "fprt_ph_4r_residence001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_4r_residence002",
+    "name": "fprt_ph_4r_residence002",
+    "aliases": [
+      "fprt_ph_4r_residence002"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_5r01",
+    "name": "fprt_ph_5r01",
+    "aliases": [
+      "fprt_ph_5r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_7r_lodge001",
+    "name": "fprt_ph_7r_lodge001",
+    "aliases": [
+      "fprt_ph_7r_lodge001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_7r_lodge002",
+    "name": "fprt_ph_7r_lodge002",
+    "aliases": [
+      "fprt_ph_7r_lodge002"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_ph_7r_mansion001",
+    "name": "fprt_ph_7r_mansion001",
+    "aliases": [
+      "fprt_ph_7r_mansion001"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:fprt_tradeskill01",
+    "name": "fprt_tradeskill01",
+    "aliases": [
+      "fprt_tradeskill01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:nektropos_castle_3",
+    "name": "Замок Нектропос. Уровень 4",
+    "aliases": [
+      "Замок Нектропос. Уровень 4",
+      "Уровень 4",
+      "Nektropos Castle Level 4",
+      "nektropos_castle_3"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:120"
+  },
+  {
+    "id": "map:qey_arena",
+    "name": "qey_arena",
+    "aliases": [
+      "qey_arena"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_castle",
+    "name": "qey_castle",
+    "aliases": [
+      "qey_castle"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_1r02",
+    "name": "qey_ph_1r02",
+    "aliases": [
+      "qey_ph_1r02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_2r01",
+    "name": "qey_ph_2r01",
+    "aliases": [
+      "qey_ph_2r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_3r01",
+    "name": "qey_ph_3r01",
+    "aliases": [
+      "qey_ph_3r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_3r02",
+    "name": "qey_ph_3r02",
+    "aliases": [
+      "qey_ph_3r02"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_3r03",
+    "name": "qey_ph_3r03",
+    "aliases": [
+      "qey_ph_3r03"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_5r01",
+    "name": "qey_ph_5r01",
+    "aliases": [
+      "qey_ph_5r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_ph_1r01",
+    "name": "Qeynos: 1 Room Apartment",
+    "aliases": [
+      "Qeynos: 1 Room Apartment",
+      "qey_ph_1r01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:qey_tradeskill01",
+    "name": "Qeynos Tradeskill Area",
+    "aliases": [
+      "Qeynos Tradeskill Area",
+      "qey_tradeskill01"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_2",
+    "name": "Splitpaw Crawler Nest",
+    "aliases": [
+      "Splitpaw Crawler Nest",
+      "adv02_dun_sundered_splitpaw_2"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_0",
+    "name": "Splitpaw Delving into Darkness",
+    "aliases": [
+      "Splitpaw Delving into Darkness",
+      "adv02_dun_sundered_splitpaw_0"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_hub",
+    "name": "Splitpaw Den",
+    "aliases": [
+      "Splitpaw Den",
+      "adv02_dun_sundered_splitpaw_hub"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:adv02_dun_sundered_splitpaw_1",
+    "name": "Splitpaw Upper Tunnels",
+    "aliases": [
+      "Splitpaw Upper Tunnels",
+      "adv02_dun_sundered_splitpaw_1"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:105"
+  },
+  {
+    "id": "map:z_blank",
+    "name": "z_blank",
+    "aliases": [
+      "z_blank"
+    ],
+    "levelMin": null,
+    "levelMax": null,
+    "action": "open_map",
+    "parentId": "node:361"
+  }
+]

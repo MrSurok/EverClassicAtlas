@@ -1,0 +1,102 @@
+{
+  "record": {
+    "node": "rivervale",
+    "title": "Речной Дол",
+    "master": "rivervale_remaster/rivervale_HD_4096.png",
+    "source_sha256": "8af0d38242ea06bc4f6ea36f12aab745674c143b3162502bab9214cbce244d15",
+    "width": 4096,
+    "height": 3147,
+    "source_rows": 136,
+    "matched": 136,
+    "missing_current": 0,
+    "outside": 0,
+    "hidden": 0,
+    "review_points": 136,
+    "current_without_projection": 0,
+    "current_total": 136,
+    "matrix_max_error_hd_px": 6.431098710768743e-13,
+    "tiles": 77,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      1008.0,
+      771.0
+    ],
+    "status": "experimental",
+    "note": "Согласовать масштаб частей, края и авторство; P95 расхождения 56,57."
+  },
+  "source_to_hd": {
+    "rivervale_0": [
+      [
+        5.649655172413793,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.649910233393178,
+        288.14542190305207
+      ]
+    ],
+    "rivervale_1": [
+      [
+        5.620152998420712,
+        6.29819416868081e-05,
+        1640.1854630170412
+      ],
+      [
+        0.02361591808166233,
+        5.63945703031381,
+        0.5799821912941802
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "rivervale",
+      "style_id": "rivervale_0",
+      "origin_x": 0.0,
+      "origin_y": 62.0,
+      "width": 608.0,
+      "height": 709.0,
+      "available_rect": "-110.0,-450.0,340.0,350.0",
+      "priority": null,
+      "png_path": "graphics/6cf04b736020df8cbc27ceb19c7c7e1ea738d07e593ed5a3ce1de736ab6d909c.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.7171052631578947,
+      "sy": 0.7136812411847673,
+      "tx": 77.44736842105263,
+      "ty": 276.9083215796897,
+      "zone_l": -108.0,
+      "zone_t": -388.0,
+      "zone_r": 500.0,
+      "zone_b": 321.0
+    },
+    {
+      "node_id": "rivervale",
+      "style_id": "rivervale_1",
+      "origin_x": 448.0,
+      "origin_y": 0.0,
+      "width": 560.0,
+      "height": 771.0,
+      "available_rect": "380.0,-450.0,920.0,350.0",
+      "priority": "1",
+      "png_path": "graphics/94e15a1e49dea9659e3800729fb60a8cbaf2ce79d47eefc936e036d04383fd7e.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.7785714285714286,
+      "sy": 0.6562905317769131,
+      "tx": -264.7142857142857,
+      "ty": 295.3307392996109,
+      "zone_l": 340.0,
+      "zone_t": -450.0,
+      "zone_r": 900.0,
+      "zone_b": 321.0
+    }
+  ]
+}

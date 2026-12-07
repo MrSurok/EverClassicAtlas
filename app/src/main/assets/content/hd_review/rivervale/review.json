@@ -1,0 +1,1341 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "rivervale",
+  "sourceRevision": "821687341a5e6753d41f9723d0aef418",
+  "sourceSha256": "8af0d38242ea06bc4f6ea36f12aab745674c143b3162502bab9214cbce244d15",
+  "title": "Речной Дол",
+  "note": "Согласовать масштаб частей, края и авторство; P95 расхождения 56,57.",
+  "pointCount": 133,
+  "points": [
+    {
+      "id": "o8343:0",
+      "uid": "22162",
+      "title": "Смотровая площадка влюбленных (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 446.3227586206897,
+      "y": 1293.8294434470376
+    },
+    {
+      "id": "o8344:0",
+      "uid": "19840",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 886.9958620689655,
+      "y": 898.3357271095152
+    },
+    {
+      "id": "o8345:0",
+      "uid": "26014",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 892.6455172413794,
+      "y": 2593.3087971274686
+    },
+    {
+      "id": "o8346:0",
+      "uid": "17696",
+      "title": "кукла портного",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 903.9448275862069,
+      "y": 1904.019748653501
+    },
+    {
+      "id": "o8347:0",
+      "uid": "17706",
+      "title": "Moppet",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 903.9448275862069,
+      "y": 1745.8222621184918
+    },
+    {
+      "id": "o8348:0",
+      "uid": "17697",
+      "title": "Moppet",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 485.8703448275862,
+      "y": 1435.0771992818673
+    },
+    {
+      "id": "o8349:0",
+      "uid": "17701",
+      "title": "кукла рыболова",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1022.5875862068965,
+      "y": 915.2854578096948
+    },
+    {
+      "id": "o8350:0",
+      "uid": "26015",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 497.1696551724138,
+      "y": 1384.2280071813286
+    },
+    {
+      "id": "o8351:0",
+      "uid": "16414",
+      "title": "Rivergate",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1169.4786206896551,
+      "y": 2672.4075403949732
+    },
+    {
+      "id": "o8352:0",
+      "uid": "27676",
+      "title": "Leatherfoot Tales",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1175.128275862069,
+      "y": 2259.964093357271
+    },
+    {
+      "id": "o8353:0",
+      "uid": "19027",
+      "title": "Digs Tall n Short ( The Loom )",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1180.7779310344827,
+      "y": 1740.1723518850988
+    },
+    {
+      "id": "o8354:0",
+      "uid": "1462",
+      "title": "Ткацкий Станок",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1209.0262068965517,
+      "y": 1762.7719928186714
+    },
+    {
+      "id": "o8355:0",
+      "uid": "1467",
+      "title": "Торговая лавка Раундбелла",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1220.3255172413792,
+      "y": 2282.563734290844
+    },
+    {
+      "id": "o8356:0",
+      "uid": "16403",
+      "title": "Юм-юмовая лачуга",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 519.768275862069,
+      "y": 1418.1274685816877
+    },
+    {
+      "id": "o8357:0",
+      "uid": "17699",
+      "title": "Moppet",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1248.5737931034482,
+      "y": 1875.770197486535
+    },
+    {
+      "id": "o8358:0",
+      "uid": "23660",
+      "title": "кукла мэра",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1248.5737931034482,
+      "y": 2745.856373429084
+    },
+    {
+      "id": "o8359:0",
+      "uid": "27675",
+      "title": "Leatherfoot Tales",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1254.223448275862,
+      "y": 1378.5780969479354
+    },
+    {
+      "id": "o8360:0",
+      "uid": "19028",
+      "title": "Of Sea, Sails and Slumber ( Last Part: Get rivergate update ) - Chest",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1265.5227586206897,
+      "y": 2683.7073608617593
+    },
+    {
+      "id": "o8361:0",
+      "uid": "24271",
+      "title": "Торговая лавка Миддлхилла",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1271.1724137931035,
+      "y": 1350.3285457809695
+    },
+    {
+      "id": "o8362:0",
+      "uid": "19007",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1276.8220689655172,
+      "y": 2265.614003590664
+    },
+    {
+      "id": "o8363:0",
+      "uid": "1469",
+      "title": "Middlehills General Store",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1276.8220689655172,
+      "y": 1350.3285457809695
+    },
+    {
+      "id": "o8364:0",
+      "uid": "19010",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1310.72,
+      "y": 2661.1077199281867
+    },
+    {
+      "id": "o8365:0",
+      "uid": "23659",
+      "title": "кукла фермера",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1310.72,
+      "y": 1322.0789946140035
+    },
+    {
+      "id": "o8366:0",
+      "uid": "17705",
+      "title": "кукла рыболова",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1316.3696551724138,
+      "y": 1322.0789946140035
+    },
+    {
+      "id": "o8367:0",
+      "uid": "19008",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1361.566896551724,
+      "y": 1135.6319569120287
+    },
+    {
+      "id": "o8368:0",
+      "uid": "17702",
+      "title": "кукла мэра",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1813.5393103448275,
+      "y": 2096.1166965888688
+    },
+    {
+      "id": "o8369:0",
+      "uid": "22239",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1886.9848275862068,
+      "y": 2593.3087971274686
+    },
+    {
+      "id": "o8370:0",
+      "uid": "22240",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1937.8317241379311,
+      "y": 1248.6301615798923
+    },
+    {
+      "id": "o8371:0",
+      "uid": "21749",
+      "title": "кукла фермера",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 598.8634482758621,
+      "y": 1169.5314183123878
+    },
+    {
+      "id": "o8372:0",
+      "uid": "19009",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2084.7227586206895,
+      "y": 2214.764811490126
+    },
+    {
+      "id": "o8374:0",
+      "uid": "16437",
+      "title": "Смеющаяся Форель",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2333.3075862068968,
+      "y": 1378.5780969479354
+    },
+    {
+      "id": "o8375:0",
+      "uid": "26431",
+      "title": "Рэндо Вайнвивер Для квеста",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 661.0096551724138,
+      "y": 1180.831238779174
+    },
+    {
+      "id": "o8376:0",
+      "uid": "19026",
+      "title": "Kevlins Gear",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 661.0096551724138,
+      "y": 1180.831238779174
+    },
+    {
+      "id": "o8377:0",
+      "uid": "1465",
+      "title": "Котелок Золота",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 661.0096551724138,
+      "y": 1632.8240574506283
+    },
+    {
+      "id": "o8378:0",
+      "uid": "21748",
+      "title": "кукла портного",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 694.9075862068966,
+      "y": 2299.5134649910233
+    },
+    {
+      "id": "o8379:0",
+      "uid": "17707",
+      "title": "Moppet",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 711.856551724138,
+      "y": 2531.1597845601436
+    },
+    {
+      "id": "o8381:0",
+      "uid": "1463",
+      "title": "Фальшивое Золото",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 723.1558620689655,
+      "y": 1864.4703770197486
+    },
+    {
+      "id": "o8382:0",
+      "uid": "1466",
+      "title": "Торговая лавка Каска",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 745.7544827586207,
+      "y": 2259.964093357271
+    },
+    {
+      "id": "o8383:0",
+      "uid": "25858",
+      "title": "Inspectable Box",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 830.4993103448276,
+      "y": 1463.326750448833
+    },
+    {
+      "id": "o8384:0",
+      "uid": "16476",
+      "title": "Трактир \"Посошок\" Для квеста [40] 'Плавание через Клыкастое Море' - осмотрите коробочку на полке",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 836.1489655172414,
+      "y": 1468.976660682226
+    },
+    {
+      "id": "o8385:0",
+      "uid": "19006",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 406.7751724137931,
+      "y": 1649.7737881508078
+    },
+    {
+      "id": "o8386:0",
+      "uid": "26459",
+      "title": "отверженные бандиты, грабители",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 440.67310344827587,
+      "y": 1853.1705565529624
+    },
+    {
+      "id": "o8387:0",
+      "uid": "21031",
+      "title": "Торговец Роузвуд [Различные товары]",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 892.6455172413794,
+      "y": 1915.3195691202873
+    },
+    {
+      "id": "o8388:0",
+      "uid": "21589",
+      "title": "Иви Девшайн",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 898.2951724137931,
+      "y": 1728.8725314183123
+    },
+    {
+      "id": "o8389:0",
+      "uid": "26506",
+      "title": "blightrat avenger",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 903.9448275862069,
+      "y": 1163.8815080789946
+    },
+    {
+      "id": "o8390:0",
+      "uid": "26638",
+      "title": "отверженные бандиты, грабители",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1050.8358620689655,
+      "y": 2497.2603231597845
+    },
+    {
+      "id": "o8391:0",
+      "uid": "29259",
+      "title": "юные нимфы долины",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1056.4855172413793,
+      "y": 2000.068222621185
+    },
+    {
+      "id": "o8392:0",
+      "uid": "25994",
+      "title": "бешеные щенки, гончии",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1067.7848275862068,
+      "y": 1333.37881508079
+    },
+    {
+      "id": "o8393:0",
+      "uid": "26514",
+      "title": "сборщики воска Для квеста [] 'Ингридиенты для портера \"Вэйлтейл\"",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1192.0772413793104,
+      "y": 1909.669658886894
+    },
+    {
+      "id": "o8394:0",
+      "uid": "29001",
+      "title": "зловонные крысы скверны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1203.376551724138,
+      "y": 988.7342908438061
+    },
+    {
+      "id": "o8395:0",
+      "uid": "1500",
+      "title": "Corrupted Tailor",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1220.3255172413792,
+      "y": 1740.1723518850988
+    },
+    {
+      "id": "o8396:0",
+      "uid": "17564",
+      "title": "сборщики воска Для квеста [] 'Ингридиенты для портера \"Вэйлтейл\"",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1395.4648275862069,
+      "y": 1971.818671454219
+    },
+    {
+      "id": "o8397:0",
+      "uid": "27674",
+      "title": "темнокрылые ведьмы, жницы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1728.7944827586207,
+      "y": 2966.2028725314185
+    },
+    {
+      "id": "o8398:0",
+      "uid": "28056",
+      "title": "spearfish",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1757.0427586206897,
+      "y": 2666.75763016158
+    },
+    {
+      "id": "o8399:0",
+      "uid": "22165",
+      "title": "A Field Fright, A Lamia Savage, A Lamia Soulsiren, A Shadowed Hound",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1813.5393103448275,
+      "y": 689.2890484739677
+    },
+    {
+      "id": "o8400:0",
+      "uid": "26498",
+      "title": "хищные гончии",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 598.8634482758621,
+      "y": 1751.472172351885
+    },
+    {
+      "id": "o8401:0",
+      "uid": "31179",
+      "title": "острозубые крысы скверны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 711.856551724138,
+      "y": 1090.4326750448834
+    },
+    {
+      "id": "o8402:0",
+      "uid": "21030",
+      "title": "Пограничник Слайфут",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 711.856551724138,
+      "y": 1870.120287253142
+    },
+    {
+      "id": "o8403:0",
+      "uid": "31182",
+      "title": "острозубые крысы скверны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 819.2,
+      "y": 1282.5296229802514
+    },
+    {
+      "id": "o8404:0",
+      "uid": "23700",
+      "title": "Блайтвип",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1062.135172413793,
+      "y": 875.7360861759425
+    },
+    {
+      "id": "o8405:0",
+      "uid": "30963",
+      "title": "Корав Траксул",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1180.7779310344827,
+      "y": 2711.956912028725
+    },
+    {
+      "id": "o8406:0",
+      "uid": "16085",
+      "title": "Грамблратт",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1209.0262068965517,
+      "y": 1751.472172351885
+    },
+    {
+      "id": "o8407:0",
+      "uid": "20078",
+      "title": "кукла пограничника",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1344.6179310344828,
+      "y": 2299.5134649910233
+    },
+    {
+      "id": "o8408:0",
+      "uid": "22184",
+      "title": "кукла пограничника",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1384.1655172413793,
+      "y": 994.3842010771992
+    },
+    {
+      "id": "o8409:0",
+      "uid": "20233",
+      "title": "Бурдоп",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 553.6662068965517,
+      "y": 983.084380610413
+    },
+    {
+      "id": "o8410:0",
+      "uid": "26377",
+      "title": "Шэки",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1717.4951724137932,
+      "y": 689.2890484739677
+    },
+    {
+      "id": "o8411:0",
+      "uid": "20590",
+      "title": "кукла пограничника",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 581.9144827586207,
+      "y": 1118.6822262118492
+    },
+    {
+      "id": "o8412:0",
+      "uid": "25705",
+      "title": "ламия-убийца",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 581.9144827586207,
+      "y": 1180.831238779174
+    },
+    {
+      "id": "o8413:0",
+      "uid": "23511",
+      "title": "Яниа Вандерхилл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 870.0468965517241,
+      "y": 1474.6265709156194
+    },
+    {
+      "id": "o8414:0",
+      "uid": "19816",
+      "title": "Nillipus",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 514.1186206896551,
+      "y": 2101.766606822262
+    },
+    {
+      "id": "o8415:0",
+      "uid": "26421",
+      "title": "Ниллипусс",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 514.1186206896551,
+      "y": 2101.766606822262
+    },
+    {
+      "id": "o8416:0",
+      "uid": "22166",
+      "title": "Чани Норфилд",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1926.5324137931034,
+      "y": 570.640933572711
+    },
+    {
+      "id": "o8417:0",
+      "uid": "26701",
+      "title": "Brushfoots General Store",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 661.0096551724138,
+      "y": 1180.831238779174
+    },
+    {
+      "id": "o8419:0",
+      "uid": "22254",
+      "title": "Торговец Тимбертоп",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 689.2579310344828,
+      "y": 1971.818671454219
+    },
+    {
+      "id": "o8420:0",
+      "uid": "18005",
+      "title": "Служанка Розалина",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 689.2579310344828,
+      "y": 1819.2710951526033
+    },
+    {
+      "id": "o8421:0",
+      "uid": "18006",
+      "title": "Банкир Фаргроув",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 711.856551724138,
+      "y": 1644.1238779174148
+    },
+    {
+      "id": "o8422:0",
+      "uid": "1498",
+      "title": "Шериф Анри Скарфут",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 723.1558620689655,
+      "y": 1853.1705565529624
+    },
+    {
+      "id": "o8423:0",
+      "uid": "26513",
+      "title": "Беанна Инктос",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 740.1048275862069,
+      "y": 1807.971274685817
+    },
+    {
+      "id": "o8424:0",
+      "uid": "16475",
+      "title": "Лидди Боббик Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 745.7544827586207,
+      "y": 1796.6714542190305
+    },
+    {
+      "id": "o8425:0",
+      "uid": "22256",
+      "title": "Дарли Брукуотерс",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 751.4041379310345,
+      "y": 1813.62118491921
+    },
+    {
+      "id": "o8426:0",
+      "uid": "30452",
+      "title": "Пограничник Шеллоуфут",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 757.0537931034482,
+      "y": 2254.314183123878
+    },
+    {
+      "id": "o8427:0",
+      "uid": "1499",
+      "title": "Профессор Дандль Фарфезер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 757.0537931034482,
+      "y": 1762.7719928186714
+    },
+    {
+      "id": "o8428:0",
+      "uid": "1496",
+      "title": "Тридин Мерриторн Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 836.1489655172414,
+      "y": 1497.2262118491922
+    },
+    {
+      "id": "o8429:0",
+      "uid": "20160",
+      "title": "[*] 'Легенды и предания",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1180.7779310344827,
+      "y": 1740.1723518850988
+    },
+    {
+      "id": "o8430:0",
+      "uid": "20161",
+      "title": "The End of Pain",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1180.7779310344827,
+      "y": 1740.1723518850988
+    },
+    {
+      "id": "o8431:0",
+      "uid": "20163",
+      "title": "Moppet",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1180.7779310344827,
+      "y": 1740.1723518850988
+    },
+    {
+      "id": "o8432:0",
+      "uid": "16166",
+      "title": "Fzah rod",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1338.968275862069,
+      "y": 1327.7289048473967
+    },
+    {
+      "id": "o8433:0",
+      "uid": "22163",
+      "title": "Pump Out of Order",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 536.7172413793104,
+      "y": 1457.6768402154398
+    },
+    {
+      "id": "o8434:0",
+      "uid": "20011",
+      "title": "ящик соленой рыбы",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1440.6620689655172,
+      "y": 1864.4703770197486
+    },
+    {
+      "id": "o8435:0",
+      "uid": "28957",
+      "title": "[42] 'Беги, ламия, беги!'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1813.5393103448275,
+      "y": 604.54039497307
+    },
+    {
+      "id": "o8436:0",
+      "uid": "22167",
+      "title": "[35] 'История гоблинов Плачущего Ока, том 1' (квест-книга)",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1966.08,
+      "y": 581.9407540394973
+    },
+    {
+      "id": "o8437:0",
+      "uid": "16083",
+      "title": "Уполномоченный Догвид Предлагает квесты",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 672.3089655172414,
+      "y": 1785.3716337522442
+    },
+    {
+      "id": "o8438:0",
+      "uid": "1461",
+      "title": "в Зачарованные Земли",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 118.64275862068966,
+      "y": 1994.4183123877917
+    },
+    {
+      "id": "o8439:0",
+      "uid": "23677",
+      "title": "Bugwins Idea ( markable item )",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2174.1127202192297,
+      "y": 1141.9938145324418
+    },
+    {
+      "id": "o8440:0",
+      "uid": "28366",
+      "title": "Bugwin's Idea",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2190.9729902686668,
+      "y": 1125.146291195745
+    },
+    {
+      "id": "o8441:0",
+      "uid": "1471",
+      "title": "Смеющаяся Форель",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2286.515780187644,
+      "y": 1142.466132894075
+    },
+    {
+      "id": "o8442:0",
+      "uid": "16188",
+      "title": "Расшифрованная руна Гор",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2410.156060037757,
+      "y": 866.6522886064947
+    },
+    {
+      "id": "o8443:0",
+      "uid": "26318",
+      "title": "Амбар",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2449.491525633892,
+      "y": 364.9059243351373
+    },
+    {
+      "id": "o8444:0",
+      "uid": "26420",
+      "title": "Fredwen Goldsyrup's Tools",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3028.390146916058,
+      "y": 2414.461265901462
+    },
+    {
+      "id": "o8445:0",
+      "uid": "20156",
+      "title": "Рыбацкий приют Граббина (открытие)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3213.8337820037673,
+      "y": 497.82520089146124
+    },
+    {
+      "id": "o8446:0",
+      "uid": "1473",
+      "title": "Круглый Дом",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3770.237431409546,
+      "y": 1261.48987587391
+    },
+    {
+      "id": "o8447:0",
+      "uid": "27673",
+      "title": "темнокрылые ведьмы, жницы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1893.1215085849744,
+      "y": 2612.711303540263
+    },
+    {
+      "id": "o8448:0",
+      "uid": "22164",
+      "title": "хищные потрошители",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1932.4460153232556,
+      "y": 1129.6994159943026
+    },
+    {
+      "id": "o8449:0",
+      "uid": "26639",
+      "title": "темнокрылые ведьмы, жницы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2123.5479704660484,
+      "y": 2630.5979272725526
+    },
+    {
+      "id": "o8450:0",
+      "uid": "20155",
+      "title": "рабочие, стражи Каменного Улья",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2269.6599188741247,
+      "y": 1554.0756483527384
+    },
+    {
+      "id": "o8451:0",
+      "uid": "25917",
+      "title": "зловредные полурослики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2314.6137109923716,
+      "y": 888.8086461203619
+    },
+    {
+      "id": "o8452:0",
+      "uid": "16087",
+      "title": "создания ночи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2528.1799658059504,
+      "y": 929.1822502196617
+    },
+    {
+      "id": "o8453:0",
+      "uid": "20154",
+      "title": "темнокрылые искательницы смерти",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2719.2745520615663,
+      "y": 1770.2642889511962
+    },
+    {
+      "id": "o8454:0",
+      "uid": "16250",
+      "title": "Named Nightbloods for Drafling Access",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3730.887039093231,
+      "y": 426.68492396089465
+    },
+    {
+      "id": "o8455:0",
+      "uid": "21588",
+      "title": "Deputy Strongroot, Deputy Greenhill",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3742.136477471617,
+      "y": 1244.4534251925602
+    },
+    {
+      "id": "o8456:0",
+      "uid": "21747",
+      "title": "Shadowed Halfling",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2443.8927864956445,
+      "y": 2282.297698723751
+    },
+    {
+      "id": "o8457:0",
+      "uid": "26064",
+      "title": "Ethruia Aidora",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2691.164843633743,
+      "y": 969.3433110562265
+    },
+    {
+      "id": "o8458:0",
+      "uid": "20157",
+      "title": "Кселиндрос Несущий Страх",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3213.8378758299773,
+      "y": 864.3899078618588
+    },
+    {
+      "id": "o8459:0",
+      "uid": "1472",
+      "title": "Сслит Рейджклоу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3230.7002242834897,
+      "y": 1033.644466525518
+    },
+    {
+      "id": "o8460:0",
+      "uid": "25050",
+      "title": "Виллоумо Мертвеюший",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3359.9729386106524,
+      "y": 1857.5483590672127
+    },
+    {
+      "id": "o8461:0",
+      "uid": "28179",
+      "title": "Сверхдемон",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3388.0597216117017,
+      "y": 605.7069779279551
+    },
+    {
+      "id": "o8462:0",
+      "uid": "20159",
+      "title": "Демерот Грызун",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3433.017922465867,
+      "y": 335.20196781754544
+    },
+    {
+      "id": "o8463:0",
+      "uid": "21612",
+      "title": "Владычица Дуба",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3433.033919879055,
+      "y": 1767.6240535172533
+    },
+    {
+      "id": "o8464:0",
+      "uid": "28019",
+      "title": "Рукир Пайнлиф Предлагает наследие",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3680.308181385112,
+      "y": 652.050661910712
+    },
+    {
+      "id": "o8465:0",
+      "uid": "21330",
+      "title": "Историк Элдероак",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3803.9586013278367,
+      "y": 1284.1893995036553
+    },
+    {
+      "id": "o8466:0",
+      "uid": "23757",
+      "title": "Crate of Salted Minnows",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1775.0815424216507,
+      "y": 1112.1197991970748
+    },
+    {
+      "id": "o8467:0",
+      "uid": "28145",
+      "title": "Bed for the Quest Ten-Gallon Boots",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2219.0736922788287,
+      "y": 1119.6249137558398
+    },
+    {
+      "id": "o8468:0",
+      "uid": "19043",
+      "title": "Ethruia Aidora",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2539.4207126763836,
+      "y": 968.7056812680215
+    },
+    {
+      "id": "o8469:0",
+      "uid": "23957",
+      "title": "A Vengeful Opportunity",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3680.308181385112,
+      "y": 652.050661910712
+    },
+    {
+      "id": "o8470:0",
+      "uid": "19955",
+      "title": "Firewight",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3680.308181385112,
+      "y": 652.050661910712
+    },
+    {
+      "id": "o8471:0",
+      "uid": "29142",
+      "title": "[43] 'Возможность для мести'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3680.308181385112,
+      "y": 652.050661910712
+    },
+    {
+      "id": "o8472:0",
+      "uid": "20158",
+      "title": "Друзаическое святилище Каб",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3685.927704564116,
+      "y": 595.6797075256554
+    },
+    {
+      "id": "o8473:0",
+      "uid": "16292",
+      "title": "Tuoni Dtigger",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3764.617278411125,
+      "y": 1261.4662599558283
+    },
+    {
+      "id": "o8474:0",
+      "uid": "21329",
+      "title": "[35] 'Приключения Йорбо и Маппи' (книга-квест)",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3792.718169367112,
+      "y": 1272.8632536068644
+    },
+    {
+      "id": "o8475:0",
+      "uid": "16088",
+      "title": "Learning About the Nightbloods the Hard Way",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3798.3383223655333,
+      "y": 1272.886869524946
+    },
+    {
+      "id": "o8476:0",
+      "uid": "21331",
+      "title": "[40] 'Крах' (книга-квест)",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3798.338448329416,
+      "y": 1284.1657835855735
+    },
+    {
+      "id": "o8477:0",
+      "uid": "17823",
+      "title": "Расшифрованная руна Тал",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3809.5783764346074,
+      "y": 1250.376273239854
+    },
+    {
+      "id": "o8478:0",
+      "uid": "23678",
+      "title": "в Башню Драфлинга",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2252.8026089759474,
+      "y": 1835.9776521141837
+    }
+  ]
+}

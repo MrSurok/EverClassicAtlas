@@ -1,0 +1,2 @@
+# Stage14.1 continuation
+Base 789c8ab61dd5b5999374bcd7e68a92b8d144a882. Added JSON schema adapter with global production feature gate, artwork identity checks, game resource callback, bounded input, and independent hierarchy viewport validation. No resources enabled. Existing ordinary viewport validation unchanged. JSON adapter requires Android org.json and has not yet been compiled in the Java-only workflow. Actual 49-node JSON and approved assets still need repository transfer and schema/geometry integration tests. No Activity or renderer wiring yet.

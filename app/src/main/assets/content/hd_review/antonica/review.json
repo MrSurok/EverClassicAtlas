@@ -1,0 +1,5301 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "antonica",
+  "sourceRevision": "821687341a5e6753d41f9723d0aef418",
+  "sourceSha256": "6cc594de601e40be0e04f097ab175f6def1dd46b94809b65865d37215ea53b8a",
+  "title": "Антоника",
+  "note": "Художественная геометрия: P95 4,49 исходного пикселя; независимая проверка обязательна.",
+  "pointCount": 529,
+  "points": [
+    {
+      "id": "o228:0",
+      "uid": "32347",
+      "title": "Лагерь гноллов Darkpaw",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 875.3073562997894,
+      "y": 2250.7451824145674
+    },
+    {
+      "id": "o228:1",
+      "uid": "35071",
+      "title": "Молодые гноллы Sabertooth",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 875.3073562997894,
+      "y": 2250.7451824145674
+    },
+    {
+      "id": "o229:0",
+      "uid": "34575",
+      "title": "Оруженосец Киван  Предлагает квест",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1568.503786121099,
+      "y": 2445.029140233938
+    },
+    {
+      "id": "o229:1",
+      "uid": "200800853",
+      "title": "Сэр Джеггер  Предлагает квест",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1568.503786121099,
+      "y": 2445.029140233938
+    },
+    {
+      "id": "o230:0",
+      "uid": "26332",
+      "title": "Король деревьев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1325.094772534614,
+      "y": 1960.2743116061044
+    },
+    {
+      "id": "o230:1",
+      "uid": "16169",
+      "title": "темнолапысолдаты, шаманы долинные барсуки молодые лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1325.094772534614,
+      "y": 1960.2743116061044
+    },
+    {
+      "id": "o230:2",
+      "uid": "28800",
+      "title": "Саркин Сиэрфэнг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1325.094772534614,
+      "y": 1960.2743116061044
+    },
+    {
+      "id": "o231:0",
+      "uid": "778",
+      "title": "Дарвин Висельник Для квеста на предательство Фрипорта",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1867.482023170387,
+      "y": 685.0011553055361
+    },
+    {
+      "id": "o231:1",
+      "uid": "200800968",
+      "title": "Оракул Лиандрин  Для квеста",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1868.1056329082749,
+      "y": 684.6987345372135
+    },
+    {
+      "id": "o231:2",
+      "uid": "200801994",
+      "title": "Оракул Улинара  Предлагает квест",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1868.1056329082749,
+      "y": 684.6987345372135
+    },
+    {
+      "id": "o232:0",
+      "uid": "34872",
+      "title": "Stone of Graw",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1932.725639078058,
+      "y": 2651.0878833756956
+    },
+    {
+      "id": "o232:1",
+      "uid": "34977",
+      "title": "an elder Sabertooth spirit  Для квеста",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1932.725639078058,
+      "y": 2651.0878833756956
+    },
+    {
+      "id": "o234:0",
+      "uid": "23555",
+      "title": "куча отбросов, осьминог Холодных Ветров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1856.3565408774055,
+      "y": 490.4147767178424
+    },
+    {
+      "id": "o235:0",
+      "uid": "16259",
+      "title": "Пруд лучников",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1545.0056020593597,
+      "y": 1956.375549354914
+    },
+    {
+      "id": "o236:0",
+      "uid": "31205",
+      "title": "ведра для наживки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1421.6401357352281,
+      "y": 2374.3804282996216
+    },
+    {
+      "id": "o237:0",
+      "uid": "27531",
+      "title": "ведра для наживки",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 205.60911054021895,
+      "y": 2362.605642977235
+    },
+    {
+      "id": "o238:0",
+      "uid": "22138",
+      "title": "Ежевичный Лес",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2308.6965840658872,
+      "y": 1815.0781254862811
+    },
+    {
+      "id": "o239:0",
+      "uid": "1047",
+      "title": "Пограничный Остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 375.970944987829,
+      "y": 602.2752372805105
+    },
+    {
+      "id": "o240:0",
+      "uid": "21600",
+      "title": "Мыс Холодных Ветров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 281.9782087408717,
+      "y": 2291.9569310429188
+    },
+    {
+      "id": "o241:0",
+      "uid": "31206",
+      "title": "ящик с травами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 493.4618652965255,
+      "y": 1673.7807016176473
+    },
+    {
+      "id": "o242:0",
+      "uid": "31207",
+      "title": "ящик с травами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 240.8563866328279,
+      "y": 2321.3938943488843
+    },
+    {
+      "id": "o243:0",
+      "uid": "23691",
+      "title": "ящики с ядом",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1533.2565100284899,
+      "y": 1679.6680942788405
+    },
+    {
+      "id": "o244:0",
+      "uid": "19555",
+      "title": "кукла",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1492.1346879204461,
+      "y": 2109.4477585459335
+    },
+    {
+      "id": "o245:0",
+      "uid": "28643",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2067.8401974330595,
+      "y": 1714.992450245999
+    },
+    {
+      "id": "o246:0",
+      "uid": "28640",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 851.8091722380501,
+      "y": 1361.748890574415
+    },
+    {
+      "id": "o247:0",
+      "uid": "28638",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 881.1819023152241,
+      "y": 1667.8933089564543
+    },
+    {
+      "id": "o248:0",
+      "uid": "28639",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 945.8019084850073,
+      "y": 1426.5102098475388
+    },
+    {
+      "id": "o249:0",
+      "uid": "28637",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 710.8200678676141,
+      "y": 1662.0059162952612
+    },
+    {
+      "id": "o250:0",
+      "uid": "28641",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1362.89467558088,
+      "y": 1597.2445970221377
+    },
+    {
+      "id": "o251:0",
+      "uid": "28642",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1474.5110498741417,
+      "y": 1620.79416766691
+    },
+    {
+      "id": "o252:0",
+      "uid": "28636",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 458.2145892039166,
+      "y": 1750.3168062131572
+    },
+    {
+      "id": "o253:0",
+      "uid": "811",
+      "title": "Холм Фиппи",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 775.4400740373973,
+      "y": 1155.6901474326583
+    },
+    {
+      "id": "o254:0",
+      "uid": "813",
+      "title": "Запретный Остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 258.48002467913244,
+      "y": 714.1356978431787
+    },
+    {
+      "id": "o255:0",
+      "uid": "21204",
+      "title": "след Гийдиба точка 1",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1351.1455835500103,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o256:0",
+      "uid": "20394",
+      "title": "след Гийдиба точка 2",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1615.5001542445777,
+      "y": 2250.7451824145674
+    },
+    {
+      "id": "o257:0",
+      "uid": "23485",
+      "title": "след Гийдиба точка 3",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1474.5110498741417,
+      "y": 2109.4477585459335
+    },
+    {
+      "id": "o258:0",
+      "uid": "20396",
+      "title": "след Гийдиба точка 4",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1644.8728843217518,
+      "y": 2050.5738319340035
+    },
+    {
+      "id": "o259:0",
+      "uid": "23484",
+      "title": "след Гийдиба точка 5",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1697.7437984606652,
+      "y": 1891.6142300817905
+    },
+    {
+      "id": "o260:0",
+      "uid": "21680",
+      "title": "след Гийдиба точка 6",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1556.754694090229,
+      "y": 1950.488156693721
+    },
+    {
+      "id": "o261:0",
+      "uid": "31636",
+      "title": "зеленое чучело",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 2138.8847218518995
+    },
+    {
+      "id": "o262:0",
+      "uid": "24067",
+      "title": "Башня Храта",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2179.456571726321,
+      "y": 1467.7219584758905
+    },
+    {
+      "id": "o263:0",
+      "uid": "82",
+      "title": "Тайная пещера гноллов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 857.6837182534847,
+      "y": 2074.1234025787753
+    },
+    {
+      "id": "o264:0",
+      "uid": "582",
+      "title": "Крепость Пылающей Иглы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1315.8983074574012,
+      "y": 1043.82968686999
+    },
+    {
+      "id": "o265:0",
+      "uid": "1044",
+      "title": "Подземные логова кликниковвоинов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 716.694613883049,
+      "y": 920.1944409849358
+    },
+    {
+      "id": "o266:0",
+      "uid": "26353",
+      "title": "камень в пруду",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 499.3364113119604,
+      "y": 1938.7133713713351
+    },
+    {
+      "id": "o267:0",
+      "uid": "1048",
+      "title": "Остров Одиночества",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 187.9854724939145,
+      "y": 496.30216937903543
+    },
+    {
+      "id": "o268:0",
+      "uid": "1012",
+      "title": "Мемориальный Остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1668.3710683834909,
+      "y": 2633.425705392116
+    },
+    {
+      "id": "o269:0",
+      "uid": "19695",
+      "title": "Послание для Китти",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1227.780117225879,
+      "y": 2238.970397092181
+    },
+    {
+      "id": "o270:0",
+      "uid": "1045",
+      "title": "Туманный Остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 252.60547866369762,
+      "y": 802.4465877610744
+    },
+    {
+      "id": "o271:0",
+      "uid": "16541",
+      "title": "Норратэкспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1727.1165285378393,
+      "y": 720.0230905043716
+    },
+    {
+      "id": "o272:0",
+      "uid": "16542",
+      "title": "Норратэкспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 287.8527547563066,
+      "y": 2032.9116539504241
+    },
+    {
+      "id": "o273:0",
+      "uid": "26472",
+      "title": "точка патрулирования",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 505.2109573273952,
+      "y": 1868.0646594370185
+    },
+    {
+      "id": "o274:0",
+      "uid": "22312",
+      "title": "точка патрулирования 7",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 751.941889975658,
+      "y": 2050.5738319340035
+    },
+    {
+      "id": "o275:0",
+      "uid": "22311",
+      "title": "точка патрулирования 6",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 757.8164359910927,
+      "y": 1962.2629420161072
+    },
+    {
+      "id": "o276:0",
+      "uid": "21089",
+      "title": "точка патрулирования 5",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 769.5655280219623,
+      "y": 1832.74030346986
+    },
+    {
+      "id": "o277:0",
+      "uid": "19837",
+      "title": "точка патрулирования 3",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 334.8491228797851,
+      "y": 1950.488156693721
+    },
+    {
+      "id": "o278:0",
+      "uid": "19838",
+      "title": "точка патрулирования 4",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 270.2291167100021,
+      "y": 1862.177266775825
+    },
+    {
+      "id": "o279:0",
+      "uid": "19835",
+      "title": "точка патрулирования 1",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 205.60911054021895,
+      "y": 2185.9838631414436
+    },
+    {
+      "id": "o280:0",
+      "uid": "19836",
+      "title": "точка патрулирования 2",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 193.86001850934935,
+      "y": 2091.785580562355
+    },
+    {
+      "id": "o281:0",
+      "uid": "929",
+      "title": "Любопытное дерево",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 693.1964298213096,
+      "y": 2203.646041125023
+    },
+    {
+      "id": "o282:0",
+      "uid": "16591",
+      "title": "Блестящий сустав земляного ползуна",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 516.9600493582649,
+      "y": 1897.5016227429835
+    },
+    {
+      "id": "o283:0",
+      "uid": "31478",
+      "title": "Чистая вода",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 152.73819640130552,
+      "y": 2374.3804282996216
+    },
+    {
+      "id": "o284:0",
+      "uid": "999",
+      "title": "Кейносский остров Отверженных",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 458.2145892039166,
+      "y": 2415.5921769279726
+    },
+    {
+      "id": "o285:0",
+      "uid": "1022",
+      "title": "Кейносские холмы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1210.1564791795745,
+      "y": 1956.375549354914
+    },
+    {
+      "id": "o286:0",
+      "uid": "16253",
+      "title": "штабель бревен",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 898.8055403615286,
+      "y": 1397.0732465415738
+    },
+    {
+      "id": "o287:0",
+      "uid": "16319",
+      "title": "штабель бревен",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1468.6365038587066,
+      "y": 1626.681560328103
+    },
+    {
+      "id": "o288:0",
+      "uid": "1000",
+      "title": "Пастуший Остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 599.2036935743524,
+      "y": 2568.6643861189923
+    },
+    {
+      "id": "o289:0",
+      "uid": "27489",
+      "title": "точка возрождения",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1768.238350645883,
+      "y": 584.6130592969314
+    },
+    {
+      "id": "o290:0",
+      "uid": "23922",
+      "title": "Лес Лучников",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1680.1201604143605,
+      "y": 2185.9838631414436
+    },
+    {
+      "id": "o291:0",
+      "uid": "1429",
+      "title": "камень",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1644.8728843217518,
+      "y": 2244.8577897533737
+    },
+    {
+      "id": "o292:0",
+      "uid": "21694",
+      "title": "Руины Кальторзиса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2285.198400004148,
+      "y": 549.2887033297729
+    },
+    {
+      "id": "o293:0",
+      "uid": "16182",
+      "title": "Торговец Аддисон Торговец Квигли наверху Торговец Эдвардс наверху",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1685.5554869400335
+    },
+    {
+      "id": "o294:0",
+      "uid": "28634",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1950.3492771243627,
+      "y": 1667.8933089564543
+    },
+    {
+      "id": "o295:0",
+      "uid": "28628",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1004.5473686393553,
+      "y": 1408.84803186396
+    },
+    {
+      "id": "o296:0",
+      "uid": "28630",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1010.4219146547904,
+      "y": 837.7709437282327
+    },
+    {
+      "id": "o297:0",
+      "uid": "28629",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1022.17100668566,
+      "y": 990.8431529192525
+    },
+    {
+      "id": "o298:0",
+      "uid": "28633",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1263.0273933184876,
+      "y": 1591.3572043609445
+    },
+    {
+      "id": "o299:0",
+      "uid": "28631",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1433.389227766098,
+      "y": 867.2079070341982
+    },
+    {
+      "id": "o300:0",
+      "uid": "28632",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1627.2492462754471,
+      "y": 861.3205143730052
+    },
+    {
+      "id": "o301:0",
+      "uid": "28626",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 352.4727609260896,
+      "y": 1862.177266775825
+    },
+    {
+      "id": "o302:0",
+      "uid": "28625",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 246.73093264826275,
+      "y": 2097.6729732235476
+    },
+    {
+      "id": "o303:0",
+      "uid": "28627",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 622.7018776360917,
+      "y": 1614.9067750057168
+    },
+    {
+      "id": "o304:0",
+      "uid": "1009",
+      "title": "точка возрождения Лагерь Сэра Джеггера",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1597.8765161982733,
+      "y": 2450.916532895131
+    },
+    {
+      "id": "o305:0",
+      "uid": "26473",
+      "title": "точка патрулирования",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 511.08550334283,
+      "y": 2032.9116539504241
+    },
+    {
+      "id": "o306:0",
+      "uid": "21660",
+      "title": "Великий дуб",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 798.9382580991366,
+      "y": 1544.2580630713999
+    },
+    {
+      "id": "o307:0",
+      "uid": "22147",
+      "title": "Учения Йору",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1679.6680942788405
+    },
+    {
+      "id": "o308:0",
+      "uid": "1825",
+      "title": "точка патрулирования",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 704.9455218521792,
+      "y": 1679.6680942788405
+    },
+    {
+      "id": "o309:0",
+      "uid": "1049",
+      "title": "Остров Путешественников",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 399.4691290495683,
+      "y": 425.6534574447188
+    },
+    {
+      "id": "o310:0",
+      "uid": "20576",
+      "title": "Под тенистым деревом",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1404.016497688924,
+      "y": 1432.3976025087318
+    },
+    {
+      "id": "o311:0",
+      "uid": "1016",
+      "title": "Подводная пещера с входом в Черную Нору",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1856.3565408774055,
+      "y": 2768.835736599556
+    },
+    {
+      "id": "o312:0",
+      "uid": "1010",
+      "title": "Лесистый остров",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1568.503786121099,
+      "y": 2562.776993457799
+    },
+    {
+      "id": "o313:0",
+      "uid": "34605",
+      "title": "Кейносский Тракт",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2073.714743448494,
+      "y": 1714.992450245999
+    },
+    {
+      "id": "o314:0",
+      "uid": "34848",
+      "title": "лодка на берегу",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 546.332779435439,
+      "y": 2280.182145720533
+    },
+    {
+      "id": "o315:0",
+      "uid": "200800611",
+      "title": "Стотистека лотарейи",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 164.48728843217512,
+      "y": 2362.605642977235
+    },
+    {
+      "id": "o316:0",
+      "uid": "34921",
+      "title": "пристань у гнолльего острова",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 728.4437059139187,
+      "y": 2645.200490714502
+    },
+    {
+      "id": "o317:0",
+      "uid": "200800570",
+      "title": "точка появления при использовании эвака",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 563.9564174817434,
+      "y": 1391.1858538803806
+    },
+    {
+      "id": "o318:0",
+      "uid": "200801015",
+      "title": "Усыпальница Варсуна",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 252.60547866369762,
+      "y": 625.8248079252828
+    },
+    {
+      "id": "o319:0",
+      "uid": "35719",
+      "title": "Лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1016.2964606702251,
+      "y": 2197.75864846383
+    },
+    {
+      "id": "o320:0",
+      "uid": "200801996",
+      "title": "Холм Клеймора",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1198.4073871487049,
+      "y": 2056.461224595196
+    },
+    {
+      "id": "o321:0",
+      "uid": "28021",
+      "title": "тайный вход в логово гноллов",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2073.714743448494,
+      "y": 2486.24088886229
+    },
+    {
+      "id": "o322:0",
+      "uid": "23666",
+      "title": "осьминоги Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 446.4654971730469,
+      "y": 1526.5958850878208
+    },
+    {
+      "id": "o323:0",
+      "uid": "23667",
+      "title": "осьминоги Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 170.36183444761,
+      "y": 1844.5150887922457
+    },
+    {
+      "id": "o324:0",
+      "uid": "23668",
+      "title": "осьминоги Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 99.86728226239211,
+      "y": 2027.0242612892307
+    },
+    {
+      "id": "o325:0",
+      "uid": "17554",
+      "title": "гранитные василиски",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2014.969283294146,
+      "y": 667.0365565536341
+    },
+    {
+      "id": "o326:0",
+      "uid": "27144",
+      "title": "королевские змеи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1856.3565408774055,
+      "y": 955.5187969520941
+    },
+    {
+      "id": "o327:0",
+      "uid": "780",
+      "title": "королевские змеи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1803.4856267384923,
+      "y": 696.4735198595996
+    },
+    {
+      "id": "o328:0",
+      "uid": "24447",
+      "title": "саблезубыоракулы, предсказатели, певцы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1644.8728843217518,
+      "y": 2621.65092006973
+    },
+    {
+      "id": "o329:0",
+      "uid": "16285",
+      "title": "хищные хватальщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 610.9527856052221,
+      "y": 2692.2996320040465
+    },
+    {
+      "id": "o330:0",
+      "uid": "1018",
+      "title": "антониканские олени",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1574.3783321365336,
+      "y": 2221.308219108602
+    },
+    {
+      "id": "o331:0",
+      "uid": "20368",
+      "title": "саблезубывояки, заклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1415.7655897197933,
+      "y": 1079.1540428371482
+    },
+    {
+      "id": "o332:0",
+      "uid": "781",
+      "title": "краснохвостые ястребы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1762.3638046304482,
+      "y": 796.5591950998813
+    },
+    {
+      "id": "o333:0",
+      "uid": "577",
+      "title": "саблезубыгерои",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2097.212927510234,
+      "y": 2450.916532895131
+    },
+    {
+      "id": "o334:0",
+      "uid": "779",
+      "title": "кустарниковые ящерицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1803.4856267384923,
+      "y": 725.9104831655649
+    },
+    {
+      "id": "o335:0",
+      "uid": "1039",
+      "title": "когти медвежат молодые лесные волки луговые олени",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1204.2819331641397,
+      "y": 1573.6950263773651
+    },
+    {
+      "id": "o336:0",
+      "uid": "20629",
+      "title": "курьер Кровавых Клинков",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1715.3674365069694,
+      "y": 1673.7807016176473
+    },
+    {
+      "id": "o337:0",
+      "uid": "23669",
+      "title": "окуни Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 528.7091413891344,
+      "y": 1349.9741052520292
+    },
+    {
+      "id": "o338:0",
+      "uid": "24988",
+      "title": "барракуды Холодных Ветров щуки Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 428.84185912674235,
+      "y": 2333.16867967127
+    },
+    {
+      "id": "o339:0",
+      "uid": "16287",
+      "title": "матросы, стрелки, медики Моря Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1127.9128349634868,
+      "y": 2739.398773293591
+    },
+    {
+      "id": "o340:0",
+      "uid": "952",
+      "title": "щуки Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1509.7583259667506,
+      "y": 684.6987345372135
+    },
+    {
+      "id": "o341:0",
+      "uid": "200801997",
+      "title": "манты Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1198.4073871487049,
+      "y": 549.2887033297729
+    },
+    {
+      "id": "o342:0",
+      "uid": "22186",
+      "title": "манты Холодных Веторов",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1351.1455835500103,
+      "y": 2574.551778780185
+    },
+    {
+      "id": "o343:0",
+      "uid": "24469",
+      "title": "манты Холодных Веторов",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 393.5945830341334,
+      "y": 737.6852684879508
+    },
+    {
+      "id": "o344:0",
+      "uid": "16286",
+      "title": "осьминоги Моря Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1603.7510622137079,
+      "y": 2745.2861659547843
+    },
+    {
+      "id": "o345:0",
+      "uid": "20100",
+      "title": "алые соколы пузырчатые ящирицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1498.009233935881,
+      "y": 902.5322630013566
+    },
+    {
+      "id": "o346:0",
+      "uid": "1001",
+      "title": "мокрокожие гноллы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 693.1964298213096,
+      "y": 2603.988742086151
+    },
+    {
+      "id": "o347:0",
+      "uid": "998",
+      "title": "мокрокожие гноллы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 534.5836874045693,
+      "y": 2421.4795695891653
+    },
+    {
+      "id": "o348:0",
+      "uid": "812",
+      "title": "Лагерь гноллов Темнолапов",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 751.941889975658,
+      "y": 1167.4649327550442
+    },
+    {
+      "id": "o349:0",
+      "uid": "79",
+      "title": "темнолапыаниматоры, мистики, молодые темнолапы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 687.3218838058748,
+      "y": 2109.4477585459335
+    },
+    {
+      "id": "o350:0",
+      "uid": "80",
+      "title": "темнолапыаниматоры, мистики, молодые темнолапы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 646.200061697831,
+      "y": 1868.0646594370185
+    },
+    {
+      "id": "o351:0",
+      "uid": "81",
+      "title": "темнолапыаниматоры, мистики, молодые темнолапы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 622.7018776360917,
+      "y": 2044.68643927281
+    },
+    {
+      "id": "o352:0",
+      "uid": "19685",
+      "title": "темнолапыщенки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 581.5800555280479,
+      "y": 1285.2127859789052
+    },
+    {
+      "id": "o353:0",
+      "uid": "24145",
+      "title": "темнолапышаманы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 129.2400123395662,
+      "y": 2392.042606283201
+    },
+    {
+      "id": "o354:0",
+      "uid": "24144",
+      "title": "темнолапысолдаты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1122.038288948052,
+      "y": 2386.155213622008
+    },
+    {
+      "id": "o355:0",
+      "uid": "34347",
+      "title": "бородатые ящерицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1169.0346570715305,
+      "y": 1149.802754771465
+    },
+    {
+      "id": "o356:0",
+      "uid": "27054",
+      "title": "темнолапысолдаты, шаманы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1803.4856267384923,
+      "y": 1738.5420208907713
+    },
+    {
+      "id": "o357:0",
+      "uid": "19063",
+      "title": "дракотыадепты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2026.7183753250154,
+      "y": 307.90560422085747
+    },
+    {
+      "id": "o358:0",
+      "uid": "1007",
+      "title": "Плавникосквернители",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1486.2601419050116,
+      "y": 2397.929998944394
+    },
+    {
+      "id": "o359:0",
+      "uid": "16976",
+      "title": "земляные ползуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 757.8164359910927,
+      "y": 2097.6729732235476
+    },
+    {
+      "id": "o360:0",
+      "uid": "26791",
+      "title": "яростные лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2349.8184061739307,
+      "y": 1968.1503346773006
+    },
+    {
+      "id": "o361:0",
+      "uid": "23792",
+      "title": "полевые сорокопуты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 634.4509696669614,
+      "y": 549.2887033297729
+    },
+    {
+      "id": "o362:0",
+      "uid": "1926",
+      "title": "лесные стражи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1586.1274241674032,
+      "y": 2221.308219108602
+    },
+    {
+      "id": "o363:0",
+      "uid": "1040",
+      "title": "седые барсуки молодые бурые медведи лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1897.4783629854494,
+      "y": 1691.4428796012267
+    },
+    {
+      "id": "o364:0",
+      "uid": "27668",
+      "title": "седые барсуки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1233.6546632413138,
+      "y": 1709.1050575848055
+    },
+    {
+      "id": "o365:0",
+      "uid": "1043",
+      "title": "кликникивоины",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 704.9455218521792,
+      "y": 979.0683675968666
+    },
+    {
+      "id": "o366:0",
+      "uid": "34307",
+      "title": "низинные гекконы  гадюки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1028.0455527010947,
+      "y": 1120.3657914654998
+    },
+    {
+      "id": "o367:0",
+      "uid": "200802017",
+      "title": "низинные гадюки  гекконы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 922.3037244232679,
+      "y": 979.0683675968666
+    },
+    {
+      "id": "o368:0",
+      "uid": "956",
+      "title": "низинные гекконы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1169.0346570715305,
+      "y": 731.797875826758
+    },
+    {
+      "id": "o369:0",
+      "uid": "1035",
+      "title": "низинные гадюки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 716.694613883049,
+      "y": 1285.2127859789052
+    },
+    {
+      "id": "o370:0",
+      "uid": "809",
+      "title": "низинные гадюки овражные крысы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 270.2291167100021,
+      "y": 2127.109936529513
+    },
+    {
+      "id": "o371:0",
+      "uid": "1033",
+      "title": "низинные гадюки овражные крысы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 605.0782395897872,
+      "y": 1520.7084924266278
+    },
+    {
+      "id": "o372:0",
+      "uid": "16527",
+      "title": "рекруты Некрозиса",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1897.4783629854494,
+      "y": 219.5947143029615
+    },
+    {
+      "id": "o373:0",
+      "uid": "21032",
+      "title": "луговые олени",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1039.7946447319646,
+      "y": 2309.619109026498
+    },
+    {
+      "id": "o374:0",
+      "uid": "25731",
+      "title": "зачумленные прислужники Для квеста Поручения Селвин Часть 2",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2302.822038050452,
+      "y": 531.6265253461938
+    },
+    {
+      "id": "o375:0",
+      "uid": "21634",
+      "title": "озерные бобры",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1521.5074179976202,
+      "y": 1997.5872979832657
+    },
+    {
+      "id": "o376:0",
+      "uid": "27672",
+      "title": "саблезубывояки, заклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 1744.4294135519644
+    },
+    {
+      "id": "o377:0",
+      "uid": "23507",
+      "title": "саблезубыпоборники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1926.8510930626235,
+      "y": 2551.0022081354136
+    },
+    {
+      "id": "o378:0",
+      "uid": "34311",
+      "title": "гранитные василиски",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1973.847461186102,
+      "y": 484.52738405664934
+    },
+    {
+      "id": "o379:0",
+      "uid": "1014",
+      "title": "саблезубыкоротышки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1873.98017892371,
+      "y": 2627.538312730923
+    },
+    {
+      "id": "o380:0",
+      "uid": "23501",
+      "title": "саблезубыкоротышки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 2291.9569310429188
+    },
+    {
+      "id": "o381:0",
+      "uid": "1011",
+      "title": "саблезубыкоротышки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1597.8765161982733,
+      "y": 2609.8761347473437
+    },
+    {
+      "id": "o382:0",
+      "uid": "1006",
+      "title": "песчаные крабы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1368.7692215963145,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o383:0",
+      "uid": "23557",
+      "title": "песчаные ныряльщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 910.5546323923982,
+      "y": 2521.565244829448
+    },
+    {
+      "id": "o384:0",
+      "uid": "20179",
+      "title": "песчаные ныряльщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 140.98910437043585,
+      "y": 708.2483051819855
+    },
+    {
+      "id": "o385:0",
+      "uid": "26491",
+      "title": "песчаные ныряльщики",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 387.72003701869863,
+      "y": 431.5408501059118
+    },
+    {
+      "id": "o386:0",
+      "uid": "1041",
+      "title": "громогласные крикуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2120.7111115719727,
+      "y": 1391.1858538803806
+    },
+    {
+      "id": "o387:0",
+      "uid": "29026",
+      "title": "ястребыперепелятники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 440.59095115761204,
+      "y": 1838.627696131053
+    },
+    {
+      "id": "o388:0",
+      "uid": "27758",
+      "title": "камнеротые ящерицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2220.5783938343648,
+      "y": 773.0096244551092
+    },
+    {
+      "id": "o389:0",
+      "uid": "17693",
+      "title": "камнеротые ящерицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2144.209295633712,
+      "y": 967.2935822744802
+    },
+    {
+      "id": "o390:0",
+      "uid": "200802007",
+      "title": "терновые гадюки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2191.205663757191,
+      "y": 955.5187969520941
+    },
+    {
+      "id": "o391:0",
+      "uid": "28599",
+      "title": "песчаные ныряльщики осьминоги Моря Холодных Ветров",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 945.8019084850073,
+      "y": 2568.6643861189923
+    },
+    {
+      "id": "o392:0",
+      "uid": "200802013",
+      "title": "морские черепахи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 775.4400740373973,
+      "y": 2633.425705392116
+    },
+    {
+      "id": "o394:0",
+      "uid": "16289",
+      "title": "приливные голиафы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1357.0201295654451,
+      "y": 584.6130592969314
+    },
+    {
+      "id": "o395:0",
+      "uid": "26458",
+      "title": "приливные чудовища",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2555.42751671415,
+      "y": 343.22996018801587
+    },
+    {
+      "id": "o396:0",
+      "uid": "1020",
+      "title": "гноллы Зеленой Лапы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1574.3783321365336,
+      "y": 2044.68643927281
+    },
+    {
+      "id": "o397:0",
+      "uid": "26752",
+      "title": "Точка обновления",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1797.6110807230573,
+      "y": 2615.7635274085364
+    },
+    {
+      "id": "o398:0",
+      "uid": "23502",
+      "title": "блуждающие летучие мыши",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1826.9838108002311,
+      "y": 2309.619109026498
+    },
+    {
+      "id": "o399:0",
+      "uid": "1036",
+      "title": "маленькие кликники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 816.5618961454409,
+      "y": 1508.9337071042419
+    },
+    {
+      "id": "o400:0",
+      "uid": "1037",
+      "title": "медвежата",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 963.4255465313117,
+      "y": 1591.3572043609445
+    },
+    {
+      "id": "o401:0",
+      "uid": "27688",
+      "title": "темнолапысолдаты, шаманы",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1110.2891969171824,
+      "y": 984.9557602580594
+    },
+    {
+      "id": "o402:0",
+      "uid": "30818",
+      "title": "бородатые ящерицы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1245.4037552721834,
+      "y": 1161.5775400938512
+    },
+    {
+      "id": "o403:0",
+      "uid": "28999",
+      "title": "молодой темнолап",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 569.8309634971782,
+      "y": 1238.113644689361
+    },
+    {
+      "id": "o404:0",
+      "uid": "34865",
+      "title": "timberclaw gnolls",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1192.5328411332698,
+      "y": 2321.3938943488843
+    },
+    {
+      "id": "o405:0",
+      "uid": "34922",
+      "title": "мокрокожий портовый стражник",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 716.694613883049,
+      "y": 2651.0878833756956
+    },
+    {
+      "id": "o406:0",
+      "uid": "35112",
+      "title": "A disturbed corpse",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 270.2291167100021,
+      "y": 2262.5199677369537
+    },
+    {
+      "id": "o407:0",
+      "uid": "200800963",
+      "title": "саблезубынеофиты, коротышки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 669.6982457595702,
+      "y": 2321.3938943488843
+    },
+    {
+      "id": "o408:0",
+      "uid": "200800966",
+      "title": "пещеролапыохотники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1545.0056020593597,
+      "y": 1138.027969449079
+    },
+    {
+      "id": "o409:0",
+      "uid": "1050",
+      "title": "песчаные ныряльщики",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 628.5764236515266,
+      "y": 260.80646293131304
+    },
+    {
+      "id": "o410:0",
+      "uid": "200801014",
+      "title": "разлагающиеся скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 364.22185295695937,
+      "y": 631.7122005864758
+    },
+    {
+      "id": "o411:0",
+      "uid": "200801016",
+      "title": "разлагающиеся скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 217.3582025710886,
+      "y": 602.2752372805105
+    },
+    {
+      "id": "o412:0",
+      "uid": "200800035",
+      "title": "разлагающиеся скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 229.1072946019583,
+      "y": 484.52738405664934
+    },
+    {
+      "id": "o413:0",
+      "uid": "35565",
+      "title": "вихрь Пустоты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 534.5836874045693,
+      "y": 2138.8847218518995
+    },
+    {
+      "id": "o414:0",
+      "uid": "23939",
+      "title": "морские черепахи",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 493.4618652965255,
+      "y": 1508.9337071042419
+    },
+    {
+      "id": "o415:0",
+      "uid": "35792",
+      "title": "ancient octopus",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2191.205663757191,
+      "y": 249.03167760892694
+    },
+    {
+      "id": "o416:0",
+      "uid": "35765",
+      "title": "Молодые бурые медведи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1409.8910437043585,
+      "y": 1744.4294135519644
+    },
+    {
+      "id": "o417:0",
+      "uid": "200801991",
+      "title": "луговые олени",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 986.923730593051,
+      "y": 1844.5150887922457
+    },
+    {
+      "id": "o418:0",
+      "uid": "200801992",
+      "title": "долинные барсуки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 957.5510005158768,
+      "y": 1779.7537695191222
+    },
+    {
+      "id": "o419:0",
+      "uid": "200801993",
+      "title": "молодые лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1022.17100668566,
+      "y": 1697.3302722624196
+    },
+    {
+      "id": "o420:0",
+      "uid": "200801995",
+      "title": "гноллы Зеленой Лапы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1321.772853472836,
+      "y": 1979.9251199996868
+    },
+    {
+      "id": "o421:0",
+      "uid": "200802020",
+      "title": "алые соколы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1157.285565040661,
+      "y": 920.1944409849358
+    },
+    {
+      "id": "o422:0",
+      "uid": "25044",
+      "title": "блуждающие летучие мыши",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1366.5293020627296,
+      "y": 1444.9523415597378
+    },
+    {
+      "id": "o423:0",
+      "uid": "19977",
+      "title": "старые размокшие скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 49.258479796552635,
+      "y": 1853.6012981326871
+    },
+    {
+      "id": "o423:1",
+      "uid": "17512",
+      "title": "размокшие скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 48.20525572195547,
+      "y": 1854.0410913964383
+    },
+    {
+      "id": "o424:0",
+      "uid": "24495",
+      "title": "Советник Пандрус",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2208.829301803495,
+      "y": 584.6130592969314
+    },
+    {
+      "id": "o425:0",
+      "uid": "26022",
+      "title": "Оживитель Гнилолап",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 887.0564483306588,
+      "y": 2074.1234025787753
+    },
+    {
+      "id": "o426:0",
+      "uid": "1321",
+      "title": "Королева кликников",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 505.2109573273952,
+      "y": 825.9961584058468
+    },
+    {
+      "id": "o427:0",
+      "uid": "200801114",
+      "title": "Королева кликников",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 675.5727917750052,
+      "y": 825.9961584058468
+    },
+    {
+      "id": "o428:0",
+      "uid": "28799",
+      "title": "королевский краб Холодных Ветров",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1439.2637737815328,
+      "y": 2356.718250316042
+    },
+    {
+      "id": "o429:0",
+      "uid": "28700",
+      "title": "Гальзар Данкфур",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 493.4618652965255,
+      "y": 2421.4795695891653
+    },
+    {
+      "id": "o430:0",
+      "uid": "32644",
+      "title": "Гавар Плохой",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1944.474731108928,
+      "y": 2662.862668698082
+    },
+    {
+      "id": "o431:0",
+      "uid": "26542",
+      "title": "Холли Ветролов",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2267.5747619578433,
+      "y": 643.4869859088619
+    },
+    {
+      "id": "o432:0",
+      "uid": "28699",
+      "title": "Миглаш Темнолап",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1644.8728843217518,
+      "y": 2274.2947530593397
+    },
+    {
+      "id": "o433:0",
+      "uid": "22252",
+      "title": "Ренукс Неумирающий",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 323.1000308489155,
+      "y": 702.3609125207925
+    },
+    {
+      "id": "o434:0",
+      "uid": "24061",
+      "title": "Гнилой Коготь",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 522.8345953736996,
+      "y": 1897.5016227429835
+    },
+    {
+      "id": "o435:0",
+      "uid": "30321",
+      "title": "Саркин Сиэрфэнг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1333.5219455037059,
+      "y": 1944.6007640325279
+    },
+    {
+      "id": "o436:0",
+      "uid": "21360",
+      "title": "Саркин Сиэрфэнг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1785.8619886921877,
+      "y": 1820.9655181474739
+    },
+    {
+      "id": "o437:0",
+      "uid": "27731",
+      "title": "Тарк Сиэрфэнг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 446.4654971730469,
+      "y": 2180.0964704802504
+    },
+    {
+      "id": "o438:0",
+      "uid": "31854",
+      "title": "Тарк Сиэрфэнг",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 652.0746077132659,
+      "y": 2080.0107952399685
+    },
+    {
+      "id": "o439:0",
+      "uid": "20471",
+      "title": "Вирагос Убийца Руки",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2179.456571726321,
+      "y": 1461.834565814697
+    },
+    {
+      "id": "o440:0",
+      "uid": "16592",
+      "title": "Ветроловский Гремучник",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1597.8765161982733,
+      "y": 1338.1993199296428
+    },
+    {
+      "id": "o441:0",
+      "uid": "200800219",
+      "title": "Двухпалая крыса",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 587.4546015434827,
+      "y": 1538.370670410207
+    },
+    {
+      "id": "o442:0",
+      "uid": "34468",
+      "title": "Призрак Валена",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 1461.834565814697
+    },
+    {
+      "id": "o443:0",
+      "uid": "34959",
+      "title": "Klicknik King",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 534.5836874045693,
+      "y": 990.8431529192525
+    },
+    {
+      "id": "o444:0",
+      "uid": "34907",
+      "title": "Avatar of Below Planar Manifestation",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 851.8091722380501,
+      "y": 1726.767235568385
+    },
+    {
+      "id": "o445:0",
+      "uid": "200802014",
+      "title": "Саблезубгерой",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2132.4602036028423,
+      "y": 2468.57871087871
+    },
+    {
+      "id": "o446:0",
+      "uid": "26447",
+      "title": "теоретик заговоров",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 622.7018776360917,
+      "y": 1379.4110685579942
+    },
+    {
+      "id": "o447:0",
+      "uid": "25662",
+      "title": "Смехотунпродавец лотерейных билетов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1697.3302722624196
+    },
+    {
+      "id": "o448:0",
+      "uid": "26448",
+      "title": "продавец подержанных повозок",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 616.8273316206569,
+      "y": 1385.2984612191874
+    },
+    {
+      "id": "o449:0",
+      "uid": "20706",
+      "title": "Капитан Эйто Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 616.8273316206569,
+      "y": 1385.2984612191874
+    },
+    {
+      "id": "o450:0",
+      "uid": "26790",
+      "title": "центурион Гримбольд Стидерт Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2103.087473525668,
+      "y": 2244.8577897533737
+    },
+    {
+      "id": "o451:0",
+      "uid": "26475",
+      "title": "Капрал Баттон Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 182.11092647847968,
+      "y": 1767.9789841967363
+    },
+    {
+      "id": "o452:0",
+      "uid": "1349",
+      "title": "Плясунья Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1210.1564791795745,
+      "y": 2044.68643927281
+    },
+    {
+      "id": "o453:0",
+      "uid": "17871",
+      "title": "Дармен Спраутмор Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1486.2601419050116,
+      "y": 1714.992450245999
+    },
+    {
+      "id": "o454:0",
+      "uid": "22189",
+      "title": "Диллан Болефрег Продает ключ от входа в Катакомбы Обреченных",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2038.467467355885,
+      "y": 307.90560422085747
+    },
+    {
+      "id": "o455:0",
+      "uid": "17509",
+      "title": "Фермер Уолкотт Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 793.0637120837016,
+      "y": 1467.7219584758905
+    },
+    {
+      "id": "o456:0",
+      "uid": "19886",
+      "title": "Тимотус Йелроу Предлагает квест",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 1479.4967437982766
+    },
+    {
+      "id": "o457:0",
+      "uid": "28798",
+      "title": "Гил Вентур Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 311.35093881804585,
+      "y": 2280.182145720533
+    },
+    {
+      "id": "o458:0",
+      "uid": "20384",
+      "title": "Гийдиб из первого Круга",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1556.754694090229,
+      "y": 1950.488156693721
+    },
+    {
+      "id": "o459:0",
+      "uid": "1034",
+      "title": "Гол МТун",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 710.8200678676141,
+      "y": 1349.9741052520292
+    },
+    {
+      "id": "o460:0",
+      "uid": "16468",
+      "title": "Рыцарь Грел Стоунширер Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1127.9128349634868,
+      "y": 1055.604472192376
+    },
+    {
+      "id": "o461:0",
+      "uid": "27511",
+      "title": "Хаклетин Горсфут бродит",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1527.381964013055,
+      "y": 1926.938586048949
+    },
+    {
+      "id": "o462:0",
+      "uid": "16102",
+      "title": "Рыцарькапитан Антиллин Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 798.9382580991366,
+      "y": 2103.5603658847403
+    },
+    {
+      "id": "o463:0",
+      "uid": "786",
+      "title": "Мировой судья Рашель",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1122.038288948052,
+      "y": 1720.8798429071917
+    },
+    {
+      "id": "o464:0",
+      "uid": "31389",
+      "title": "Мэтси Роллингпин Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1685.5554869400335
+    },
+    {
+      "id": "o465:0",
+      "uid": "861",
+      "title": "Ремонтник Дарий Бунтан",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1498.009233935881,
+      "y": 1691.4428796012267
+    },
+    {
+      "id": "o466:0",
+      "uid": "810",
+      "title": "Даффи Торговец",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 487.5873192810907,
+      "y": 1679.6680942788405
+    },
+    {
+      "id": "o467:0",
+      "uid": "17510",
+      "title": "Новак Различные товары Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 246.73093264826275,
+      "y": 2333.16867967127
+    },
+    {
+      "id": "o468:0",
+      "uid": "31582",
+      "title": "Офицер Jenkins",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1122.038288948052,
+      "y": 1720.8798429071917
+    },
+    {
+      "id": "o469:0",
+      "uid": "31581",
+      "title": "Офицер Rathford",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1127.9128349634868,
+      "y": 1079.1540428371482
+    },
+    {
+      "id": "o470:0",
+      "uid": "923",
+      "title": "Сэр Динззи",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2026.7183753250154,
+      "y": 307.90560422085747
+    },
+    {
+      "id": "o471:0",
+      "uid": "68",
+      "title": "Кваллиум Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 393.5945830341334,
+      "y": 2297.8443237041115
+    },
+    {
+      "id": "o472:0",
+      "uid": "942",
+      "title": "Ученый альКилар Предлагает наследие",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1873.98017892371,
+      "y": 631.7122005864758
+    },
+    {
+      "id": "o473:0",
+      "uid": "1038",
+      "title": "Селинда Висперсонг",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1116.1637429326172,
+      "y": 1650.231130972875
+    },
+    {
+      "id": "o474:0",
+      "uid": "32111",
+      "title": "Сайард Сэйер Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1503.883779951316,
+      "y": 1697.3302722624196
+    },
+    {
+      "id": "o475:0",
+      "uid": "28597",
+      "title": "Надсмотрщица Линетта Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 276.1036627254369,
+      "y": 2356.718250316042
+    },
+    {
+      "id": "o476:0",
+      "uid": "1008",
+      "title": "Тоувин Ленивый",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1415.7655897197933,
+      "y": 2321.3938943488843
+    },
+    {
+      "id": "o477:0",
+      "uid": "30333",
+      "title": "Вильма Абатро",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1333.5219455037059,
+      "y": 1061.4918648535693
+    },
+    {
+      "id": "o478:0",
+      "uid": "782",
+      "title": "Вольфганг Константин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1204.2819331641397,
+      "y": 2062.3486172563894
+    },
+    {
+      "id": "o479:0",
+      "uid": "1003",
+      "title": "Юрий",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1304.1492154265318,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o480:0",
+      "uid": "200800210",
+      "title": "Летописец Эпох  Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1850.4819948619709,
+      "y": 655.2617712312481
+    },
+    {
+      "id": "o481:0",
+      "uid": "16581",
+      "title": "Гваль Рукзиф Предлагает наследие",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1315.8983074574012,
+      "y": 1043.82968686999
+    },
+    {
+      "id": "o482:0",
+      "uid": "16200",
+      "title": "Солдат Хомри",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1221.9055712104441,
+      "y": 2038.7990466116173
+    },
+    {
+      "id": "o483:0",
+      "uid": "34492",
+      "title": "Кинамер Гейлмол  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1492.1346879204461,
+      "y": 1691.4428796012267
+    },
+    {
+      "id": "o484:0",
+      "uid": "34525",
+      "title": "Кру Насето  Предлагает наследие",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 487.5873192810907,
+      "y": 1402.9606392027665
+    },
+    {
+      "id": "o485:0",
+      "uid": "200800533",
+      "title": "Танен Данос Лучник  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1498.009233935881,
+      "y": 1667.8933089564543
+    },
+    {
+      "id": "o486:0",
+      "uid": "34882",
+      "title": "Магнон Баэлвурн Истребитель гноллов  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1503.883779951316,
+      "y": 837.7709437282327
+    },
+    {
+      "id": "o487:0",
+      "uid": "34849",
+      "title": "Туллия Навар  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 622.7018776360917,
+      "y": 2197.75864846383
+    },
+    {
+      "id": "o488:0",
+      "uid": "200800610",
+      "title": "смехотунпродавец лотерейных жетонов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 164.48728843217512,
+      "y": 2362.605642977235
+    },
+    {
+      "id": "o489:0",
+      "uid": "34957",
+      "title": "Ревил Кулар  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1233.6546632413138,
+      "y": 1202.7892887222026
+    },
+    {
+      "id": "o490:0",
+      "uid": "34968",
+      "title": "Blat Berisen  Предлагает квесты, когда празднуется День Брисблэйна",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 352.4727609260896,
+      "y": 1862.177266775825
+    },
+    {
+      "id": "o491:0",
+      "uid": "34975",
+      "title": "Belazzor Fribles  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 258.48002467913244,
+      "y": 2115.3351512071267
+    },
+    {
+      "id": "o492:0",
+      "uid": "35021",
+      "title": "Harlan",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2144.209295633712,
+      "y": 2356.718250316042
+    },
+    {
+      "id": "o493:0",
+      "uid": "200800962",
+      "title": "ученик Академии Тайного Знания",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 552.2073254508738,
+      "y": 2156.546899835478
+    },
+    {
+      "id": "o494:0",
+      "uid": "200800967",
+      "title": "Лорд Кулар  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1315.8983074574012,
+      "y": 1037.9422942087967
+    },
+    {
+      "id": "o495:0",
+      "uid": "200801013",
+      "title": "Дух Валена Алый Маэстро  Для квеста из линейки Мечи Судьбы",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2191.205663757191,
+      "y": 1467.7219584758905
+    },
+    {
+      "id": "o496:0",
+      "uid": "200801017",
+      "title": "Ученик мастера телепортации Конкордии  Телепортирует в Келентин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 605.0782395897872,
+      "y": 1373.523675896801
+    },
+    {
+      "id": "o497:0",
+      "uid": "200801018",
+      "title": "Рыцарьлейтенант Алессо  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 446.4654971730469,
+      "y": 1397.0732465415738
+    },
+    {
+      "id": "o498:0",
+      "uid": "35615",
+      "title": "Игнар Стидерт  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1180.7837491024004,
+      "y": 2056.461224595196
+    },
+    {
+      "id": "o499:0",
+      "uid": "35617",
+      "title": "Сфинкс Вольнодумцев Лига Вольнодумцев",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 381.84549100326376,
+      "y": 2427.3669622503594
+    },
+    {
+      "id": "o500:0",
+      "uid": "35761",
+      "title": "Флорес Повар  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 493.4618652965255,
+      "y": 1673.7807016176473
+    },
+    {
+      "id": "o501:0",
+      "uid": "200801988",
+      "title": "Ландвин Веламир  Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1503.883779951316,
+      "y": 1697.3302722624196
+    },
+    {
+      "id": "o502:0",
+      "uid": "200801989",
+      "title": "Хаддек Вимки  Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1685.5554869400335
+    },
+    {
+      "id": "o503:0",
+      "uid": "200801990",
+      "title": "Купер Различные товары  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1310.0237614419664,
+      "y": 1043.82968686999
+    },
+    {
+      "id": "o504:0",
+      "uid": "200801998",
+      "title": "Аруф Вулфчейзер  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1679.6680942788405
+    },
+    {
+      "id": "o505:0",
+      "uid": "200802015",
+      "title": "Релана Эверглейд Тунарийский Альянс",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2067.8401974330595,
+      "y": 2256.63257507576
+    },
+    {
+      "id": "o506:0",
+      "uid": "29812",
+      "title": "Жаровня 5 для квеста Солусека Ро",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2144.209295633712,
+      "y": 2221.308219108602
+    },
+    {
+      "id": "o507:0",
+      "uid": "27840",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 969.3000925467466,
+      "y": 1514.8210997654348
+    },
+    {
+      "id": "o508:0",
+      "uid": "28922",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 428.84185912674235,
+      "y": 2415.5921769279726
+    },
+    {
+      "id": "o509:0",
+      "uid": "26372",
+      "title": "Первая область с гноллами для квеста магов из книг предсказателя",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1938.600185093493,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o510:0",
+      "uid": "27461",
+      "title": "11 Патруль Пекетта",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 264.3545706945672,
+      "y": 2362.605642977235
+    },
+    {
+      "id": "o511:0",
+      "uid": "26373",
+      "title": "Вторая область с гноллами для квеста магов из книг предсказателя",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2044.34201337132,
+      "y": 2344.943464993656
+    },
+    {
+      "id": "o512:0",
+      "uid": "26374",
+      "title": "Третья область с гноллами для квеста магов из книг предсказателя",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2144.209295633712,
+      "y": 2350.8308576548493
+    },
+    {
+      "id": "o513:0",
+      "uid": "1005",
+      "title": "Колокол Валена",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 1473.6093511370836
+    },
+    {
+      "id": "o514:0",
+      "uid": "31086",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 646.200061697831,
+      "y": 2015.2494759668446
+    },
+    {
+      "id": "o515:0",
+      "uid": "30919",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 287.8527547563066,
+      "y": 702.3609125207925
+    },
+    {
+      "id": "o516:0",
+      "uid": "35682",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 223.23274858652343,
+      "y": 502.1895620402285
+    },
+    {
+      "id": "o517:0",
+      "uid": "35750",
+      "title": "зарытый сундук с сокровищами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 593.3291475589175,
+      "y": 1520.7084924266278
+    },
+    {
+      "id": "o518:0",
+      "uid": "31719",
+      "title": "Статуэтка леди Валериан",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1304.1492154265318,
+      "y": 1037.9422942087967
+    },
+    {
+      "id": "o519:0",
+      "uid": "35766",
+      "title": "стог сена",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 887.0564483306588,
+      "y": 2080.0107952399685
+    },
+    {
+      "id": "o520:0",
+      "uid": "31474",
+      "title": "в Бар Брелла",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 610.9527856052221,
+      "y": 1414.735424525153
+    },
+    {
+      "id": "o521:0",
+      "uid": "34142",
+      "title": "в Ров Огненных Туманов",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2061.965651417624,
+      "y": 2238.970397092181
+    },
+    {
+      "id": "o522:0",
+      "uid": "29266",
+      "title": "Место упокоения Гаранеля",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2185.331117741756,
+      "y": 1467.7219584758905
+    },
+    {
+      "id": "o523:0",
+      "uid": "1017",
+      "title": "в Черную Нору к Пивоварне Черной Норы",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1956.2238231397973,
+      "y": 2645.200490714502
+    },
+    {
+      "id": "o524:0",
+      "uid": "200800406",
+      "title": "дверь в подвал на дереве вырезано озображение черепа и скрещенных мечей",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 258.48002467913244,
+      "y": 2374.3804282996216
+    },
+    {
+      "id": "o525:0",
+      "uid": "34598",
+      "title": "на Торфяное Болото",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 52.87091413891342,
+      "y": 1968.1503346773006
+    },
+    {
+      "id": "o526:0",
+      "uid": "200800699",
+      "title": "в Черную Нору секретный вход",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2144.209295633712,
+      "y": 2556.8896007966064
+    },
+    {
+      "id": "o527:0",
+      "uid": "200802008",
+      "title": "в Громовые Степи",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 146.86365038587064,
+      "y": 2374.3804282996216
+    },
+    {
+      "id": "o528:0",
+      "uid": "200802009",
+      "title": "плавание по Кейносу  Направления",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 140.98910437043585,
+      "y": 2374.3804282996216
+    },
+    {
+      "id": "o529:0",
+      "uid": "200802010",
+      "title": "уплыть из Кейноса  Направления",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 146.86365038587064,
+      "y": 2380.2678209608143
+    },
+    {
+      "id": "o530:0",
+      "uid": "35860",
+      "title": "Кейносский Зал Гильдии Т3  Покупка",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 170.36183444761,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o531:1",
+      "uid": "924",
+      "title": "Лорд Ризон",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2305.7505510031087,
+      "y": 552.1141486111917
+    },
+    {
+      "id": "o531:2",
+      "uid": "925",
+      "title": "Закрытый сундук",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2300.7274823396438,
+      "y": 557.5189763525485
+    },
+    {
+      "id": "o532:1",
+      "uid": "20544",
+      "title": "Круг неопрятных друидов",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2338.722336429458,
+      "y": 1160.6672128680723
+    },
+    {
+      "id": "o533:1",
+      "uid": "22287",
+      "title": "a GlobeObject",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2367.816337481951,
+      "y": 997.3572532685444
+    },
+    {
+      "id": "o533:2",
+      "uid": "22288",
+      "title": "a knobby Tree",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2367.3815202034475,
+      "y": 998.0529445474212
+    },
+    {
+      "id": "o534:1",
+      "uid": "22141",
+      "title": "Деревянная дощечка можно оставить отметку",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2666.30040124329,
+      "y": 1850.0945255296226
+    },
+    {
+      "id": "o534:2",
+      "uid": "22056",
+      "title": "Караульный Актон",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2668.9392483752476,
+      "y": 1843.6596556705347
+    },
+    {
+      "id": "o535:1",
+      "uid": "15687",
+      "title": "Лича Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2779.7824018084207,
+      "y": 785.7022391974967
+    },
+    {
+      "id": "o535:2",
+      "uid": "19818",
+      "title": "21 Охота на Ветроловского Гремучника",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2778.9490816614866,
+      "y": 785.1930048921013
+    },
+    {
+      "id": "o536:1",
+      "uid": "22083",
+      "title": "Йору Старик",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2792.5887528483404,
+      "y": 787.3873052120089
+    },
+    {
+      "id": "o536:2",
+      "uid": "16585",
+      "title": "Блартон Бламбл Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2793.046080813789,
+      "y": 788.6071894396391
+    },
+    {
+      "id": "o537:1",
+      "uid": "1051",
+      "title": "Могила Холли Ветролов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2819.6544560610346,
+      "y": 690.6374531857092
+    },
+    {
+      "id": "o537:2",
+      "uid": "20037",
+      "title": "Gwern",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2819.6544560610346,
+      "y": 690.6374531857092
+    },
+    {
+      "id": "o538:1",
+      "uid": "16582",
+      "title": "спрятанный клинок",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2887.6047697089575,
+      "y": 821.3949346029452
+    },
+    {
+      "id": "o539:1",
+      "uid": "18533",
+      "title": "Пещера подстрекателей Кровавых Клинков",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2977.962136196666,
+      "y": 722.1868331063488
+    },
+    {
+      "id": "o540:0",
+      "uid": "22370",
+      "title": "Район обитания животных. Молодые кодьяки (",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 3025.3407612682795,
+      "y": 2181.3544603651208
+    },
+    {
+      "id": "o541:1",
+      "uid": "19789",
+      "title": "Скрытая Долина",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3056.016456626165,
+      "y": 2523.3022772624768
+    },
+    {
+      "id": "o542:1",
+      "uid": "1294",
+      "title": "Огромные волки ур.20",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3104.5342074032214,
+      "y": 458.6465065572354
+    },
+    {
+      "id": "o542:2",
+      "uid": "19828",
+      "title": "Огромные кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3104.5342074032214,
+      "y": 458.6465065572354
+    },
+    {
+      "id": "o543:1",
+      "uid": "19806",
+      "title": "Легенды и придания",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3114.962283130828,
+      "y": 1912.8345066557367
+    },
+    {
+      "id": "o543:2",
+      "uid": "19807",
+      "title": "12 Манифест охотника",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3108.3304436281437,
+      "y": 1920.4383007158472
+    },
+    {
+      "id": "o544:1",
+      "uid": "16558",
+      "title": "Рыцарь Грельда Стоунширер Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3200.180842045776,
+      "y": 1929.3036070325054
+    },
+    {
+      "id": "o545:1",
+      "uid": "959",
+      "title": "Ноа Салис",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3254.1383215597625,
+      "y": 1990.5043117354917
+    },
+    {
+      "id": "o546:0",
+      "uid": "22141",
+      "title": "Деревянная дощечка можно оставить отметку",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2670.3939484278717,
+      "y": 1848.9020426089392
+    },
+    {
+      "id": "o547:0",
+      "uid": "26672",
+      "title": "Пещера рядом с гигантскими волками",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3054.4347623207714,
+      "y": 554.0873629269693
+    },
+    {
+      "id": "o548:0",
+      "uid": "21288",
+      "title": "Прибрежная Роща",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3217.3611682147293,
+      "y": 443.2698903415753
+    },
+    {
+      "id": "o549:0",
+      "uid": "17474",
+      "title": "Крепость Клыколом",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3042.7971618997744,
+      "y": 863.2097864546465
+    },
+    {
+      "id": "o550:0",
+      "uid": "28646",
+      "title": "тайник с поленницей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2606.387146112389,
+      "y": 1878.0645353945692
+    },
+    {
+      "id": "o551:0",
+      "uid": "34045",
+      "title": "Ежевичный Лес",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2379.453937902948,
+      "y": 1878.0645353945692
+    },
+    {
+      "id": "o552:0",
+      "uid": "1055",
+      "title": "Поляна Ковена",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2460.9171408499265,
+      "y": 1440.6271436101201
+    },
+    {
+      "id": "o553:0",
+      "uid": "30500",
+      "title": "Нагорья гноллобоев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2856.595555163823,
+      "y": 1755.5820656949234
+    },
+    {
+      "id": "o554:0",
+      "uid": "26698",
+      "title": "Крепость Гноллобоев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3112.622764425757,
+      "y": 1918.8920252944513
+    },
+    {
+      "id": "o555:0",
+      "uid": "925",
+      "title": "Закрытый сундук",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2303.809535166468,
+      "y": 554.0873629269693
+    },
+    {
+      "id": "o556:0",
+      "uid": "25741",
+      "title": "Ферма Макквиббла",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2810.045153479836,
+      "y": 1178.1647085394502
+    },
+    {
+      "id": "o557:0",
+      "uid": "26510",
+      "title": "Северовосточное поле",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3002.065560426285,
+      "y": 1073.1797345111825
+    },
+    {
+      "id": "o558:0",
+      "uid": "16540",
+      "title": "Норратэкспресс",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3153.354365899246,
+      "y": 2123.0294747938606
+    },
+    {
+      "id": "o559:0",
+      "uid": "26746",
+      "title": "Северные крестьянские угодья",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2984.6091597947902,
+      "y": 1318.144673910474
+    },
+    {
+      "id": "o560:0",
+      "uid": "16251",
+      "title": "штабель бревен",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2682.0315488488686,
+      "y": 1358.972163810356
+    },
+    {
+      "id": "o561:0",
+      "uid": "1056",
+      "title": "Круг Неопрятных друидов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2338.722336429458,
+      "y": 1160.6672128680723
+    },
+    {
+      "id": "o562:0",
+      "uid": "30756",
+      "title": "cоленые слезы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2513.2863427444127,
+      "y": 1504.7846277385058
+    },
+    {
+      "id": "o563:0",
+      "uid": "30501",
+      "title": "Поля с пугалами",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2955.515158742298,
+      "y": 2152.191967579491
+    },
+    {
+      "id": "o564:0",
+      "uid": "28635",
+      "title": "лагерь поселенцев",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2583.1119452703947,
+      "y": 1837.2370454946872
+    },
+    {
+      "id": "o565:0",
+      "uid": "26692",
+      "title": "башня грифонов Громовые Степи",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3153.354365899246,
+      "y": 2134.694471908113
+    },
+    {
+      "id": "o566:0",
+      "uid": "1459",
+      "title": "странная статуя можно оставить отметку",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2990.4279600052882,
+      "y": 758.224812426379
+    },
+    {
+      "id": "o567:0",
+      "uid": "27361",
+      "title": "Снабженцы",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3357.012373266693,
+      "y": 2257.176941607759
+    },
+    {
+      "id": "o568:0",
+      "uid": "1051",
+      "title": "Могила Холли Ветролов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2821.6827539008323,
+      "y": 688.234829740867
+    },
+    {
+      "id": "o569:0",
+      "uid": "26452",
+      "title": "Громовое Ущелье точка возрождения",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3246.4551692672217,
+      "y": 2111.3644776796086
+    },
+    {
+      "id": "o570:0",
+      "uid": "692",
+      "title": "надгробие Мотте",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3188.267167162237,
+      "y": 2502.141881007051
+    },
+    {
+      "id": "o571:0",
+      "uid": "915",
+      "title": "Деревня Ветроловов",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2833.3203543218297,
+      "y": 775.7223080977568
+    },
+    {
+      "id": "o572:0",
+      "uid": "34873",
+      "title": "Stone of Graw",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1937.2251219050631,
+      "y": 2653.7868434923257
+    },
+    {
+      "id": "o573:0",
+      "uid": "35284",
+      "title": "Руины Кальторзиса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2303.809535166468,
+      "y": 513.2598730270872
+    },
+    {
+      "id": "o574:0",
+      "uid": "28691",
+      "title": "хранительница логова",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3188.267167162237,
+      "y": 2496.3093824499247
+    },
+    {
+      "id": "o575:0",
+      "uid": "588",
+      "title": "потерявшие рассудок фермеры",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2798.407553058839,
+      "y": 1183.9972070965764
+    },
+    {
+      "id": "o576:0",
+      "uid": "785",
+      "title": "яростные лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3048.6159621102734,
+      "y": 2146.359469022365
+    },
+    {
+      "id": "o577:0",
+      "uid": "784",
+      "title": "яростные лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3188.267167162237,
+      "y": 1971.3845123085853
+    },
+    {
+      "id": "o578:0",
+      "uid": "775",
+      "title": "туманные кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3083.5287633732637,
+      "y": 2292.1719329505145
+    },
+    {
+      "id": "o579:0",
+      "uid": "26517",
+      "title": "древние осьминоги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3566.489180844638,
+      "y": 834.0472936690165
+    },
+    {
+      "id": "o580:0",
+      "uid": "16290",
+      "title": "древние осьминоги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3578.126781265635,
+      "y": 641.574841283859
+    },
+    {
+      "id": "o581:0",
+      "uid": "23475",
+      "title": "земляные многоножки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2874.0519557953185,
+      "y": 1265.6521868963403
+    },
+    {
+      "id": "o582:0",
+      "uid": "21383",
+      "title": "земляные многоножки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2891.5083564268148,
+      "y": 1160.6672128680723
+    },
+    {
+      "id": "o583:0",
+      "uid": "17553",
+      "title": "неупокоенные кальторзиецы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2780.951152427343,
+      "y": 437.4373917844494
+    },
+    {
+      "id": "o584:0",
+      "uid": "587",
+      "title": "набитые гнильем пугала",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2693.6691492698665,
+      "y": 1253.987189782088
+    },
+    {
+      "id": "o585:0",
+      "uid": "586",
+      "title": "набитые гнильем пугала",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2949.696358531799,
+      "y": 1096.5097287396866
+    },
+    {
+      "id": "o586:0",
+      "uid": "32270",
+      "title": "Лесной волк",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2239.8027328509843,
+      "y": 1557.2771147526396
+    },
+    {
+      "id": "o587:0",
+      "uid": "777",
+      "title": "молодые кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3048.6159621102734,
+      "y": 2093.866982008231
+    },
+    {
+      "id": "o588:0",
+      "uid": "31362",
+      "title": "клирики Кальторзиса",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3176.6295667412396,
+      "y": 834.0472936690165
+    },
+    {
+      "id": "o589:0",
+      "uid": "24493",
+      "title": "рыцари, маги Кальторзиса гигантские кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2443.460740218431,
+      "y": 629.909844169607
+    },
+    {
+      "id": "o590:0",
+      "uid": "16119",
+      "title": "темноклешние крабы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3409.381575161179,
+      "y": 1003.1897518256706
+    },
+    {
+      "id": "o591:0",
+      "uid": "1057",
+      "title": "темнолапызаклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2437.6419400079326,
+      "y": 2117.196976236735
+    },
+    {
+      "id": "o592:0",
+      "uid": "28571",
+      "title": "саблезубыночные бродяги",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3194.0859673727355,
+      "y": 1522.2821234098838
+    },
+    {
+      "id": "o593:0",
+      "uid": "694",
+      "title": "оскверненные оруженосцы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3275.5491703197144,
+      "y": 1761.4145642520493
+    },
+    {
+      "id": "o594:0",
+      "uid": "1821",
+      "title": "павшие рыцари",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3374.4687738981884,
+      "y": 1691.4245815665377
+    },
+    {
+      "id": "o595:0",
+      "uid": "32402",
+      "title": "гигантские кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3240.6363690567227,
+      "y": 443.2698903415753
+    },
+    {
+      "id": "o596:0",
+      "uid": "19071",
+      "title": "гноллызащитники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2280.5343343244735,
+      "y": 1883.897033951695
+    },
+    {
+      "id": "o597:0",
+      "uid": "691",
+      "title": "покрытые копотью дикари",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3060.2535625312703,
+      "y": 2548.8018694640587
+    },
+    {
+      "id": "o598:0",
+      "uid": "1053",
+      "title": "разбойники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2484.1923416919203,
+      "y": 979.8597575971667
+    },
+    {
+      "id": "o599:0",
+      "uid": "20670",
+      "title": "разбойники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3391.9251745296838,
+      "y": 460.76738601295335
+    },
+    {
+      "id": "o600:0",
+      "uid": "22244",
+      "title": "гигантские волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2606.387146112389,
+      "y": 694.067328297993
+    },
+    {
+      "id": "o601:0",
+      "uid": "753",
+      "title": "набитые гнильем пугала",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2920.6023574793066,
+      "y": 2111.3644776796086
+    },
+    {
+      "id": "o602:0",
+      "uid": "1399",
+      "title": "саблезубывояки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2233.983932640486,
+      "y": 1714.7545757950413
+    },
+    {
+      "id": "o603:0",
+      "uid": "32497",
+      "title": "Стражи лагеря Sabertooth",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2588.930745480893,
+      "y": 1329.8096710247262
+    },
+    {
+      "id": "o604:0",
+      "uid": "21363",
+      "title": "Палатка саблезубамучителя",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2472.5547412709234,
+      "y": 2426.319399764412
+    },
+    {
+      "id": "o605:0",
+      "uid": "16291",
+      "title": "отсыревшие скелеты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3607.2207823181275,
+      "y": 962.3622619257885
+    },
+    {
+      "id": "o606:0",
+      "uid": "26396",
+      "title": "гигантские волки Для квеста Поручения Селвин. Часть 2",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2606.387146112389,
+      "y": 542.4223658127172
+    },
+    {
+      "id": "o607:0",
+      "uid": "16120",
+      "title": "колючие кустарники",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3281.367970530213,
+      "y": 898.2047777974027
+    },
+    {
+      "id": "o608:0",
+      "uid": "19866",
+      "title": "приливные чудовища",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2618.0247465333855,
+      "y": 279.95993074204756
+    },
+    {
+      "id": "o609:0",
+      "uid": "24922",
+      "title": "приливные чудовища",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2833.3203543218297,
+      "y": 279.95993074204756
+    },
+    {
+      "id": "o610:0",
+      "uid": "24157",
+      "title": "молодые кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2577.2931450598962,
+      "y": 1953.8870166372071
+    },
+    {
+      "id": "o611:0",
+      "uid": "200800051",
+      "title": "чумные дубы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2763.4947517958476,
+      "y": 2239.6794459363805
+    },
+    {
+      "id": "o612:0",
+      "uid": "200800060",
+      "title": "темнолапыамбалы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2798.407553058839,
+      "y": 2263.009440164885
+    },
+    {
+      "id": "o613:0",
+      "uid": "200800076",
+      "title": "темнолапыамбалы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2460.9171408499265,
+      "y": 2099.699480565357
+    },
+    {
+      "id": "o614:0",
+      "uid": "200800077",
+      "title": "саблезубызаклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2431.823139797434,
+      "y": 1854.7345411660654
+    },
+    {
+      "id": "o615:0",
+      "uid": "200800078",
+      "title": "молодые кодьяки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2449.2795404289295,
+      "y": 1837.2370454946872
+    },
+    {
+      "id": "o616:0",
+      "uid": "200800079",
+      "title": "яростные лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2449.2795404289295,
+      "y": 1872.2320368374433
+    },
+    {
+      "id": "o617:0",
+      "uid": "35307",
+      "title": "седые барсуки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2519.105142954911,
+      "y": 1714.7545757950413
+    },
+    {
+      "id": "o618:0",
+      "uid": "35306",
+      "title": "Разъяренные волки и одичавшие лесные волки",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2746.0383511643527,
+      "y": 1487.287132067128
+    },
+    {
+      "id": "o619:0",
+      "uid": "35649",
+      "title": "саблезубызаклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2379.453937902948,
+      "y": 1819.7395498233093
+    },
+    {
+      "id": "o620:0",
+      "uid": "26458",
+      "title": "Гигантские tidewalker",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2559.8367444284013,
+      "y": 344.11741487043355
+    },
+    {
+      "id": "o621:0",
+      "uid": "35678",
+      "title": "саблезубызаклинатели рун",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2391.091538323945,
+      "y": 1971.3845123085853
+    },
+    {
+      "id": "o622:0",
+      "uid": "200802006",
+      "title": "камнеротые ящерицы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2263.077933692978,
+      "y": 769.8898095406308
+    },
+    {
+      "id": "o623:0",
+      "uid": "21356",
+      "title": "Чернокор",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3298.8243711617083,
+      "y": 985.6922561542926
+    },
+    {
+      "id": "o624:0",
+      "uid": "16320",
+      "title": "Дэнкоуд Сосновый",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2495.8299421129173,
+      "y": 2123.0294747938606
+    },
+    {
+      "id": "o625:0",
+      "uid": "16391",
+      "title": "Гролвен Чиптус",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2513.2863427444127,
+      "y": 2327.1669242932708
+    },
+    {
+      "id": "o626:0",
+      "uid": "32669",
+      "title": "Леди Фейдет",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2431.823139797434,
+      "y": 1149.00221575382
+    },
+    {
+      "id": "o627:0",
+      "uid": "924",
+      "title": "Лорд Ризон",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2309.6283353769663,
+      "y": 548.2548643698433
+    },
+    {
+      "id": "o628:0",
+      "uid": "31576",
+      "title": "НикВик Темнолап",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2373.63513769245,
+      "y": 2391.3244084216562
+    },
+    {
+      "id": "o629:0",
+      "uid": "32225",
+      "title": "Саблезубвожак",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2670.3939484278717,
+      "y": 2437.984396878665
+    },
+    {
+      "id": "o630:0",
+      "uid": "584",
+      "title": "Странник Сарн",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3252.2739694777197,
+      "y": 2029.709497879845
+    },
+    {
+      "id": "o631:0",
+      "uid": "22296",
+      "title": "Каменная Клешня",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3578.126781265635,
+      "y": 1067.3472359540565
+    },
+    {
+      "id": "o632:0",
+      "uid": "22309",
+      "title": "Клыкастый повелитель темнолапов",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2519.105142954911,
+      "y": 2187.186958922247
+    },
+    {
+      "id": "o633:0",
+      "uid": "28024",
+      "title": "Ворн Скатброу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3048.6159621102734,
+      "y": 845.7122907832688
+    },
+    {
+      "id": "o634:0",
+      "uid": "29192",
+      "title": "Зарла Винло",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2996.246760215787,
+      "y": 559.9198614840951
+    },
+    {
+      "id": "o635:0",
+      "uid": "34660",
+      "title": "Аватар Болезни Проявление Миров",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3228.998768635726,
+      "y": 367.4474090989375
+    },
+    {
+      "id": "o636:0",
+      "uid": "34972",
+      "title": "ДжейлКирк",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2571.4743448493978,
+      "y": 1382.30215803886
+    },
+    {
+      "id": "o637:0",
+      "uid": "34973",
+      "title": "Граалвен",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2577.2931450598962,
+      "y": 1335.6421695818522
+    },
+    {
+      "id": "o638:0",
+      "uid": "34876",
+      "title": "Тактик Менгз",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2699.487949480365,
+      "y": 2472.979388221421
+    },
+    {
+      "id": "o639:0",
+      "uid": "34874",
+      "title": "Оживитель ЗАфа",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2996.246760215787,
+      "y": 2029.709497879845
+    },
+    {
+      "id": "o640:0",
+      "uid": "34970",
+      "title": "Браак Рептилия",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3188.267167162237,
+      "y": 1522.2821234098838
+    },
+    {
+      "id": "o641:0",
+      "uid": "20483",
+      "title": "Мэр Вудбридж",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2856.595555163823,
+      "y": 682.402331183741
+    },
+    {
+      "id": "o642:0",
+      "uid": "28826",
+      "title": "Блут Кузнец",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2949.696358531799,
+      "y": 1096.5097287396866
+    },
+    {
+      "id": "o643:0",
+      "uid": "35784",
+      "title": "Блут Кузнец",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2827.5015541113307,
+      "y": 1032.3522446113006
+    },
+    {
+      "id": "o644:0",
+      "uid": "585",
+      "title": "Фелзик Дарсин",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2972.971559373793,
+      "y": 904.0372763545288
+    },
+    {
+      "id": "o645:0",
+      "uid": "200800734",
+      "title": "Риазон Ханагом",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2868.23315558482,
+      "y": 705.732325412245
+    },
+    {
+      "id": "o646:0",
+      "uid": "26774",
+      "title": "Ангелина Макквиббл Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2780.951152427343,
+      "y": 799.0523023262609
+    },
+    {
+      "id": "o647:0",
+      "uid": "16585",
+      "title": "Блартон Бламбл Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2780.951152427343,
+      "y": 793.219803769135
+    },
+    {
+      "id": "o648:0",
+      "uid": "26775",
+      "title": "Бобби Макквиббл Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2903.1459568478117,
+      "y": 705.732325412245
+    },
+    {
+      "id": "o649:0",
+      "uid": "27794",
+      "title": "Бриза Хармет Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2792.5887528483404,
+      "y": 822.3822965547649
+    },
+    {
+      "id": "o650:0",
+      "uid": "29179",
+      "title": "Дисимбал Слутарн",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3421.019175582176,
+      "y": 2193.019457479373
+    },
+    {
+      "id": "o651:0",
+      "uid": "34094",
+      "title": "Стивен Пайкфист внутри пещеры вход через подводный тоннель с озера",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3025.3407612682795,
+      "y": 734.894818197875
+    },
+    {
+      "id": "o652:0",
+      "uid": "15686",
+      "title": "Харток Вулимен Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2763.4947517958476,
+      "y": 804.8848008833868
+    },
+    {
+      "id": "o653:0",
+      "uid": "32551",
+      "title": "Генри Максвелл Деналис  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2827.5015541113307,
+      "y": 793.219803769135
+    },
+    {
+      "id": "o654:0",
+      "uid": "1293",
+      "title": "Историк Ротпо",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2606.387146112389,
+      "y": 542.4223658127172
+    },
+    {
+      "id": "o655:0",
+      "uid": "16558",
+      "title": "Рыцарь Грельда Стоунширер Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3194.0859673727355,
+      "y": 1924.724523851577
+    },
+    {
+      "id": "o656:0",
+      "uid": "1400",
+      "title": "Рыцарь Морте Вингхаммер Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2676.21274863837,
+      "y": 1819.7395498233093
+    },
+    {
+      "id": "o657:0",
+      "uid": "15687",
+      "title": "Лича Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2775.1323522168445,
+      "y": 781.5548066548829
+    },
+    {
+      "id": "o658:0",
+      "uid": "28550",
+      "title": "Лорд Беннет Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3124.260364846754,
+      "y": 1895.5620310659472
+    },
+    {
+      "id": "o659:0",
+      "uid": "1608",
+      "title": "Мистер Юмтум Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2327.0847360084613,
+      "y": 1417.297149381616
+    },
+    {
+      "id": "o660:0",
+      "uid": "30656",
+      "title": "Старик Макквиббл Для квестов",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2862.414355374322,
+      "y": 711.5648239693709
+    },
+    {
+      "id": "o661:0",
+      "uid": "22303",
+      "title": "Старина Одноглазый Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2943.877558321301,
+      "y": 711.5648239693709
+    },
+    {
+      "id": "o662:0",
+      "uid": "30336",
+      "title": "Периниус Абатро Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3124.260364846754,
+      "y": 1924.724523851577
+    },
+    {
+      "id": "o663:0",
+      "uid": "32552",
+      "title": "Периниус Абатро 2ой  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2908.9647570583097,
+      "y": 799.0523023262609
+    },
+    {
+      "id": "o664:0",
+      "uid": "26999",
+      "title": "Пончи Шорттоу Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2850.776754953325,
+      "y": 769.8898095406308
+    },
+    {
+      "id": "o665:0",
+      "uid": "34098",
+      "title": "Коналл Лэнсбрекер  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2839.139154532328,
+      "y": 670.737334069489
+    },
+    {
+      "id": "o666:0",
+      "uid": "474",
+      "title": "Рикантус Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2949.696358531799,
+      "y": 2367.994414193153
+    },
+    {
+      "id": "o667:0",
+      "uid": "25673",
+      "title": "Расти Сейлз Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3252.2739694777197,
+      "y": 2006.379503651341
+    },
+    {
+      "id": "o668:0",
+      "uid": "25738",
+      "title": "Шанти Гагглсхорн Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3066.0723627417683,
+      "y": 1265.6521868963403
+    },
+    {
+      "id": "o669:0",
+      "uid": "783",
+      "title": "Сиалла Виндвиспер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3153.354365899246,
+      "y": 1825.5720483804355
+    },
+    {
+      "id": "o670:0",
+      "uid": "24307",
+      "title": "Воробей Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3444.2943764241704,
+      "y": 1014.8547489399225
+    },
+    {
+      "id": "o671:0",
+      "uid": "1052",
+      "title": "Тимоти Купер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2239.8027328509843,
+      "y": 396.6099018845675
+    },
+    {
+      "id": "o672:0",
+      "uid": "29836",
+      "title": "Велрик Торч Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2402.729138744942,
+      "y": 985.6922561542926
+    },
+    {
+      "id": "o673:0",
+      "uid": "476",
+      "title": "Вишра",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2879.8707560058174,
+      "y": 2292.1719329505145
+    },
+    {
+      "id": "o674:0",
+      "uid": "916",
+      "title": "Старик Йору Предлагает наследие",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2769.3135520063465,
+      "y": 810.717299440513
+    },
+    {
+      "id": "o675:0",
+      "uid": "200800086",
+      "title": "Дворн Соулфордж  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2891.5083564268148,
+      "y": 2274.6744372791363
+    },
+    {
+      "id": "o676:0",
+      "uid": "200800259",
+      "title": "Сержант Тиллин  Предлагает квесты",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3130.0791650572523,
+      "y": 1860.5670397231913
+    },
+    {
+      "id": "o677:0",
+      "uid": "34878",
+      "title": "Булвар Ракгам Истребитель гноллов  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3112.622764425757,
+      "y": 1918.8920252944513
+    },
+    {
+      "id": "o678:0",
+      "uid": "34879",
+      "title": "Барстан Рейбл Офицер доставки",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3118.4415646362554,
+      "y": 1924.724523851577
+    },
+    {
+      "id": "o679:0",
+      "uid": "30371",
+      "title": "Крифру Необходим для квеста",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3031.159561478778,
+      "y": 1668.094587338033
+    },
+    {
+      "id": "o680:0",
+      "uid": "35764",
+      "title": "Daryann",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2821.6827539008323,
+      "y": 816.5497979976391
+    },
+    {
+      "id": "o681:0",
+      "uid": "35753",
+      "title": "Профессор Хериберт  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2891.5083564268148,
+      "y": 711.5648239693709
+    },
+    {
+      "id": "o682:0",
+      "uid": "35221",
+      "title": "Дольф НОВЫЕ Стальные Воины",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2839.139154532328,
+      "y": 676.569832626615
+    },
+    {
+      "id": "o683:0",
+      "uid": "200802003",
+      "title": "Джимбо НОВЫЕ Стальные Воины",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2833.3203543218297,
+      "y": 676.569832626615
+    },
+    {
+      "id": "o684:0",
+      "uid": "200802004",
+      "title": "Кирни НОВЫЕ Стальные Воины",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2839.139154532328,
+      "y": 682.402331183741
+    },
+    {
+      "id": "o685:0",
+      "uid": "200801999",
+      "title": "Сэр Хегель Хаммерхарт",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3118.4415646362554,
+      "y": 1901.3945296230734
+    },
+    {
+      "id": "o686:0",
+      "uid": "200802000",
+      "title": "Капитан Белто  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3100.9851640047596,
+      "y": 1924.724523851577
+    },
+    {
+      "id": "o687:0",
+      "uid": "200802001",
+      "title": "Геддард Различные товары  Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3106.803964215258,
+      "y": 1918.8920252944513
+    },
+    {
+      "id": "o688:0",
+      "uid": "200802002",
+      "title": "Дэрианн Стормрайдер  Предлагает квест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2810.045153479836,
+      "y": 822.3822965547649
+    },
+    {
+      "id": "o689:0",
+      "uid": "200802005",
+      "title": "Историк Ротпо",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2629.6623469543824,
+      "y": 548.2548643698433
+    },
+    {
+      "id": "o690:0",
+      "uid": "29224",
+      "title": "Профессор Хериберт Для квеста",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2623.843546743884,
+      "y": 1364.804662367482
+    },
+    {
+      "id": "o691:0",
+      "uid": "19807",
+      "title": "12 Манифест охотника",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3100.9851640047596,
+      "y": 1924.724523851577
+    },
+    {
+      "id": "o692:0",
+      "uid": "19806",
+      "title": "Легенды и придания",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3118.4415646362554,
+      "y": 1913.0595267373253
+    },
+    {
+      "id": "o693:0",
+      "uid": "16165",
+      "title": "Квест Колесо Тартона. Второй этаж дома в деревне Ветроловов",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2856.595555163823,
+      "y": 845.7122907832688
+    },
+    {
+      "id": "o694:0",
+      "uid": "16588",
+      "title": "банка с наживкой",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3025.3407612682795,
+      "y": 1615.6021003238995
+    },
+    {
+      "id": "o695:0",
+      "uid": "19818",
+      "title": "21 Охота на Ветроловского Гремучника",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2769.3135520063465,
+      "y": 787.3873052120089
+    },
+    {
+      "id": "o696:0",
+      "uid": "200802016",
+      "title": "19 Легенда о Мотте",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2769.3135520063465,
+      "y": 787.3873052120089
+    },
+    {
+      "id": "o697:0",
+      "uid": "17812",
+      "title": "15 Вторжение в Дол",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3217.3611682147293,
+      "y": 1399.7996537102376
+    },
+    {
+      "id": "o698:0",
+      "uid": "31580",
+      "title": "15 Вторжение в Дол",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3234.8175688462247,
+      "y": 1586.43960753827
+    },
+    {
+      "id": "o700:0",
+      "uid": "16252",
+      "title": "штабель дров Кейнос Саботаж",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2833.3203543218297,
+      "y": 1358.972163810356
+    },
+    {
+      "id": "o701:0",
+      "uid": "23567",
+      "title": "Перевернутая лодка",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2868.23315558482,
+      "y": 758.224812426379
+    },
+    {
+      "id": "o702:0",
+      "uid": "23772",
+      "title": "Кейносский Акведук, склад 1Б",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2268.8967339034766,
+      "y": 1096.5097287396866
+    },
+    {
+      "id": "o703:0",
+      "uid": "16960",
+      "title": "штабель дров для квеста Саботаж Кейнос",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2943.877558321301,
+      "y": 1463.9571378386238
+    },
+    {
+      "id": "o704:0",
+      "uid": "19776",
+      "title": "15 Надгробие Йолины Красноперой",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2699.487949480365,
+      "y": 542.4223658127172
+    },
+    {
+      "id": "o705:0",
+      "uid": "20183",
+      "title": "точка обновления наследия Клинок проворного убийцы",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2897.3271566373123,
+      "y": 705.732325412245
+    },
+    {
+      "id": "o706:0",
+      "uid": "16582",
+      "title": "спрятанный клинок",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2879.8707560058174,
+      "y": 822.3822965547649
+    },
+    {
+      "id": "o707:0",
+      "uid": "29221",
+      "title": "труп Шанти Гагглсхорна",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2682.0315488488686,
+      "y": 1073.1797345111825
+    },
+    {
+      "id": "o708:0",
+      "uid": "20021",
+      "title": "останки Наризина из ордена Мечей Пламени",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3031.159561478778,
+      "y": 740.7273167550009
+    },
+    {
+      "id": "o709:0",
+      "uid": "35179",
+      "title": "Объявление о розыске",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2280.5343343244735,
+      "y": 1901.3945296230734
+    },
+    {
+      "id": "o710:0",
+      "uid": "35298",
+      "title": "Focus of Decay",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2350.3599368504556,
+      "y": 454.9348874558274
+    },
+    {
+      "id": "o711:0",
+      "uid": "16584",
+      "title": "блесна Блартона",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2949.696358531799,
+      "y": 443.2698903415753
+    },
+    {
+      "id": "o713:0",
+      "uid": "20407",
+      "title": "логово убийц",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3263.9115698987175,
+      "y": 1131.5047200824424
+    },
+    {
+      "id": "o714:0",
+      "uid": "34069",
+      "title": "к Расколотому Долу",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3374.4687738981884,
+      "y": 1341.474668138978
+    },
+    {
+      "id": "o715:0",
+      "uid": "28862",
+      "title": "Крепость оруженосцев",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3386.106374319185,
+      "y": 1341.474668138978
+    },
+    {
+      "id": "o716:0",
+      "uid": "30743",
+      "title": "Зона в Обреченном Круге Друидов",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3205.7235677937324,
+      "y": 2502.141881007051
+    },
+    {
+      "id": "o717:0",
+      "uid": "34067",
+      "title": "в Крупость Бурь",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3403.562774950681,
+      "y": 1644.7645931095299
+    },
+    {
+      "id": "o9203:base",
+      "uid": "",
+      "title": "Монумент 'Клеймор Кейноса'",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1198.4073871487049,
+      "y": 2068.2360099175826
+    },
+    {
+      "id": "o9204:base",
+      "uid": "",
+      "title": "Катакомбы Обреченных",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2009.0947372787107,
+      "y": 178.3829656746103
+    },
+    {
+      "id": "o9205:base",
+      "uid": "",
+      "title": "Лес Лучников",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1533.2565100284899,
+      "y": 2138.8847218518995
+    },
+    {
+      "id": "o9206:base",
+      "uid": "",
+      "title": "Кратерное Озеро",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 528.7091413891344,
+      "y": 1968.1503346773006
+    },
+    {
+      "id": "o9207:base",
+      "uid": "",
+      "title": "Маяк мыса Холодных Ветров",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 293.72730077174134,
+      "y": 2380.2678209608143
+    },
+    {
+      "id": "o9208:base",
+      "uid": "",
+      "title": "Северный вход в Пещеру Гноллов",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1568.503786121099,
+      "y": 1161.5775400938512
+    },
+    {
+      "id": "o9209:base",
+      "uid": "",
+      "title": "Башня Оракулов",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1879.8547249391447,
+      "y": 684.6987345372135
+    },
+    {
+      "id": "o9210:base",
+      "uid": "",
+      "title": "Пристань Кейноса",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 146.86365038587064,
+      "y": 2368.4930356384284
+    },
+    {
+      "id": "o9211:base",
+      "uid": "",
+      "title": "Центральная кейносская башня",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1139.6619269943565,
+      "y": 1556.0328483937863
+    },
+    {
+      "id": "o9212:base",
+      "uid": "",
+      "title": "Северная кейносская башня",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1145.5364730097913,
+      "y": 1079.1540428371482
+    },
+    {
+      "id": "o9213:base",
+      "uid": "",
+      "title": "Южная кейносская башня",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1139.6619269943565,
+      "y": 1732.6546282295778
+    },
+    {
+      "id": "o9214:base",
+      "uid": "",
+      "title": "Южный вход в Пещеру Гноллов",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1826.9838108002311,
+      "y": 1514.8210997654348
+    },
+    {
+      "id": "o9215:base",
+      "uid": "",
+      "title": "станция 'Башня Оракулов'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 1732.991074553274,
+      "y": 714.1356978431787
+    },
+    {
+      "id": "o9216:base",
+      "uid": "",
+      "title": "станция 'Ворота Кейноса'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 293.72730077174134,
+      "y": 2044.68643927281
+    },
+    {
+      "id": "o9217:base",
+      "uid": "",
+      "title": "таверна 'Приграничная ферма'",
+      "layer": "under",
+      "category": "service",
+      "uncertain": false,
+      "x": 1515.6328719821854,
+      "y": 1685.5554869400335
+    },
+    {
+      "id": "o9218:base",
+      "uid": "",
+      "title": "в Северный Кейнос",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 475.83822725022094,
+      "y": 1391.1858538803806
+    },
+    {
+      "id": "o9219:base",
+      "uid": "",
+      "title": "в Южный Кейнос",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 205.60911054021895,
+      "y": 1773.866376857929
+    },
+    {
+      "id": "o9220:base",
+      "uid": "",
+      "title": "в Черную Нору",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2379.453937902948,
+      "y": 2449.6493939929164
+    },
+    {
+      "id": "o9221:base",
+      "uid": "",
+      "title": "Роща Роста Круг Друидов",
+      "layer": "under",
+      "category": "druid",
+      "uncertain": false,
+      "x": 3252.2739694777197,
+      "y": 589.0823542697251
+    },
+    {
+      "id": "o9222:base",
+      "uid": "",
+      "title": "Руины Кальторзиса",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2309.6283353769663,
+      "y": 554.0873629269693
+    },
+    {
+      "id": "o9224:base",
+      "uid": "",
+      "title": "в Библиотеку Крепости Бурьвход будет доступен, после того как вы выйдите через него из Крепости Бурь",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3572.3079810551367,
+      "y": 1143.1697171966944
+    },
+    {
+      "id": "o9225:base",
+      "uid": "",
+      "title": "Кейносский Акведук. Склад 1Бквест для входа получается после исследования ключа, выпадающего в луте",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2274.715534113975,
+      "y": 1108.1747258539383
+    },
+    {
+      "id": "o9226:base",
+      "uid": "",
+      "title": "Ультеранские Шпилиперемещают к порталу в Небесном Королевстве - портирует в Антонику или Свободные Земли",
+      "layer": "under",
+      "category": "spire",
+      "uncertain": false,
+      "x": 3095.166363794261,
+      "y": 641.574841283859
+    },
+    {
+      "id": "o9227:base",
+      "uid": "",
+      "title": "станция 'Громовые Степи'",
+      "layer": "under",
+      "category": "griffon",
+      "uncertain": false,
+      "x": 3170.8107665307416,
+      "y": 2128.861973350987
+    },
+    {
+      "id": "o9228:base",
+      "uid": "",
+      "title": "в Обелиск Заблудших Душвход появляется после убийства всех сокрытых в тенях",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3269.730370109215,
+      "y": 309.1224235276775
+    },
+    {
+      "id": "o9229:base",
+      "uid": "",
+      "title": "в Громовые Степи",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3386.106374319185,
+      "y": 2572.131863692562
+    },
+    {
+      "id": "o9230:base",
+      "uid": "",
+      "title": "в Громовые Степи вход за водопадом",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2699.487949480365,
+      "y": 2519.639376678428
+    }
+  ]
+}

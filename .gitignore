@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+*.pem
+*.p12
+*.pfx
+*.pk8
+*.key
+**/update_trust/*
+!**/update_trust/manifest_p256.spki

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AtlasDialogMaterial" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#C7DCB6</item>
+        <item name="android:colorBackground">#252E26</item>
+        <item name="android:textColorPrimary">#E6E9E2</item>
+        <item name="android:textColorSecondary">#ADB6A9</item>
+    </style>
+    <style name="AtlasDialogEverClassic" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#E2C58A</item>
+        <item name="android:colorBackground">#282D24</item>
+        <item name="android:textColorPrimary">#E5DFCE</item>
+        <item name="android:textColorSecondary">#A8AD9F</item>
+    </style>
+</resources>

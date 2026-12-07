@@ -1,0 +1,31 @@
+name: Norrath hierarchy core
+on:
+  push:
+    branches: [build/norrath-stage14]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hierarchy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: |
+          out=$(mktemp -d)
+          src=app/src/main/java/ru/everclassic/atlas
+          javac --release 8 -encoding UTF-8 -d "$out" "$src/MapHierarchyRegistry.java" "$src/MapHierarchyController.java" tools/tests/MapHierarchyControllerTest.java
+          java -cp "$out" ru.everclassic.atlas.MapHierarchyControllerTest
+          javac --release 8 -encoding UTF-8 -d "$out" "$src/MapViewport.java" tools/tests/MapViewportHierarchyTest.java
+          java -cp "$out" ru.everclassic.atlas.MapViewportHierarchyTest
+      - name: Parse actual runtime registry
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          curl -fsSL --retry 3 https://repo.maven.apache.org/maven2/org/json/json/20240303/json-20240303.jar -o "$out/json.jar"
+          src=app/src/main/java/ru/everclassic/atlas
+          javac --release 8 -encoding UTF-8 -cp "$out/json.jar" -d "$out" "$src/MapHierarchyRegistry.java" "$src/MapHierarchyController.java" "$src/MapHierarchyJson.java" tools/tests/MapHierarchyJsonTest.java
+          java -cp "$out:$out/json.jar" ru.everclassic.atlas.MapHierarchyJsonTest app/src/main/assets/norrath/map_hierarchy.json app/src/main/assets

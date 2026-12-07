@@ -1,0 +1,1449 @@
+{
+  "version": "0.2",
+  "types": [
+    {
+      "group": "Транспорт",
+      "type_id": "transport",
+      "label": "Транспорт",
+      "icon_id": "transport_wings",
+      "ui_asset": "png/24dp/mdpi/transport_wings.png",
+      "mini_asset": "png/16dp/mdpi/transport_wings.png",
+      "large_asset": "png/42dp/mdpi/transport_wings.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "симметричные_серебристые_крылья_на_прозрачном_фоне.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transport_wings",
+        "24": "poi_24dp_transport_wings",
+        "32": "poi_32dp_transport_wings",
+        "42": "poi_42dp_transport_wings"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.griffon",
+      "label": "Грифоны",
+      "icon_id": "transport_wings",
+      "ui_asset": "png/24dp/mdpi/transport_wings.png",
+      "mini_asset": "png/16dp/mdpi/transport_wings.png",
+      "large_asset": "png/42dp/mdpi/transport_wings.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "симметричные_серебристые_крылья_на_прозрачном_фоне.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transport_wings",
+        "24": "poi_24dp_transport_wings",
+        "32": "poi_32dp_transport_wings",
+        "42": "poi_42dp_transport_wings"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.sokokar",
+      "label": "Сококары",
+      "icon_id": "transport_wings",
+      "ui_asset": "png/24dp/mdpi/transport_wings.png",
+      "mini_asset": "png/16dp/mdpi/transport_wings.png",
+      "large_asset": "png/42dp/mdpi/transport_wings.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "симметричные_серебристые_крылья_на_прозрачном_фоне.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transport_wings",
+        "24": "poi_24dp_transport_wings",
+        "32": "poi_32dp_transport_wings",
+        "42": "poi_42dp_transport_wings"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.cloud",
+      "label": "Облака",
+      "icon_id": "transport_wings",
+      "ui_asset": "png/24dp/mdpi/transport_wings.png",
+      "mini_asset": "png/16dp/mdpi/transport_wings.png",
+      "large_asset": "png/42dp/mdpi/transport_wings.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "симметричные_серебристые_крылья_на_прозрачном_фоне.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transport_wings",
+        "24": "poi_24dp_transport_wings",
+        "32": "poi_32dp_transport_wings",
+        "42": "poi_42dp_transport_wings"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.horse",
+      "label": "Лошади",
+      "icon_id": "transport_wings",
+      "ui_asset": "png/24dp/mdpi/transport_wings.png",
+      "mini_asset": "png/16dp/mdpi/transport_wings.png",
+      "large_asset": "png/42dp/mdpi/transport_wings.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "симметричные_серебристые_крылья_на_прозрачном_фоне.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transport_wings",
+        "24": "poi_24dp_transport_wings",
+        "32": "poi_32dp_transport_wings",
+        "42": "poi_42dp_transport_wings"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.ship",
+      "label": "Корабли",
+      "icon_id": "gu34_022",
+      "ui_asset": "png/24dp/mdpi/gu34_022.png",
+      "mini_asset": "png/16dp/mdpi/gu34_022.png",
+      "large_asset": "png/42dp/mdpi/gu34_022.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "022_icon_map1_168-0-210-42.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_022",
+        "24": "poi_24dp_gu34_022",
+        "32": "poi_32dp_gu34_022",
+        "42": "poi_42dp_gu34_022"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.dock",
+      "label": "Пристани",
+      "icon_id": "gu34_021",
+      "ui_asset": "png/24dp/mdpi/gu34_021.png",
+      "mini_asset": "png/16dp/mdpi/gu34_021.png",
+      "large_asset": "png/42dp/mdpi/gu34_021.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "021_icon_map1_168-0-209-41.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_021",
+        "24": "poi_24dp_gu34_021",
+        "32": "poi_32dp_gu34_021",
+        "42": "poi_42dp_gu34_021"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.bell",
+      "label": "Морские колокола",
+      "icon_id": "bell",
+      "ui_asset": "png/24dp/mdpi/bell.png",
+      "mini_asset": "png/16dp/mdpi/bell.png",
+      "large_asset": "png/42dp/mdpi/bell.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/bell.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_bell",
+        "24": "poi_24dp_bell",
+        "32": "poi_32dp_bell",
+        "42": "poi_42dp_bell"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.portal",
+      "label": "Порталы",
+      "icon_id": "portal",
+      "ui_asset": "png/24dp/mdpi/portal.png",
+      "mini_asset": "png/16dp/mdpi/portal.png",
+      "large_asset": "png/42dp/mdpi/portal.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/portal.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_portal",
+        "24": "poi_24dp_portal",
+        "32": "poi_32dp_portal",
+        "42": "poi_42dp_portal"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.spire",
+      "label": "Ультеранские шпили",
+      "icon_id": "spire",
+      "ui_asset": "png/24dp/mdpi/spire.png",
+      "mini_asset": "png/16dp/mdpi/spire.png",
+      "large_asset": "png/42dp/mdpi/spire.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "Ulteran_spire_reference.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_spire",
+        "24": "poi_24dp_spire",
+        "32": "poi_32dp_spire",
+        "42": "poi_42dp_spire"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.druid_ring",
+      "label": "Круги друидов",
+      "icon_id": "gu34_071",
+      "ui_asset": "png/24dp/mdpi/gu34_071.png",
+      "mini_asset": "png/16dp/mdpi/gu34_071.png",
+      "large_asset": "png/42dp/mdpi/gu34_071.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "071_icon_map2_125-1-167-43.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_071",
+        "24": "poi_24dp_gu34_071",
+        "32": "poi_32dp_gu34_071",
+        "42": "poi_42dp_gu34_071"
+      }
+    },
+    {
+      "group": "Транспорт",
+      "type_id": "transport.lift",
+      "label": "Подъёмники",
+      "icon_id": "lift",
+      "ui_asset": "png/24dp/mdpi/lift.png",
+      "mini_asset": "png/16dp/mdpi/lift.png",
+      "large_asset": "png/42dp/mdpi/lift.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/lift.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_lift",
+        "24": "poi_24dp_lift",
+        "32": "poi_32dp_lift",
+        "42": "poi_42dp_lift"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition",
+      "label": "Межзонные переходы",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition.gate",
+      "label": "Ворота",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition.door",
+      "label": "Двери",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition.entrance",
+      "label": "Входы",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition.exit",
+      "label": "Выходы",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "zone_transition.passage",
+      "label": "Проходы",
+      "icon_id": "transition_ring",
+      "ui_asset": "png/24dp/mdpi/transition_ring.png",
+      "mini_asset": "png/16dp/mdpi/transition_ring.png",
+      "large_asset": "png/42dp/mdpi/transition_ring.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "золотой_круг_с_треугольником.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_transition_ring",
+        "24": "poi_24dp_transition_ring",
+        "32": "poi_32dp_transition_ring",
+        "42": "poi_42dp_transition_ring"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "stairs.up",
+      "label": "Лестницы вверх",
+      "icon_id": "up",
+      "ui_asset": "png/24dp/mdpi/up.png",
+      "mini_asset": "png/16dp/mdpi/up.png",
+      "large_asset": "png/42dp/mdpi/up.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/up.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_up",
+        "24": "poi_24dp_up",
+        "32": "poi_32dp_up",
+        "42": "poi_42dp_up"
+      }
+    },
+    {
+      "group": "Переходы",
+      "type_id": "stairs.down",
+      "label": "Лестницы вниз",
+      "icon_id": "down",
+      "ui_asset": "png/24dp/mdpi/down.png",
+      "mini_asset": "png/16dp/mdpi/down.png",
+      "large_asset": "png/42dp/mdpi/down.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/down.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_down",
+        "24": "poi_24dp_down",
+        "32": "poi_32dp_down",
+        "42": "poi_42dp_down"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc",
+      "label": "NPC",
+      "icon_id": "npc",
+      "ui_asset": "png/24dp/mdpi/npc.png",
+      "mini_asset": "png/16dp/mdpi/npc.png",
+      "large_asset": "png/42dp/mdpi/npc.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/npc.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_npc",
+        "24": "poi_24dp_npc",
+        "32": "poi_32dp_npc",
+        "42": "poi_42dp_npc"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.questgiver",
+      "label": "Квестодатели",
+      "icon_id": "questgiver",
+      "ui_asset": "png/24dp/mdpi/questgiver.png",
+      "mini_asset": "png/16dp/mdpi/questgiver.png",
+      "large_asset": "png/42dp/mdpi/questgiver.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/questgiver.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_questgiver",
+        "24": "poi_24dp_questgiver",
+        "32": "poi_32dp_questgiver",
+        "42": "poi_42dp_questgiver"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.merchant",
+      "label": "Торговцы",
+      "icon_id": "gu34_017",
+      "ui_asset": "png/24dp/mdpi/gu34_017.png",
+      "mini_asset": "png/16dp/mdpi/gu34_017.png",
+      "large_asset": "png/42dp/mdpi/gu34_017.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "017_icon_map1_127-0-169-42.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_017",
+        "24": "poi_24dp_gu34_017",
+        "32": "poi_32dp_gu34_017",
+        "42": "poi_42dp_gu34_017"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.banker",
+      "label": "Банкиры",
+      "icon_id": "gu34_010",
+      "ui_asset": "png/24dp/mdpi/gu34_010.png",
+      "mini_asset": "png/16dp/mdpi/gu34_010.png",
+      "large_asset": "png/42dp/mdpi/gu34_010.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "010_icon_map1_0-84-42-126.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_010",
+        "24": "poi_24dp_gu34_010",
+        "32": "poi_32dp_gu34_010",
+        "42": "poi_42dp_gu34_010"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.mender",
+      "label": "Ремонтники",
+      "icon_id": "gu34_061",
+      "ui_asset": "png/24dp/mdpi/gu34_061.png",
+      "mini_asset": "png/16dp/mdpi/gu34_061.png",
+      "large_asset": "png/42dp/mdpi/gu34_061.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "061_icon_map1_82-86-124-128.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_061",
+        "24": "poi_24dp_gu34_061",
+        "32": "poi_32dp_gu34_061",
+        "42": "poi_42dp_gu34_061"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.trainer",
+      "label": "Наставники",
+      "icon_id": "book",
+      "ui_asset": "png/24dp/mdpi/book.png",
+      "mini_asset": "png/16dp/mdpi/book.png",
+      "large_asset": "png/42dp/mdpi/book.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/book.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_book",
+        "24": "poi_24dp_book",
+        "32": "poi_32dp_book",
+        "42": "poi_42dp_book"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.collector",
+      "label": "Коллекционеры",
+      "icon_id": "gem",
+      "ui_asset": "png/24dp/mdpi/gem.png",
+      "mini_asset": "png/16dp/mdpi/gem.png",
+      "large_asset": "png/42dp/mdpi/gem.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/gem.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gem",
+        "24": "poi_24dp_gem",
+        "32": "poi_32dp_gem",
+        "42": "poi_42dp_gem"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.crafter",
+      "label": "Ремесленники",
+      "icon_id": "anvil",
+      "ui_asset": "png/24dp/mdpi/anvil.png",
+      "mini_asset": "png/16dp/mdpi/anvil.png",
+      "large_asset": "png/42dp/mdpi/anvil.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/anvil.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_anvil",
+        "24": "poi_24dp_anvil",
+        "32": "poi_32dp_anvil",
+        "42": "poi_42dp_anvil"
+      }
+    },
+    {
+      "group": "NPC",
+      "type_id": "npc.scribe",
+      "label": "Писцы",
+      "icon_id": "gu34_068",
+      "ui_asset": "png/24dp/mdpi/gu34_068.png",
+      "mini_asset": "png/16dp/mdpi/gu34_068.png",
+      "large_asset": "png/42dp/mdpi/gu34_068.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "068_icon_map1_84-42-126-84.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_068",
+        "24": "poi_24dp_gu34_068",
+        "32": "poi_32dp_gu34_068",
+        "42": "poi_42dp_gu34_068"
+      }
+    },
+    {
+      "group": "Противники",
+      "type_id": "mob",
+      "label": "Противники",
+      "icon_id": "swords",
+      "ui_asset": "png/24dp/mdpi/swords.png",
+      "mini_asset": "png/16dp/mdpi/swords.png",
+      "large_asset": "png/42dp/mdpi/swords.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/swords.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_swords",
+        "24": "poi_24dp_swords",
+        "32": "poi_32dp_swords",
+        "42": "poi_42dp_swords"
+      }
+    },
+    {
+      "group": "Противники",
+      "type_id": "named",
+      "label": "Именные противники",
+      "icon_id": "skull",
+      "ui_asset": "png/24dp/mdpi/skull.png",
+      "mini_asset": "png/16dp/mdpi/skull.png",
+      "large_asset": "png/42dp/mdpi/skull.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/skull.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_skull",
+        "24": "poi_24dp_skull",
+        "32": "poi_32dp_skull",
+        "42": "poi_42dp_skull"
+      }
+    },
+    {
+      "group": "Противники",
+      "type_id": "named.epic",
+      "label": "Эпические противники",
+      "icon_id": "crown",
+      "ui_asset": "png/24dp/mdpi/crown.png",
+      "mini_asset": "png/16dp/mdpi/crown.png",
+      "large_asset": "png/42dp/mdpi/crown.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/crown.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_crown",
+        "24": "poi_24dp_crown",
+        "32": "poi_32dp_crown",
+        "42": "poi_42dp_crown"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location",
+      "label": "Места",
+      "icon_id": "pin",
+      "ui_asset": "png/24dp/mdpi/pin.png",
+      "mini_asset": "png/16dp/mdpi/pin.png",
+      "large_asset": "png/42dp/mdpi/pin.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/pin.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_pin",
+        "24": "poi_24dp_pin",
+        "32": "poi_32dp_pin",
+        "42": "poi_42dp_pin"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.camp",
+      "label": "Лагеря",
+      "icon_id": "gu34_004",
+      "ui_asset": "png/24dp/mdpi/gu34_004.png",
+      "mini_asset": "png/16dp/mdpi/gu34_004.png",
+      "large_asset": "png/42dp/mdpi/gu34_004.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "004_icon_map1_0-168-41-209.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_004",
+        "24": "poi_24dp_gu34_004",
+        "32": "poi_32dp_gu34_004",
+        "42": "poi_42dp_gu34_004"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.village",
+      "label": "Деревни",
+      "icon_id": "gu34_003",
+      "ui_asset": "png/24dp/mdpi/gu34_003.png",
+      "mini_asset": "png/16dp/mdpi/gu34_003.png",
+      "large_asset": "png/42dp/mdpi/gu34_003.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "003_icon_map1_0-167-41-209.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_003",
+        "24": "poi_24dp_gu34_003",
+        "32": "poi_32dp_gu34_003",
+        "42": "poi_42dp_gu34_003"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.tower",
+      "label": "Башни",
+      "icon_id": "gu34_002",
+      "ui_asset": "png/24dp/mdpi/gu34_002.png",
+      "mini_asset": "png/16dp/mdpi/gu34_002.png",
+      "large_asset": "png/42dp/mdpi/gu34_002.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "002_icon_map1_0-126-42-168.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_002",
+        "24": "poi_24dp_gu34_002",
+        "32": "poi_32dp_gu34_002",
+        "42": "poi_42dp_gu34_002"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.fortress",
+      "label": "Крепости",
+      "icon_id": "fortress",
+      "ui_asset": "png/24dp/mdpi/fortress.png",
+      "mini_asset": "png/16dp/mdpi/fortress.png",
+      "large_asset": "png/42dp/mdpi/fortress.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/fortress.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_fortress",
+        "24": "poi_24dp_fortress",
+        "32": "poi_32dp_fortress",
+        "42": "poi_42dp_fortress"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.monument",
+      "label": "Памятники",
+      "icon_id": "monument",
+      "ui_asset": "png/24dp/mdpi/monument.png",
+      "mini_asset": "png/16dp/mdpi/monument.png",
+      "large_asset": "png/42dp/mdpi/monument.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/monument.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_monument",
+        "24": "poi_24dp_monument",
+        "32": "poi_32dp_monument",
+        "42": "poi_42dp_monument"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.ruins",
+      "label": "Руины",
+      "icon_id": "ruins",
+      "ui_asset": "png/24dp/mdpi/ruins.png",
+      "mini_asset": "png/16dp/mdpi/ruins.png",
+      "large_asset": "png/42dp/mdpi/ruins.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/ruins.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_ruins",
+        "24": "poi_24dp_ruins",
+        "32": "poi_32dp_ruins",
+        "42": "poi_42dp_ruins"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.forest",
+      "label": "Леса",
+      "icon_id": "forest",
+      "ui_asset": "png/24dp/mdpi/forest.png",
+      "mini_asset": "png/16dp/mdpi/forest.png",
+      "large_asset": "png/42dp/mdpi/forest.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/forest.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_forest",
+        "24": "poi_24dp_forest",
+        "32": "poi_32dp_forest",
+        "42": "poi_42dp_forest"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.lake",
+      "label": "Озёра",
+      "icon_id": "water",
+      "ui_asset": "png/24dp/mdpi/water.png",
+      "mini_asset": "png/16dp/mdpi/water.png",
+      "large_asset": "png/42dp/mdpi/water.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/water.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_water",
+        "24": "poi_24dp_water",
+        "32": "poi_32dp_water",
+        "42": "poi_42dp_water"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.waterfall",
+      "label": "Водопады",
+      "icon_id": "waterfall",
+      "ui_asset": "png/24dp/mdpi/waterfall.png",
+      "mini_asset": "png/16dp/mdpi/waterfall.png",
+      "large_asset": "png/42dp/mdpi/waterfall.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/waterfall.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_waterfall",
+        "24": "poi_24dp_waterfall",
+        "32": "poi_32dp_waterfall",
+        "42": "poi_42dp_waterfall"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.mountain",
+      "label": "Горы",
+      "icon_id": "mountain",
+      "ui_asset": "png/24dp/mdpi/mountain.png",
+      "mini_asset": "png/16dp/mdpi/mountain.png",
+      "large_asset": "png/42dp/mdpi/mountain.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/mountain.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_mountain",
+        "24": "poi_24dp_mountain",
+        "32": "poi_32dp_mountain",
+        "42": "poi_42dp_mountain"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.cave",
+      "label": "Пещеры",
+      "icon_id": "cave",
+      "ui_asset": "png/24dp/mdpi/cave.png",
+      "mini_asset": "png/16dp/mdpi/cave.png",
+      "large_asset": "png/42dp/mdpi/cave.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/cave.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_cave",
+        "24": "poi_24dp_cave",
+        "32": "poi_32dp_cave",
+        "42": "poi_42dp_cave"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.mine",
+      "label": "Шахты",
+      "icon_id": "mine",
+      "ui_asset": "png/24dp/mdpi/mine.png",
+      "mini_asset": "png/16dp/mdpi/mine.png",
+      "large_asset": "png/42dp/mdpi/mine.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/mine.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_mine",
+        "24": "poi_24dp_mine",
+        "32": "poi_32dp_mine",
+        "42": "poi_42dp_mine"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.temple",
+      "label": "Храмы",
+      "icon_id": "gu34_048",
+      "ui_asset": "png/24dp/mdpi/gu34_048.png",
+      "mini_asset": "png/16dp/mdpi/gu34_048.png",
+      "large_asset": "png/42dp/mdpi/gu34_048.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "048_icon_map1_40-43-82-85.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_048",
+        "24": "poi_24dp_gu34_048",
+        "32": "poi_32dp_gu34_048",
+        "42": "poi_42dp_gu34_048"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.grave",
+      "label": "Могилы",
+      "icon_id": "grave",
+      "ui_asset": "png/24dp/mdpi/grave.png",
+      "mini_asset": "png/16dp/mdpi/grave.png",
+      "large_asset": "png/42dp/mdpi/grave.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/grave.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_grave",
+        "24": "poi_24dp_grave",
+        "32": "poi_32dp_grave",
+        "42": "poi_42dp_grave"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.bridge",
+      "label": "Мосты",
+      "icon_id": "bridge",
+      "ui_asset": "png/24dp/mdpi/bridge.png",
+      "mini_asset": "png/16dp/mdpi/bridge.png",
+      "large_asset": "png/42dp/mdpi/bridge.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/bridge.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_bridge",
+        "24": "poi_24dp_bridge",
+        "32": "poi_32dp_bridge",
+        "42": "poi_42dp_bridge"
+      }
+    },
+    {
+      "group": "Места и достопримечательности",
+      "type_id": "location.respawn",
+      "label": "Точки возрождения",
+      "icon_id": "respawn",
+      "ui_asset": "png/24dp/mdpi/respawn.png",
+      "mini_asset": "png/16dp/mdpi/respawn.png",
+      "large_asset": "png/42dp/mdpi/respawn.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/respawn.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_respawn",
+        "24": "poi_24dp_respawn",
+        "32": "poi_32dp_respawn",
+        "42": "poi_42dp_respawn"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service",
+      "label": "Услуги",
+      "icon_id": "shop",
+      "ui_asset": "png/24dp/mdpi/shop.png",
+      "mini_asset": "png/16dp/mdpi/shop.png",
+      "large_asset": "png/42dp/mdpi/shop.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/shop.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_shop",
+        "24": "poi_24dp_shop",
+        "32": "poi_32dp_shop",
+        "42": "poi_42dp_shop"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.bank",
+      "label": "Банки",
+      "icon_id": "gu34_009",
+      "ui_asset": "png/24dp/mdpi/gu34_009.png",
+      "mini_asset": "png/16dp/mdpi/gu34_009.png",
+      "large_asset": "png/42dp/mdpi/gu34_009.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "009_icon_map1_0-84-41-125.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_009",
+        "24": "poi_24dp_gu34_009",
+        "32": "poi_32dp_gu34_009",
+        "42": "poi_42dp_gu34_009"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.shop",
+      "label": "Магазины",
+      "icon_id": "gu34_017",
+      "ui_asset": "png/24dp/mdpi/gu34_017.png",
+      "mini_asset": "png/16dp/mdpi/gu34_017.png",
+      "large_asset": "png/42dp/mdpi/gu34_017.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "017_icon_map1_127-0-169-42.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_017",
+        "24": "poi_24dp_gu34_017",
+        "32": "poi_32dp_gu34_017",
+        "42": "poi_42dp_gu34_017"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.market",
+      "label": "Рынки",
+      "icon_id": "gu34_019",
+      "ui_asset": "png/24dp/mdpi/gu34_019.png",
+      "mini_asset": "png/16dp/mdpi/gu34_019.png",
+      "large_asset": "png/42dp/mdpi/gu34_019.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "019_icon_map1_128-0-170-42.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_019",
+        "24": "poi_24dp_gu34_019",
+        "32": "poi_32dp_gu34_019",
+        "42": "poi_42dp_gu34_019"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.inn",
+      "label": "Гостиницы",
+      "icon_id": "gu34_015",
+      "ui_asset": "png/24dp/mdpi/gu34_015.png",
+      "mini_asset": "png/16dp/mdpi/gu34_015.png",
+      "large_asset": "png/42dp/mdpi/gu34_015.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "015_icon_map1_126-84-167-125.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_015",
+        "24": "poi_24dp_gu34_015",
+        "32": "poi_32dp_gu34_015",
+        "42": "poi_42dp_gu34_015"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.tavern",
+      "label": "Таверны",
+      "icon_id": "gu34_008",
+      "ui_asset": "png/24dp/mdpi/gu34_008.png",
+      "mini_asset": "png/16dp/mdpi/gu34_008.png",
+      "large_asset": "png/42dp/mdpi/gu34_008.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "008_icon_map1_0-42-42-84.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_008",
+        "24": "poi_24dp_gu34_008",
+        "32": "poi_32dp_gu34_008",
+        "42": "poi_42dp_gu34_008"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.house",
+      "label": "Жилища",
+      "icon_id": "house",
+      "ui_asset": "png/24dp/mdpi/house.png",
+      "mini_asset": "png/16dp/mdpi/house.png",
+      "large_asset": "png/42dp/mdpi/house.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/house.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_house",
+        "24": "poi_24dp_house",
+        "32": "poi_32dp_house",
+        "42": "poi_42dp_house"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.crafting",
+      "label": "Ремесленные станции",
+      "icon_id": "anvil",
+      "ui_asset": "png/24dp/mdpi/anvil.png",
+      "mini_asset": "png/16dp/mdpi/anvil.png",
+      "large_asset": "png/42dp/mdpi/anvil.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/anvil.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_anvil",
+        "24": "poi_24dp_anvil",
+        "32": "poi_32dp_anvil",
+        "42": "poi_42dp_anvil"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.forge",
+      "label": "Кузницы",
+      "icon_id": "gu34_024",
+      "ui_asset": "png/24dp/mdpi/gu34_024.png",
+      "mini_asset": "png/16dp/mdpi/gu34_024.png",
+      "large_asset": "png/42dp/mdpi/gu34_024.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "024_icon_map1_168-42-209-83.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_024",
+        "24": "poi_24dp_gu34_024",
+        "32": "poi_32dp_gu34_024",
+        "42": "poi_42dp_gu34_024"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.alchemy",
+      "label": "Алхимия",
+      "icon_id": "gu34_027",
+      "ui_asset": "png/24dp/mdpi/gu34_027.png",
+      "mini_asset": "png/16dp/mdpi/gu34_027.png",
+      "large_asset": "png/42dp/mdpi/gu34_027.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "027_icon_map1_168-84-210-126.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_027",
+        "24": "poi_24dp_gu34_027",
+        "32": "poi_32dp_gu34_027",
+        "42": "poi_42dp_gu34_027"
+      }
+    },
+    {
+      "group": "Услуги и ремесло",
+      "type_id": "service.tailoring",
+      "label": "Портняжное дело",
+      "icon_id": "gu34_043",
+      "ui_asset": "png/24dp/mdpi/gu34_043.png",
+      "mini_asset": "png/16dp/mdpi/gu34_043.png",
+      "large_asset": "png/42dp/mdpi/gu34_043.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "043_icon_map1_210-42-251-83.png",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_gu34_043",
+        "24": "poi_24dp_gu34_043",
+        "32": "poi_32dp_gu34_043",
+        "42": "poi_42dp_gu34_043"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "quest",
+      "label": "Квестовые объекты",
+      "icon_id": "scroll",
+      "ui_asset": "png/24dp/mdpi/scroll.png",
+      "mini_asset": "png/16dp/mdpi/scroll.png",
+      "large_asset": "png/42dp/mdpi/scroll.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/scroll.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_scroll",
+        "24": "poi_24dp_scroll",
+        "32": "poi_32dp_scroll",
+        "42": "poi_42dp_scroll"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "quest.update",
+      "label": "Обновления заданий",
+      "icon_id": "scroll",
+      "ui_asset": "png/24dp/mdpi/scroll.png",
+      "mini_asset": "png/16dp/mdpi/scroll.png",
+      "large_asset": "png/42dp/mdpi/scroll.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/scroll.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_scroll",
+        "24": "poi_24dp_scroll",
+        "32": "poi_32dp_scroll",
+        "42": "poi_42dp_scroll"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "quest.item",
+      "label": "Предметы заданий",
+      "icon_id": "item",
+      "ui_asset": "png/24dp/mdpi/item.png",
+      "mini_asset": "png/16dp/mdpi/item.png",
+      "large_asset": "png/42dp/mdpi/item.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/item.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_item",
+        "24": "poi_24dp_item",
+        "32": "poi_32dp_item",
+        "42": "poi_42dp_item"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "quest.interactive",
+      "label": "Интерактивные объекты",
+      "icon_id": "hand",
+      "ui_asset": "png/24dp/mdpi/hand.png",
+      "mini_asset": "png/16dp/mdpi/hand.png",
+      "large_asset": "png/42dp/mdpi/hand.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/hand.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_hand",
+        "24": "poi_24dp_hand",
+        "32": "poi_32dp_hand",
+        "42": "poi_42dp_hand"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "collection",
+      "label": "Коллекционные предметы",
+      "icon_id": "question",
+      "ui_asset": "png/24dp/mdpi/question.png",
+      "mini_asset": "png/16dp/mdpi/question.png",
+      "large_asset": "png/42dp/mdpi/question.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/question.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_question",
+        "24": "poi_24dp_question",
+        "32": "poi_32dp_question",
+        "42": "poi_42dp_question"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "collection.page",
+      "label": "Коллекционные страницы",
+      "icon_id": "book",
+      "ui_asset": "png/24dp/mdpi/book.png",
+      "mini_asset": "png/16dp/mdpi/book.png",
+      "large_asset": "png/42dp/mdpi/book.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/book.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_book",
+        "24": "poi_24dp_book",
+        "32": "poi_32dp_book",
+        "42": "poi_42dp_book"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "harvest",
+      "label": "Добываемые ресурсы",
+      "icon_id": "mine",
+      "ui_asset": "png/24dp/mdpi/mine.png",
+      "mini_asset": "png/16dp/mdpi/mine.png",
+      "large_asset": "png/42dp/mdpi/mine.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/mine.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_mine",
+        "24": "poi_24dp_mine",
+        "32": "poi_32dp_mine",
+        "42": "poi_42dp_mine"
+      }
+    },
+    {
+      "group": "Задания, коллекции и ресурсы",
+      "type_id": "treasure",
+      "label": "Сокровища",
+      "icon_id": "treasure",
+      "ui_asset": "png/24dp/mdpi/treasure.png",
+      "mini_asset": "png/16dp/mdpi/treasure.png",
+      "large_asset": "png/42dp/mdpi/treasure.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/treasure.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_treasure",
+        "24": "poi_24dp_treasure",
+        "32": "poi_32dp_treasure",
+        "42": "poi_42dp_treasure"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "cluster",
+      "label": "Кластеры",
+      "icon_id": "cluster",
+      "ui_asset": "png/24dp/mdpi/cluster.png",
+      "mini_asset": "png/16dp/mdpi/cluster.png",
+      "large_asset": "png/42dp/mdpi/cluster.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/cluster.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_cluster",
+        "24": "poi_24dp_cluster",
+        "32": "poi_32dp_cluster",
+        "42": "poi_42dp_cluster"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "coordinate",
+      "label": "Координаты",
+      "icon_id": "crosshair",
+      "ui_asset": "png/24dp/mdpi/crosshair.png",
+      "mini_asset": "png/16dp/mdpi/crosshair.png",
+      "large_asset": "png/42dp/mdpi/crosshair.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/crosshair.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_crosshair",
+        "24": "poi_24dp_crosshair",
+        "32": "poi_32dp_crosshair",
+        "42": "poi_42dp_crosshair"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "unknown",
+      "label": "Неопределённый объект",
+      "icon_id": "question",
+      "ui_asset": "png/24dp/mdpi/question.png",
+      "mini_asset": "png/16dp/mdpi/question.png",
+      "large_asset": "png/42dp/mdpi/question.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/question.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_question",
+        "24": "poi_24dp_question",
+        "32": "poi_32dp_question",
+        "42": "poi_42dp_question"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "user.marker",
+      "label": "Пользовательские метки",
+      "icon_id": "pin",
+      "ui_asset": "png/24dp/mdpi/pin.png",
+      "mini_asset": "png/16dp/mdpi/pin.png",
+      "large_asset": "png/42dp/mdpi/pin.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/pin.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_pin",
+        "24": "poi_24dp_pin",
+        "32": "poi_32dp_pin",
+        "42": "poi_42dp_pin"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "user.note",
+      "label": "Заметки",
+      "icon_id": "note",
+      "ui_asset": "png/24dp/mdpi/note.png",
+      "mini_asset": "png/16dp/mdpi/note.png",
+      "large_asset": "png/42dp/mdpi/note.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/note.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_note",
+        "24": "poi_24dp_note",
+        "32": "poi_32dp_note",
+        "42": "poi_42dp_note"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "user.task",
+      "label": "Задачи",
+      "icon_id": "nav_tasks",
+      "ui_asset": "png/24dp/mdpi/nav_tasks.png",
+      "mini_asset": "png/16dp/mdpi/nav_tasks.png",
+      "large_asset": "png/42dp/mdpi/nav_tasks.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "12/nav_tasks_normal",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_nav_tasks",
+        "24": "poi_24dp_nav_tasks",
+        "32": "poi_32dp_nav_tasks",
+        "42": "poi_42dp_nav_tasks"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "user.plan",
+      "label": "Планы",
+      "icon_id": "route",
+      "ui_asset": "png/24dp/mdpi/route.png",
+      "mini_asset": "png/16dp/mdpi/route.png",
+      "large_asset": "png/42dp/mdpi/route.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/route.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_route",
+        "24": "poi_24dp_route",
+        "32": "poi_32dp_route",
+        "42": "poi_42dp_route"
+      }
+    },
+    {
+      "group": "Служебные и пользовательские объекты",
+      "type_id": "user.folder",
+      "label": "Папки",
+      "icon_id": "folder",
+      "ui_asset": "png/24dp/mdpi/folder.png",
+      "mini_asset": "png/16dp/mdpi/folder.png",
+      "large_asset": "png/42dp/mdpi/folder.png",
+      "map_asset": null,
+      "map_policy": "preserve_source_map_graphic",
+      "source": "svg/folder.svg",
+      "fallback_icon_id": "question",
+      "android_drawable": {
+        "16": "poi_16dp_folder",
+        "24": "poi_24dp_folder",
+        "32": "poi_32dp_folder",
+        "42": "poi_42dp_folder"
+      }
+    }
+  ]
+}

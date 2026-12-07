@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "varsoon",
+  "sourceRevision": "821687341a5e6753d41f9723d0aef418",
+  "sourceSha256": "2a37c04a56e03ffbdd0622fb6717684b6fbac959dce2eb6f45b56091916a3b76",
+  "title": "Руины Варсуна",
+  "note": "Поправки мировых проекций рассчитаны, но не применены.",
+  "pointCount": 73,
+  "points": [
+    {
+      "id": "o9077:1",
+      "uid": "19863",
+      "title": "варсунский несущий боль",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3100.848709259137,
+      "y": 744.2383535422124
+    },
+    {
+      "id": "o9078:1",
+      "uid": "21098",
+      "title": "Диббл Рутвивер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3631.5568156011223,
+      "y": 162.38400103469476
+    },
+    {
+      "id": "o9079:0",
+      "uid": "26375",
+      "title": "автор дневника искателя приключений для квеста Там они искать не будут.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3778.8145315487573,
+      "y": 46.98224852071006
+    },
+    {
+      "id": "o9080:0",
+      "uid": "20648",
+      "title": "Mud Shrillers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2752.8565965583175,
+      "y": 1413.3826429980277
+    },
+    {
+      "id": "o9081:0",
+      "uid": "21085",
+      "title": "пылевые крикуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3152.275334608031,
+      "y": 1393.8067061143984
+    },
+    {
+      "id": "o9082:0",
+      "uid": "20647",
+      "title": "Mud Shrillers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3289.3307839388144,
+      "y": 908.3234714003945
+    },
+    {
+      "id": "o9083:0",
+      "uid": "1829",
+      "title": "глиняные ползуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3563.4416826003826,
+      "y": 923.9842209072979
+    },
+    {
+      "id": "o9084:0",
+      "uid": "23751",
+      "title": "живая глина",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3583.02103250478,
+      "y": 579.4477317554241
+    },
+    {
+      "id": "o9085:0",
+      "uid": "27891",
+      "title": "глиняный пузырь",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3669.17017208413,
+      "y": 552.0414201183432
+    },
+    {
+      "id": "o9086:0",
+      "uid": "1828",
+      "title": "оглушающие крикуны",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3806.225621414914,
+      "y": 896.577909270217
+    },
+    {
+      "id": "o9087:0",
+      "uid": "964",
+      "title": "Mud Shriller",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2607.9694072657744,
+      "y": 1198.0473372781064
+    },
+    {
+      "id": "o9088:0",
+      "uid": "963",
+      "title": "капитан стражи",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2995.640535372849,
+      "y": 1354.65483234714
+    },
+    {
+      "id": "o9089:0",
+      "uid": "16344",
+      "title": "варсунский мучитель",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3038.7151051625237,
+      "y": 642.0907297830374
+    },
+    {
+      "id": "o9090:0",
+      "uid": "1830",
+      "title": "королева-ползун",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3551.6940726577436,
+      "y": 1002.2879684418145
+    },
+    {
+      "id": "o9091:0",
+      "uid": "1408",
+      "title": "Грэйл Турфстридер",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3618.263862332696,
+      "y": 1554.329388560158
+    },
+    {
+      "id": "o9092:0",
+      "uid": "20255",
+      "title": "варсунский тюремщик",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3532.114722753346,
+      "y": 1460.3648915187377
+    },
+    {
+      "id": "o9093:0",
+      "uid": "961",
+      "title": "Тана Рамблхуф",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3567.357552581262,
+      "y": 1542.5838264299803
+    },
+    {
+      "id": "o9094:0",
+      "uid": "30449",
+      "title": "дневник искателя приключений",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3962.8604206500954,
+      "y": 849.5956607495069
+    },
+    {
+      "id": "o9095:0",
+      "uid": "960",
+      "title": "В Громовые Степи",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 4076.4206500956025,
+      "y": 1025.7790927021697
+    },
+    {
+      "id": "o9096:1",
+      "uid": "20259",
+      "title": "Едкая жидкость",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2401.881623514415,
+      "y": 1121.2290503443596
+    },
+    {
+      "id": "o9096:2",
+      "uid": "16232",
+      "title": "Ena Rod",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2401.145132830952,
+      "y": 1087.6480389303845
+    },
+    {
+      "id": "o9096:3",
+      "uid": "17715",
+      "title": "Алхимик Пинжула",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2395.320161061748,
+      "y": 1114.4738759013164
+    },
+    {
+      "id": "o9097:1",
+      "uid": "16122",
+      "title": "Фолиант жизни",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1933.8083173246353,
+      "y": 1531.7358049600673
+    },
+    {
+      "id": "o9097:2",
+      "uid": "16123",
+      "title": "Факты и легенды",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1943.8513720991264,
+      "y": 1518.4203168752224
+    },
+    {
+      "id": "o9098:1",
+      "uid": "19607",
+      "title": "книга",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1888.8154319349155,
+      "y": 1530.696547353445
+    },
+    {
+      "id": "o9099:1",
+      "uid": "17663",
+      "title": "Руна мерцающей звезды",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1975.7213325835114,
+      "y": 1531.995619361723
+    },
+    {
+      "id": "o9099:2",
+      "uid": "20715",
+      "title": "живые фолианты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1945.5252145615418,
+      "y": 1563.5630691628671
+    },
+    {
+      "id": "o9100:0",
+      "uid": "632",
+      "title": "Мастерская глиняных стражей",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1221.751434034417,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9101:0",
+      "uid": "987",
+      "title": "зачарованная глина",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1174.7609942638624,
+      "y": 1699.1913214990138
+    },
+    {
+      "id": "o9102:0",
+      "uid": "901",
+      "title": "Vivid Books lvl 29 Enchanted Books lvl 29",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1926.6080305927342,
+      "y": 1616.972386587771
+    },
+    {
+      "id": "o9103:0",
+      "uid": "27878",
+      "title": "Servants of Varsoon",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1910.9445506692161,
+      "y": 1174.5562130177516
+    },
+    {
+      "id": "o9104:0",
+      "uid": "1221",
+      "title": "Mindless Tailors",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1844.3747609942639,
+      "y": 1695.2761341222879
+    },
+    {
+      "id": "o9105:0",
+      "uid": "900",
+      "title": "глина-страж",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1789.5525812619503,
+      "y": 1448.6193293885601
+    },
+    {
+      "id": "o9106:0",
+      "uid": "27677",
+      "title": "Mindless Spinner",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1785.6367112810708,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9107:0",
+      "uid": "21391",
+      "title": "mindless weaver",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1777.8049713193116,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9108:0",
+      "uid": "1411",
+      "title": "Искусный ткач Эш'Ракс",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1891.3652007648184,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9109:0",
+      "uid": "21702",
+      "title": "Миббл Жаба",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1397.9655831739963,
+      "y": 579.4477317554241
+    },
+    {
+      "id": "o9110:0",
+      "uid": "631",
+      "title": "[] 'Остановить глиняных стражей'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1112.1070745697896,
+      "y": 1750.0887573964496
+    },
+    {
+      "id": "o9111:0",
+      "uid": "1504",
+      "title": "Roll of Cloth",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1863.9541108986616,
+      "y": 1754.0039447731756
+    },
+    {
+      "id": "o9112:0",
+      "uid": "26530",
+      "title": "[30] 'Отличные шелка на продажу'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1805.2160611854686,
+      "y": 1718.767258382643
+    },
+    {
+      "id": "o9113:0",
+      "uid": "22127",
+      "title": "Soft Clay Head (markable)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1198.2562141491396,
+      "y": 1703.1065088757396
+    },
+    {
+      "id": "o9114:0",
+      "uid": "845",
+      "title": "Workshop of the Summoner",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1029.8738049713193,
+      "y": 1718.767258382643
+    },
+    {
+      "id": "o9115:0",
+      "uid": "1464",
+      "title": "Clay Guardian Storage Room",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 982.8833652007648,
+      "y": 1111.9132149901382
+    },
+    {
+      "id": "o9116:0",
+      "uid": "22128",
+      "title": "Книга с пером (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 556.0535372848948,
+      "y": 1417.2978303747534
+    },
+    {
+      "id": "o9117:0",
+      "uid": "844",
+      "title": "Книга Смерти",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 528.642447418738,
+      "y": 1444.7041420118344
+    },
+    {
+      "id": "o9118:0",
+      "uid": "31679",
+      "title": "Статуэтка сэра Палдораса",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 489.4837476099426,
+      "y": 1417.2978303747534
+    },
+    {
+      "id": "o9119:0",
+      "uid": "841",
+      "title": "Workshop of the Enchanter",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 348.51242829827913,
+      "y": 1883.2051282051282
+    },
+    {
+      "id": "o9120:0",
+      "uid": "19848",
+      "title": "Кузница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 301.52198852772466,
+      "y": 1174.5562130177516
+    },
+    {
+      "id": "o9121:0",
+      "uid": "20173",
+      "title": "Anvil of the Brute (можно оставить отметку)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 207.54110898661568,
+      "y": 1237.1992110453648
+    },
+    {
+      "id": "o9122:0",
+      "uid": "843",
+      "title": "Workshop of the Sorcerer",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 82.23326959847036,
+      "y": 1472.1104536489152
+    },
+    {
+      "id": "o9123:0",
+      "uid": "31339",
+      "title": "инженер мыслей",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1370.5544933078395,
+      "y": 1750.0887573964496
+    },
+    {
+      "id": "o9124:0",
+      "uid": "28623",
+      "title": "claychanters",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1143.434034416826,
+      "y": 1648.2938856015778
+    },
+    {
+      "id": "o9125:0",
+      "uid": "899",
+      "title": "Varsoons Servants 29 ур.",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 884.9866156787763,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9126:0",
+      "uid": "26443",
+      "title": "кузнечный уголек",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 301.52198852772466,
+      "y": 1174.5562130177516
+    },
+    {
+      "id": "o9127:0",
+      "uid": "20668",
+      "title": "Храт Т'вол",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 105.72848948374761,
+      "y": 1569.9901380670613
+    },
+    {
+      "id": "o9128:0",
+      "uid": "23974",
+      "title": "мерцающие гоблины",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1441.040152963671,
+      "y": 728.2248520710059
+    },
+    {
+      "id": "o9129:0",
+      "uid": "16068",
+      "title": "Создатель",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1272.657743785851,
+      "y": 1734.4280078895463
+    },
+    {
+      "id": "o9130:0",
+      "uid": "23683",
+      "title": "Эрбмис Сумид",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1010.2944550669216,
+      "y": 1573.905325443787
+    },
+    {
+      "id": "o9131:0",
+      "uid": "22126",
+      "title": "Сенешаль Фалсторн",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 959.3881453154876,
+      "y": 1335.078895463511
+    },
+    {
+      "id": "o9132:0",
+      "uid": "31577",
+      "title": "Книга Смерти для задания наследия Странный черный камень",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 548.2217973231358,
+      "y": 1432.9585798816568
+    },
+    {
+      "id": "o9133:0",
+      "uid": "919",
+      "title": "Тимзем Си'Ре",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 501.23135755258124,
+      "y": 1871.4595660749508
+    },
+    {
+      "id": "o9134:0",
+      "uid": "26303",
+      "title": "Управляющий кузницей Эйд'ун",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 305.4378585086042,
+      "y": 1284.1814595660749
+    },
+    {
+      "id": "o9135:0",
+      "uid": "20651",
+      "title": "Эт'сайп Имереш",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 109.64435946462716,
+      "y": 1636.5483234714004
+    },
+    {
+      "id": "o9136:0",
+      "uid": "20621",
+      "title": "Алый Мясник",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1632.9177820267687,
+      "y": 1945.8481262327416
+    },
+    {
+      "id": "o9137:0",
+      "uid": "29935",
+      "title": "Миббл Жаба",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1444.9560229445506,
+      "y": 552.0414201183432
+    },
+    {
+      "id": "o9138:0",
+      "uid": "23767",
+      "title": "Книга",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 328.93307839388143,
+      "y": 1844.0532544378698
+    },
+    {
+      "id": "o9139:0",
+      "uid": "20707",
+      "title": "Бутылка вина",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1108.19120458891,
+      "y": 1276.3510848126232
+    },
+    {
+      "id": "o9140:0",
+      "uid": "28603",
+      "title": "[32] 'Остерегайся кусачих книг'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 575.6328871892925,
+      "y": 1436.8737672583827
+    },
+    {
+      "id": "o9141:0",
+      "uid": "24269",
+      "title": "Собрание Варсуна, том 1 + Кровь Медведя, Часть 3 Книги",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 485.5678776290631,
+      "y": 1417.2978303747534
+    },
+    {
+      "id": "o9142:0",
+      "uid": "22143",
+      "title": "[] 'Смерть стражникам Варсуна!'",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 395.50286806883366,
+      "y": 1914.526627218935
+    },
+    {
+      "id": "o9143:0",
+      "uid": "17664",
+      "title": "Расшифрованная руна Мир",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 364.17590822179733,
+      "y": 1941.9329388560159
+    },
+    {
+      "id": "o9144:0",
+      "uid": "920",
+      "title": "Палаты Бессмертия",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 512.9789674952199,
+      "y": 1710.9368836291912
+    },
+    {
+      "id": "o9145:0",
+      "uid": "22129",
+      "title": "в Громовые Степи",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1433.208413001912,
+      "y": 454.16173570019726
+    }
+  ]
+}

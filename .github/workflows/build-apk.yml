@@ -1,0 +1,184 @@
+name: Build APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, release/beta1-clean]
+    paths:
+      - '.github/workflows/build-apk.yml'
+      - 'app/**'
+      - 'tools/**'
+env:
+  BUILD_LABEL: 0.9.3-beta1-check
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Verify Stage19 source tree
+        run: |
+          test -f settings.gradle
+          test -f app/build.gradle
+          test -f app/src/main/AndroidManifest.xml
+          test -s app/src/main/assets/content/atlas_content.sqlite
+          echo '73c2db77df132383b624b04c188d277a28ae7784b97cc2f3bcd0ab6ea0be27dd  app/src/main/res/mipmap-xxhdpi/ic_launcher.webp' | sha256sum -c -
+          grep -Eq "versionCode[[:space:]]+22" app/build.gradle
+          grep -Eq "versionName[[:space:]]+'0\.9\.3'" app/build.gradle
+          grep -Eq "minSdk[[:space:]]+23" app/build.gradle
+          git rev-parse HEAD
+      - name: Audit bundled catalog and content
+        run: |
+          python3 tools/audit_runtime_map_bindings.py
+          python3 tools/audit_catalog.py
+          python3 tools/audit_content.py
+          python3 tools/audit_composites.py
+          python3 tools/audit_graphics.py
+          python3 -m unittest discover -s tools -p 'test_audit_graphics.py' -v
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify POI correction on isolated database copy
+        run: python tools/test_poi_candidate.py
+      - name: Verify bilingual database
+        run: python tools/verify_bilingual_poi.py app/src/main/assets/content/atlas_content.sqlite
+      - name: HD package regression tests
+        run: |
+          python -m pip install Pillow==11.3.0
+          python tools/verify_hd_review.py . app/src/main/assets/content/atlas_content.sqlite
+          python -m unittest discover -s tools -p 'test_*hd_tiles.py' -v
+      - name: HD Java regression tests (Java 8 compatibility)
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          src=app/src/main/java/ru/everclassic/atlas
+          javac --release 8 -d "$out" "$src"/HdTileSelector.java "$src"/HdTileLoader.java "$src"/HdTileCache.java "$src"/HdTileManifest.java tools/tests/HdTileSelectorTest.java tools/tests/HdTileLoaderTest.java tools/tests/HdTileCacheTest.java tools/tests/HdTileManifestTest.java
+          for name in Selector Loader Cache Manifest; do
+            java -cp "$out" "ru.everclassic.atlas.HdTile${name}Test"
+          done
+      - name: POI card presentation regression tests
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/PoiCardText.java tools/tests/PoiCardTextTest.java
+          java -cp "$out" ru.everclassic.atlas.PoiCardTextTest
+      - name: Localized zone display regression tests
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/ZoneDisplayNames.java tools/tests/ZoneDisplayNamesTest.java
+          java -cp "$out" ru.everclassic.atlas.ZoneDisplayNamesTest
+      - name: Screen marker overlap regression tests
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/MarkerOverlap.java tools/tests/MarkerOverlapTest.java
+          java -cp "$out" ru.everclassic.atlas.MarkerOverlapTest
+      - name: Source POI grouping regression tests
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/SourcePoiGroups.java tools/tests/SourcePoiGroupsTest.java
+          java -cp "$out" ru.everclassic.atlas.SourcePoiGroupsTest
+      - name: Reviewed POI aliases regression tests
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/SourcePoiGroups.java app/src/main/java/ru/everclassic/atlas/PoiDuplicateAliases.java tools/tests/PoiDuplicateAliasesTest.java
+          java -cp "$out" ru.everclassic.atlas.PoiDuplicateAliasesTest
+      - name: POI quest link regression tests
+        run: |
+          set -euo pipefail
+          python tools/verify_quest_links.py
+          out=$(mktemp -d)
+          trap 'rm -rf "$out"' EXIT
+          javac --release 8 -encoding UTF-8 -d "$out" app/src/main/java/ru/everclassic/atlas/QuestLinks.java tools/tests/QuestLinksTest.java
+          java -cp "$out" ru.everclassic.atlas.QuestLinksTest
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '8.9'
+      - name: Set up Android command-line tools
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: false
+      - name: Install Android SDK
+        run: |
+          command -v sdkmanager
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+      - name: Embed build identity
+        run: |
+          printf 'build=%s\ncommit=%s\n' "$BUILD_LABEL" "$(git rev-parse HEAD)" > app/src/main/assets/build_identity.properties
+      - name: Android API compatibility lint
+        run: gradle --no-daemon :app:lintDebug --stacktrace
+      - name: Print complete lint error report
+        if: failure()
+        run: |
+          report=app/build/reports/lint-results-debug.txt
+          if test -f "$report"; then
+            cat "$report"
+          fi
+      - name: Upload lint reports
+        if: failure()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: Atlas-${{ env.BUILD_LABEL }}-lint-report
+          path: app/build/reports/lint-results-debug.*
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Build debug APK
+        run: gradle --no-daemon :app:assembleDebug --stacktrace
+      - name: Verify obsolete placeholders absent from APK
+        run: |
+          python3 - <<'PY'
+          import zipfile, sys
+          sys.path.insert(0,"tools")
+          from hd_seed_inventory import PLACEHOLDERS, OMITTED
+          with zipfile.ZipFile("app/build/outputs/apk/debug/app-debug.apk") as z:
+              names=set(z.namelist())
+              assert not any("assets/content/"+p in names for p in OMITTED)
+              assert sum(n.startswith("assets/content/graphics/") and n.endswith(".png") for n in names)==383
+              print("PASS: obsolete placeholders and 13 replaced rasters absent; 383 standard resources")
+          PY
+      - name: Verify APK signature and minimum SDK
+        run: |
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --min-sdk-version 23 "$APK" | tee apk-signature.txt
+          grep -F "Verified using v1 scheme (JAR signing): true" apk-signature.txt
+          grep -F "Verified using v2 scheme (APK Signature Scheme v2): true" apk-signature.txt
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" | tee apk-info.txt
+          grep -Fx "sdkVersion:'23'" apk-info.txt
+          icon=$(sed -n "s/^application-icon-480:'\([^']*\)'$/\1/p" apk-info.txt)
+          test -n "$icon"
+          unzip -p "$APK" "$icon" > apk-launcher.webp
+          cmp app/src/main/res/mipmap-xxhdpi/ic_launcher.webp apk-launcher.webp
+          grep -F "package: name='ru.everclassic.atlas' versionCode='22' versionName='0.9.3'" apk-info.txt
+          unzip -p "$APK" assets/build_identity.properties > apk-build-identity.txt
+          grep -Fx "build=$BUILD_LABEL" apk-build-identity.txt
+          grep -Fx "commit=$(git rev-parse HEAD)" apk-build-identity.txt
+          cp "$APK" EverClassic_Atlas_${{ env.BUILD_LABEL }}.apk
+          sha256sum EverClassic_Atlas_${{ env.BUILD_LABEL }}.apk > apk-sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EverClassic-Atlas-${{ env.BUILD_LABEL }}
+          path: |
+            EverClassic_Atlas_${{ env.BUILD_LABEL }}.apk
+            apk-info.txt
+            apk-build-identity.txt
+            apk-sha256.txt
+            apk-signature.txt
+          retention-days: 3
+          if-no-files-found: error

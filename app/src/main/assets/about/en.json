@@ -1,0 +1,92 @@
+[
+  {
+    "title": "About the Project",
+    "body": "EverClassic Atlas is an open-source, freely distributed, non-commercial fan project dedicated to EverQuest II. It aims to combine world maps, a knowledge base, points of interest, transportation routes and gameplay planning tools. Contributions from players and developers across all EverQuest II servers are welcome. Use, redistribution, improvements, modifications, forks and adaptations for other servers are permitted subject to applicable license terms.\n\nProject creator and initiator — Surok.",
+    "id": "project"
+  },
+  {
+    "title": "Project License",
+    "body": "Copyright © 2026 Surok and EverClassic Atlas Contributors\n\nThe project's own source code is licensed under Apache License 2.0 (SPDX: Apache-2.0), which permits commercial use of the licensed code subject to its terms. Redistributors must preserve required notices and mark modified files. Software is provided on an AS IS basis, without warranties. Full text: LICENSE; https://www.apache.org/licenses/LICENSE-2.0\n\nThe code license does not grant rights to third-party game assets, maps, images, articles, translations or trademarks. These are subject to separate terms. The project is independent and claims no official endorsement by rights holders.",
+    "id": "license"
+  },
+  {
+    "id": "data_licenses",
+    "title": "Information Material Licenses",
+    "body": "Original databases, articles and guides: CC BY 4.0; independently collected factual data: CC0 1.0 where applicable; original artwork with cleared rights: Apache 2.0. Licenses apply only to explicitly designated material within the project's authority. Historical maps, texts, translations and game assets retain separate legal status; unknown terms do not imply permission. Open licenses allow commercial use subject to their terms, despite the project's non-commercial purpose. Full legal texts are available offline.\n\nhttps://creativecommons.org/licenses/by/4.0/\nhttps://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "title": "Source Code",
+    "body": "Source code: https://github.com/MrSurok/EverClassic-Atlas",
+    "id": "source"
+  },
+  {
+    "title": "Component Versions",
+    "body": "",
+    "id": "versions"
+  },
+  {
+    "title": "Application Developers",
+    "body": "Surok — Project creator and developer",
+    "id": "developers"
+  },
+  {
+    "title": "Original Game",
+    "body": "Sony Online Entertainment — Original game development — historical background\n\nDaybreak Game Company — Game rights within its ownership — historical background\n\nAkella / Akella Online — Historical Russian edition and localization — historical background",
+    "id": "game"
+  },
+  {
+    "title": "EQ2MAP Team",
+    "body": "Surok — EQ2MAP adaptation for EverClassic GU34\n\nDeathbane27 — EQ2MAP team — historical attribution\n\ndiztorded — EQ2MAP team — historical attribution\n\nDolby — EQ2MAP team — historical attribution\n\nEloa — EQ2MAP team — historical attribution\n\ngm9 — EQ2MAP team — historical attribution\n\njnils — EQ2MAP team — historical attribution; Original EQ2MAP credit; POI Finder development (Gregorin of Runnyeye) — historical attribution\n\nLandiin — EQ2MAP team — historical attribution\n\nOthesus — EQ2MAP team — historical attribution\n\nQuib — EQ2MAP team — historical attribution; Original EQ2MAP credit\n\nRobertMaill — EQ2MAP team — historical attribution\n\nRuddles — EQ2MAP team — historical attribution\n\nSaintPeter — EQ2MAP team — historical attribution\n\ntaco-man — EQ2MAP team — historical attribution\n\nTalyns — EQ2MAP team — historical attribution\n\ntonyis3l33t — EQ2MAP team — historical attribution\n\nZonx — EQ2MAP team — historical attribution\n\nTreeMos — Original POI Finder — historical attribution\n\nEQ2Interface — Community hosting — historical background",
+    "id": "eq2map"
+  },
+  {
+    "title": "Map Authors",
+    "body": "SaintPeter — Cartography — historical attribution\n\nAnthony Phipps — Cartography — historical attribution\n\nTrip — Cartography — historical attribution\n\nErtoocs Mysterywind — Cartography — historical attribution\n\nSascha ‘Raetsel’ Reissner — Cartography — historical attribution\n\nbraust — Coordinate collection; name spelling uncertain — attribution uncertain\n\nsstair — Historical KoS map publications; Steve ‘Dormal’ Stair — historical contribution; association with specific material is uncertain",
+    "id": "maps"
+  },
+  {
+    "title": "POI Contributors",
+    "body": "diztorded — POI submission (Commonlands sample) — historical attribution\n\nsstair — POI submission (Commonlands sample) — historical attribution\n\nMythgarr — POI submission (Commonlands sample) — historical attribution\n\ngeist27 — POI submission (Commonlands sample) — historical attribution\n\nHumudce — POI submission (Commonlands sample) — historical attribution\n\nItanius — POI submission (Commonlands sample) — historical attribution\n\nhemotem — POI submission (Commonlands sample) — historical attribution\n\nkwippie — POI submission (Commonlands sample) — historical attribution\n\nbachaco — POI submission (Commonlands sample) — historical attribution\n\nbfs — POI submission (Commonlands sample) — historical attribution\n\nDebillus — POI submission (Commonlands sample) — historical attribution\n\nDaimyoTX — POI submission (Commonlands sample) — historical attribution\n\nDerringer — POI submission (Commonlands sample) — historical attribution\n\nDimuyen — POI submission (Commonlands sample) — historical attribution\n\nfarquhar1975 — POI submission (Commonlands sample) — historical attribution\n\nRrys — POI submission (Commonlands sample) — historical attribution\n\nWrog — POI submission (Commonlands sample) — historical attribution\n\nslackmessiah — POI submission (Commonlands sample) — historical attribution\n\ngmping — POI submission (Commonlands sample) — historical attribution\n\nAkalia — POI submission (Commonlands sample) — historical attribution\n\nadeyler — POI submission (Commonlands sample) — historical attribution\n\nmydnyt_alyas — POI submission (Commonlands sample) — historical attribution\n\nOdaalu — POI submission (Commonlands sample) — historical attribution\n\nMystearia — POI submission (Commonlands sample) — historical attribution\n\nccarro63 — POI submission (Commonlands sample) — historical attribution\n\nXiadarkelf — POI submission (Commonlands sample) — historical attribution\n\nMottoko — POI submission (Commonlands sample) — historical attribution\n\nSirveyor — POI submission (Commonlands sample) — historical attribution\n\nNumi — POI submission (Commonlands sample) — historical attribution\n\nBuyirugh — POI submission (Commonlands sample) — historical attribution\n\nAshketSolecist — POI submission (Commonlands sample) — historical attribution\n\nEralynn — POI submission (Commonlands sample) — historical attribution\n\nsucksuck — POI submission (Commonlands sample) — historical attribution\n\nnativwomn — POI submission (Commonlands sample) — historical attribution\n\nXiane — POI submission (Commonlands sample) — historical attribution\n\npatchwork rogue — POI submission (Commonlands sample) — historical attribution\n\nMr_Mc_Me — POI submission (Commonlands sample) — historical attribution\n\nbeano — POI submission (Commonlands sample) — historical attribution\n\nveruka247 — POI submission (Commonlands sample) — historical attribution",
+    "id": "poi"
+  },
+  {
+    "title": "Translations",
+    "body": "Norrath.ru — Russian EQ2MAP translation; Updated guide translation\n\nФай Д. Флоурайт — Translation coordination — historical contribution; association with specific material is uncertain\n\nFuego — Russian editions and translation tools — historical contribution; association with specific material is uncertain\n\nГротмог — Translation — historical contribution; association with specific material is uncertain\n\nBlinna — Translation — historical contribution; association with specific material is uncertain\n\nLionzi — POI Finder translation — historical contribution; association with specific material is uncertain\n\nEver2Quest — Historical Russian edition\n\nDinheru — Russian guide translation",
+    "id": "translations"
+  },
+  {
+    "title": "Info Center",
+    "body": "Tarindel — Original guide\n\nLodrelhai — Guide revision\n\nDarryl C. Burgdorf (DBurgdorf) — Original Info Center — historical attribution",
+    "id": "info"
+  },
+  {
+    "title": "EverClassic Contributors",
+    "body": "@vool — Assistance with testing and refinement\n\nКоманда EverClassic / EverClassic Team — Community support — collective thanks\n\nИгроки EverClassic / EverClassic players — Community support — collective thanks",
+    "id": "community"
+  },
+  {
+    "title": "Sources",
+    "body": "https://maps.eq2interface.com/index.php?action=credits\nhttps://maps.eq2interface.com/map.php?zone_id=23\nhttps://www.eq2interface.com/forums/forumdisplay.php?f=40\nhttps://eq2interface.com/forums/showthread.php?p=56474\nhttps://www.eq2interface.com/downloads/info4495-EQ2MapPOIFinder.html\nhttps://forum.norrath.ru/topic/1433-sovmestnyiy-perevod-ekumap/\nhttps://eq2interface.com/downloads/info4153-MilquetowstInfoCenter.html\nhttps://www.apache.org/licenses/LICENSE-2.0\n\nLocal sources: EQ2MAP, Info Center and original map signatures.",
+    "id": "sources"
+  },
+  {
+    "title": "Development Tools",
+    "body": "OpenAI / ChatGPT — Assistance with application architecture, software development, game data research, documentation, and user interface design. — tool, not author\n\nGitHub — Code hosting and builds — tool, not author\n\nChatGPT is a tool and assistant, not an author or rights holder, owner, or official partner of the project.",
+    "id": "tools"
+  },
+  {
+    "id": "heritage",
+    "title": "Historical Heritage",
+    "body": "EverClassic Atlas is an open-source, freely distributed, non-commercial fan project dedicated to preserving the historical informational, cultural and cartographic heritage of the EverQuest II community.\n\n- A significant portion of the materials was created in 2004–2008; some are more than twenty years old.\n- Many materials were created by community members for free use by other players and have been distributed, translated, supplemented and adapted over the years.\n- Some original sources no longer exist or are inaccessible; identifying authors and obtaining current contact details after decades can be difficult.\n- The project seeks to restore and preserve original attribution, sources and contributions; it does not seek to commercially exploit or claim ownership of others’ work.\n- Original code is intended for open distribution, community development and modification. The application is an offline reference tool and does not interfere with the game client or gameplay.\n\nThe goal is to preserve historical knowledge for present and future generations. These circumstances do not override copyright or replace necessary permissions. The project is not an official product of Daybreak Game Company, Darkpaw Games or Sony Online Entertainment and implies no endorsement. Trademarks and original materials belong to their respective rights holders.\n\nAuthors and rights holders may contact the developers through the official project repository, to clarify attribution, terms of use or request removal. Requests will be reviewed and necessary restrictions or corrections applied; this process does not replace prior permission."
+  },
+  {
+    "title": "Third-party Rights",
+    "body": "Game assets, EQ2MAP maps and POIs, Info Center, translations, fonts and other artwork are not relicensed under Apache-2.0. Attribution and non-commercial use do not substitute for permission.",
+    "id": "rights"
+  },
+  {
+    "title": "Acknowledgments",
+    "body": "Special thanks to the EQ2MAP team, EQ2Interface, Info Center authors, translators, map makers, POI contributors and the EverClassic community. @vool — Assistance with testing and refinement.\n\nIndividual credits in the project repository: Atlas_Credits.json, Atlas_Map_Credits.csv, Atlas_POI_Credits.csv.",
+    "id": "thanks"
+  }
+]

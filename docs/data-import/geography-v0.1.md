@@ -1,0 +1,7 @@
+# Geography v0.1 — 30.11.2026
+
+Private library bundle: `EverClassic_Atlas_Geography_v0.1.zip`, SHA256 `f081b69708c41de050505420d11409d8ddca4e621ab2f127e0890389947b290f`; audit `work/Atlas_Geography_Audit_v0.1.json`. Source staging remains byte-identical.
+
+431 style bindings, 362 preliminary nodes (not unique zones), 34 named/known groups: 7 directional groups, 25 floor families, 2 surface/underground regions; 315 unclassified styles, 117 candidate style memberships in 35 families, 74 unresolved parent nodes. 1199 source title variants, 5 original GU34 overview resources, 130 source label rectangles, 117 candidate area bindings; no verified clickable hotspots. Original world_map.dds is separate from modded EQ2MAP world style. Retain old Qeynos and Freeport districts. fprt_sewer02_ and qey_catacomb01_ independently retained; fprt_sewer01_ absent from current source, not active. No implicit zone merge by shared texture or suffix. Preserve height and rect attributes. No new translations. Native exact style matches: 59, not exhaustive availability proof. Server availability, seam alignment, active hotspots and travel graph not verified.
+
+SQLite integrity and foreign keys OK; hierarchy cycle check and style coverage passed, all overview PNG paths present in source data ZIP. Edge-clamping requirement remains visual only. No APK rebuilt, no runtime integration. Next: resolve remaining families and geographic parent relationships, calibrate overview hotspots and map geometry, then canonical POI/articles.

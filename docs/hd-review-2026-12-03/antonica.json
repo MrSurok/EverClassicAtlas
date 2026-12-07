@@ -1,0 +1,102 @@
+{
+  "record": {
+    "node": "antonica",
+    "title": "Антоника",
+    "master": "Atlas_AC_dense/antonica_dense_candidate.png",
+    "source_sha256": "6cc594de601e40be0e04f097ab175f6def1dd46b94809b65865d37215ea53b8a",
+    "width": 4096,
+    "height": 3081,
+    "source_rows": 536,
+    "matched": 536,
+    "missing_current": 0,
+    "outside": 1,
+    "hidden": 0,
+    "review_points": 535,
+    "current_without_projection": 0,
+    "current_total": 536,
+    "matrix_max_error_hd_px": 7.275957614183426e-12,
+    "tiles": 77,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      3539.0,
+      2662.0
+    ],
+    "status": "experimental",
+    "note": "Художественная геометрия: P95 4,49 исходного пикселя; независимая проверка обязательна."
+  },
+  "source_to_hd": {
+    "antonica_0": [
+      [
+        5.874546015434827,
+        0,
+        0.0
+      ],
+      [
+        0,
+        5.8873926611930605,
+        101.84686107910046
+      ]
+    ],
+    "antonica_1": [
+      [
+        5.818800210498482,
+        0,
+        1559.0031082226617
+      ],
+      [
+        0,
+        5.832498557125992,
+        0.0
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "antonica",
+      "style_id": "antonica_0",
+      "origin_x": 0.0,
+      "origin_y": 88.0,
+      "width": 2213.0,
+      "height": 2574.0,
+      "available_rect": "-581.0,-1133.0,1400.0,1441.0",
+      "priority": "-1",
+      "png_path": "graphics/df4a336a265ed75a2dc72088255c7d0fa073fdf58351cbc38a2c0bb7b1d6397c.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.19701762313601445,
+      "sy": 0.19658119658119658,
+      "tx": 114.4672390420244,
+      "ty": 222.72649572649573,
+      "zone_l": -581.0,
+      "zone_t": -1133.0,
+      "zone_r": 1632.0,
+      "zone_b": 1441.0
+    },
+    {
+      "node_id": "antonica",
+      "style_id": "antonica_1",
+      "origin_x": 1347.0,
+      "origin_y": 0.0,
+      "width": 2192.0,
+      "height": 2550.0,
+      "available_rect": "1400.0,-1221.0,2958.0,1329.0",
+      "priority": null,
+      "png_path": "graphics/ca9aba9f7f3788a0c5834e9b5a6b0b597b7d737cb454d6354224770147af1f2b.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.1989051094890511,
+      "sy": 0.1984313725490196,
+      "tx": -152.36131386861314,
+      "ty": 242.28470588235294,
+      "zone_l": 766.0,
+      "zone_t": -1221.0,
+      "zone_r": 2958.0,
+      "zone_b": 1329.0
+    }
+  ]
+}

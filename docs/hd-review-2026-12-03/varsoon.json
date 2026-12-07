@@ -1,0 +1,137 @@
+{
+  "record": {
+    "node": "varsoon",
+    "title": "Руины Варсуна",
+    "master": "varsoon_remaster/varsoon_HD_4096.png",
+    "source_sha256": "2a37c04a56e03ffbdd0622fb6717684b6fbac959dce2eb6f45b56091916a3b76",
+    "width": 4096,
+    "height": 1985,
+    "source_rows": 74,
+    "matched": 74,
+    "missing_current": 0,
+    "outside": 0,
+    "hidden": 0,
+    "review_points": 74,
+    "current_without_projection": 0,
+    "current_total": 74,
+    "matrix_max_error_hd_px": 4.687428401686771e-13,
+    "tiles": 43,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      632.0,
+      305.0
+    ],
+    "status": "experimental",
+    "note": "Поправки мировых проекций рассчитаны, но не применены."
+  },
+  "source_to_hd": {
+    "varsoon_2": [
+      [
+        3.915869980879541,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.915187376725838,
+        3.915187376725838
+      ]
+    ],
+    "varsoon_1": [
+      [
+        3.915869980879541,
+        0.0,
+        1061.2007648183555
+      ],
+      [
+        0.0,
+        3.915187376725838,
+        0.0
+      ]
+    ],
+    "varsoon_0": [
+      [
+        3.915869980879541,
+        0.0,
+        2388.6806883365202
+      ],
+      [
+        0.0,
+        3.915187376725838,
+        0.0
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "varsoon",
+      "style_id": "varsoon_0",
+      "origin_x": 371.0,
+      "origin_y": 0.0,
+      "width": 261.0,
+      "height": 305.0,
+      "available_rect": "58.0,-175.0,331.0,150.0",
+      "priority": null,
+      "png_path": "graphics/85b3015337065f70633d51a5b49365431933ea7f3531d1be883c376329c94ab5.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -1.6704980842911878,
+      "sy": 1.659016393442623,
+      "tx": -100.22988505747126,
+      "ty": 273.7377049180328,
+      "zone_l": 60.0,
+      "zone_t": -165.0,
+      "zone_r": 321.0,
+      "zone_b": 140.0
+    },
+    {
+      "node_id": "varsoon",
+      "style_id": "varsoon_1",
+      "origin_x": 169.0,
+      "origin_y": 0.0,
+      "width": 255.0,
+      "height": 305.0,
+      "available_rect": "-189.0,-165.0,60.0,140.0",
+      "priority": "2",
+      "png_path": "graphics/1bb198ba4b1224b73a40b78f8a1602e9f680c6bbea13139934d4d70bc03769a4.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -1.7098039215686274,
+      "sy": 1.659016393442623,
+      "tx": 242.7921568627451,
+      "ty": 273.7377049180328,
+      "zone_l": -142.0,
+      "zone_t": -165.0,
+      "zone_r": 113.0,
+      "zone_b": 140.0
+    },
+    {
+      "node_id": "varsoon",
+      "style_id": "varsoon_2",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "width": 258.0,
+      "height": 305.0,
+      "available_rect": "-311.0,-175.0,-53.0,150.0",
+      "priority": "1",
+      "png_path": "graphics/0b251fb5f60d4b0e6ac161efd6e64fb7c63753049ce7b2277959d0e6d219335e.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -1.689922480620155,
+      "sy": 1.659016393442623,
+      "tx": 525.5658914728682,
+      "ty": 273.7377049180328,
+      "zone_l": -311.0,
+      "zone_t": -165.0,
+      "zone_r": -53.0,
+      "zone_b": 140.0
+    }
+  ]
+}

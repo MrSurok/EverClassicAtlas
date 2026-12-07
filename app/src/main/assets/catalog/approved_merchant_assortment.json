@@ -1,0 +1,62 @@
+{
+  "o12136:base": {
+    "style": "exp04_rgn_timorous_deep_4",
+    "object": 12136,
+    "assortment": "jewelry",
+    "source": "c725564392585104bdfa66767490ec43d6c5ecd4736699c0cc915bbc338dc694"
+  },
+  "o9687:base": {
+    "style": "fprt_north",
+    "object": 9687,
+    "assortment": "jewelry",
+    "source": "2bcae35dbac4814c0809a3bc7bc6d5ff4426ba828b16bd3e3ae888b31b2f9005"
+  },
+  "o9814:base": {
+    "style": "qey_north",
+    "object": 9814,
+    "assortment": "jewelry",
+    "source": "e1d95f24f29c6283622aafc2354823445dd0ef03a56c0f66f2f7f8d2b0c98607"
+  },
+  "o9594:base": {
+    "style": "fprt_hood01",
+    "object": 9594,
+    "assortment": "alchemy",
+    "source": "8bf141a8479bd660e7f4d9d28e2a8ed27985d5c8e080762810d720e9d5010f52"
+  },
+  "o9628:base": {
+    "style": "fprt_hood03",
+    "object": 9628,
+    "assortment": "alchemy",
+    "source": "8c67de7328569f3c10b60df129719224e10dcfcda48dc922ab9b77d9f8604cc7"
+  },
+  "o9643:base": {
+    "style": "fprt_hood04",
+    "object": 9643,
+    "assortment": "alchemy",
+    "source": "2ceef68f5efc38db2ae848d958c7021f4d65c16c077b5dbb7edc0bf16a6cb385"
+  },
+  "o9716:base": {
+    "style": "fprt_west",
+    "object": 9716,
+    "assortment": "mounts",
+    "source": "db403c8f0807d5a9fb9131322f2589de20aeb9323bdf7c0bd52084ee82ce7882"
+  },
+  "o9760:base": {
+    "style": "neriak",
+    "object": 9760,
+    "assortment": "mounts",
+    "source": "425ec64953679a0a0003b6cc44b9ec54375ab39627ac2cbb4d282a01a300621b"
+  },
+  "o9825:base": {
+    "style": "qey_south",
+    "object": 9825,
+    "assortment": "mounts",
+    "source": "e0ec2339fe9918a0ed76f17673343cb1eb0d105b5880c54c7e28f30af5d61581"
+  },
+  "o11890:0": {
+    "style": "exp04_rgn_timorous_deep_4",
+    "object": 11890,
+    "assortment": "alchemy",
+    "source": "9d2d4bfe81a093da55b1c6950b79d008e50a56477c9b9102ef911c1344ad1faf"
+  }
+}

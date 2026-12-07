@@ -1,0 +1,62 @@
+{
+  "version": "1.2",
+  "scope": "category policy, not individual asset clearance",
+  "unknown_is_permission": false,
+  "categories": [
+    {
+      "category": "Собственный код и инструменты / Original code and tools",
+      "policy": "Apache-2.0"
+    },
+    {
+      "category": "Собственная база, статьи и справочники / Original database, articles and guides",
+      "policy": "CC-BY-4.0"
+    },
+    {
+      "category": "Самостоятельно собранные факты / Independently collected factual data",
+      "policy": "CC0-1.0, where applicable / где применимо"
+    },
+    {
+      "category": "Собственная графика с подтверждёнными правами / Original artwork with cleared rights",
+      "policy": "Apache-2.0"
+    },
+    {
+      "category": "Исторические карты и POI EQ2MAP / Historical EQ2MAP maps and POIs",
+      "policy": "Upstream terms; not established / условия источника не установлены"
+    },
+    {
+      "category": "Инфоцентр и переводы / Info Center and translations",
+      "policy": "Upstream rights; not established / права источника не установлены"
+    },
+    {
+      "category": "Оригинальные игровые ресурсы / Original game assets",
+      "policy": "Applicable Daybreak terms / применимые условия Daybreak"
+    },
+    {
+      "category": "Неустановленные права / Unresolved rights",
+      "policy": "UNKNOWN; no new grant / новая лицензия не предоставляется"
+    }
+  ],
+  "permission_fields": [
+    "rights_holder",
+    "license_id",
+    "permission_status",
+    "permission_source",
+    "allow_redistribution",
+    "allow_modification",
+    "allow_sublicensing",
+    "allow_standalone_app",
+    "verified_at",
+    "notes"
+  ],
+  "permission_status": [
+    "OPEN_LICENSE",
+    "EXPLICIT_PERMISSION",
+    "CONDITIONAL_PERMISSION",
+    "HISTORICAL_USAGE",
+    "FACTUAL_DATA",
+    "UNKNOWN",
+    "RESTRICTED"
+  ],
+  "default_permission_status": "UNKNOWN",
+  "default_permission_flags": null
+}

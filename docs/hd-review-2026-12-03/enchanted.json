@@ -1,0 +1,102 @@
+{
+  "record": {
+    "node": "enchanted",
+    "title": "Зачарованные земли",
+    "master": "enchanted_remaster/enchanted_HD_4096.png",
+    "source_sha256": "e7d45ac65dc722b2afb2ff433adf8ce7fccde2f69119344051bfc13236371e8c",
+    "width": 4096,
+    "height": 3203,
+    "source_rows": 358,
+    "matched": 358,
+    "missing_current": 0,
+    "outside": 2,
+    "hidden": 3,
+    "review_points": 353,
+    "current_without_projection": 0,
+    "current_total": 358,
+    "matrix_max_error_hd_px": 6.431098710768743e-13,
+    "tiles": 77,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      1927.0,
+      1525.0
+    ],
+    "status": "experimental",
+    "note": "Стык принят; локальные поправки сохранены, не применены к мировым XYZ."
+  },
+  "source_to_hd": {
+    "enchanted_1": [
+      [
+        6.330757341576507,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.330039525691699,
+        0.0
+      ]
+    ],
+    "enchanted_0": [
+      [
+        6.330757341576507,
+        0.0,
+        1335.789799072643
+      ],
+      [
+        0.0,
+        6.330039525691699,
+        0.0
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "enchanted",
+      "style_id": "enchanted_0",
+      "origin_x": 607.0,
+      "origin_y": 0.0,
+      "width": 1320.0,
+      "height": 1525.0,
+      "available_rect": "193.0,-1288.0,1123.0,237.0",
+      "priority": null,
+      "png_path": "graphics/2913c9e7aca1968ace3f7a68ae60e091ff4f4d6cf4236d844689780d2e9ab5b1.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.3303030303030303,
+      "sy": 0.3318032786885246,
+      "tx": 50.86666666666667,
+      "ty": 427.3626229508197,
+      "zone_l": -154.0,
+      "zone_t": -1288.0,
+      "zone_r": 1166.0,
+      "zone_b": 237.0
+    },
+    {
+      "node_id": "enchanted",
+      "style_id": "enchanted_1",
+      "origin_x": 0.0,
+      "origin_y": 1.0,
+      "width": 1319.0,
+      "height": 1521.0,
+      "available_rect": "-734.0,-1287.0,193.0,234.0",
+      "priority": null,
+      "png_path": "graphics/e1fc29826a79c63b7fb75ea7df85cffe19e5d98cf68ab2aec1c31b27e8033c27.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.3305534495830174,
+      "sy": 0.3326758711374096,
+      "tx": 251.55117513267626,
+      "ty": 428.15384615384613,
+      "zone_l": -761.0,
+      "zone_t": -1287.0,
+      "zone_r": 558.0,
+      "zone_b": 234.0
+    }
+  ]
+}

@@ -1,0 +1,3481 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "enchanted",
+  "sourceRevision": "821687341a5e6753d41f9723d0aef418",
+  "sourceSha256": "e7d45ac65dc722b2afb2ff433adf8ce7fccde2f69119344051bfc13236371e8c",
+  "title": "Зачарованные земли",
+  "note": "Стык принят; локальные поправки сохранены, не применены к мировым XYZ.",
+  "pointCount": 347,
+  "points": [
+    {
+      "id": "o1618:0",
+      "uid": "34129",
+      "title": "Пруд Жевуна",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2171.4497681607418,
+      "y": 1607.8300395256917
+    },
+    {
+      "id": "o1618:1",
+      "uid": "34130",
+      "title": "Жевун",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 2171.4497681607418,
+      "y": 1607.8300395256917
+    },
+    {
+      "id": "o1619:0",
+      "uid": "34946",
+      "title": "Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2082.8191653786707,
+      "y": 1683.790513833992
+    },
+    {
+      "id": "o1620:0",
+      "uid": "35584",
+      "title": "Bootstrutter's the Fay Side Misty Mine same as Lamia Mine",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1734.627511591963,
+      "y": 348.1521739130435
+    },
+    {
+      "id": "o1621:0",
+      "uid": "200802047",
+      "title": "Туманная Роща (открытие)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2861.502318392581,
+      "y": 1386.2786561264822
+    },
+    {
+      "id": "o1622:0",
+      "uid": "200802048",
+      "title": "Ферма Тэгглфутов (открытие)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3159.047913446677,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o1623:0",
+      "uid": "23514",
+      "title": "Misty Grove",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1962.5347758887171,
+      "y": 708.9644268774704
+    },
+    {
+      "id": "o1624:0",
+      "uid": "20652",
+      "title": "Bootstrutters Guide to South Mist",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2057.496136012365,
+      "y": 2607.97628458498
+    },
+    {
+      "id": "o1625:0",
+      "uid": "20330",
+      "title": "The Riverwatch",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2070.157650695518,
+      "y": 2101.5731225296445
+    },
+    {
+      "id": "o1626:0",
+      "uid": "17556",
+      "title": "Dilapidated Lockerbox",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2133.4652241112826,
+      "y": 2158.5434782608695
+    },
+    {
+      "id": "o1627:0",
+      "uid": "1197",
+      "title": "Lamia Cave",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2367.7032457496134,
+      "y": 1405.2687747035573
+    },
+    {
+      "id": "o1628:0",
+      "uid": "23513",
+      "title": "Bramblefoot Hills",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2386.695517774343,
+      "y": 601.3537549407115
+    },
+    {
+      "id": "o1629:0",
+      "uid": "31553",
+      "title": "Cavern of Tangle Weeds",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2462.6646058732613,
+      "y": 1183.7173913043478
+    },
+    {
+      "id": "o1630:0",
+      "uid": "16742",
+      "title": "Rivergate Cascade",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2506.979907264297,
+      "y": 2639.6264822134385
+    },
+    {
+      "id": "o1631:0",
+      "uid": "16382",
+      "title": "Gravesite",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2525.9721792890264,
+      "y": 1443.2490118577075
+    },
+    {
+      "id": "o1632:0",
+      "uid": "17829",
+      "title": "Heart of the Forest",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2728.5564142194744,
+      "y": 1291.3280632411067
+    },
+    {
+      "id": "o1633:0",
+      "uid": "1931",
+      "title": "Fae Isle",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2747.548686244204,
+      "y": 2873.8379446640315
+    },
+    {
+      "id": "o1634:0",
+      "uid": "17834",
+      "title": "Camp Ghobber",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3165.3786707882537,
+      "y": 721.6245059288538
+    },
+    {
+      "id": "o1635:0",
+      "uid": "24134",
+      "title": "A Creaky Rocking Chair",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3254.0092735703247,
+      "y": 1322.9782608695652
+    },
+    {
+      "id": "o1636:0",
+      "uid": "25785",
+      "title": "Tome Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3266.6707882534774,
+      "y": 1316.6482213438735
+    },
+    {
+      "id": "o1637:0",
+      "uid": "23522",
+      "title": "Tagglefoot Farm Map",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3266.6707882534774,
+      "y": 1316.6482213438735
+    },
+    {
+      "id": "o1638:0",
+      "uid": "25786",
+      "title": "Tome Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3279.3323029366306,
+      "y": 715.294466403162
+    },
+    {
+      "id": "o1639:0",
+      "uid": "23521",
+      "title": "Forgotten Barrel of Jum Jum Juice",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3285.663060278207,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o1640:0",
+      "uid": "25783",
+      "title": "Tome Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 962.1660079051384
+    },
+    {
+      "id": "o1641:0",
+      "uid": "25782",
+      "title": "Tome Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3355.3013910355485,
+      "y": 1266.00790513834
+    },
+    {
+      "id": "o1642:0",
+      "uid": "23814",
+      "title": "Winters Deep Pier",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3589.5394126738793,
+      "y": 772.2648221343874
+    },
+    {
+      "id": "o1643:0",
+      "uid": "17831",
+      "title": "Isle of the Three Pines",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3621.193199381762,
+      "y": 1297.6581027667985
+    },
+    {
+      "id": "o1644:0",
+      "uid": "25787",
+      "title": "Tome Page",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3659.177743431221,
+      "y": 1322.9782608695652
+    },
+    {
+      "id": "o1645:0",
+      "uid": "31465",
+      "title": "Myr Druzaic Shrine",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 3722.4853168469863,
+      "y": 1424.2588932806325
+    },
+    {
+      "id": "o1646:0",
+      "uid": "32731",
+      "title": "Giant Spearfish (approx loc)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3779.4621329211745,
+      "y": 1057.1166007905138
+    },
+    {
+      "id": "o1647:0",
+      "uid": "33497",
+      "title": "Warped Nymphs",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2646.2565687789797,
+      "y": 1164.7272727272727
+    },
+    {
+      "id": "o1648:0",
+      "uid": "34249",
+      "title": "озорные девы",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2127.1344667697063,
+      "y": 2392.7549407114625
+    },
+    {
+      "id": "o1649:0",
+      "uid": "35807",
+      "title": "a startled mini trotter",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3386.9551777434312,
+      "y": 1259.6778656126482
+    },
+    {
+      "id": "o1650:0",
+      "uid": "25636",
+      "title": "a tainted glider",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2000.5193199381763,
+      "y": 56.9703557312253
+    },
+    {
+      "id": "o1651:0",
+      "uid": "32113",
+      "title": "Seamist Sprites",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2051.1653786707884,
+      "y": 2335.784584980237
+    },
+    {
+      "id": "o1652:0",
+      "uid": "21661",
+      "title": "Darkflight Fairies",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2082.8191653786707,
+      "y": 1531.8695652173913
+    },
+    {
+      "id": "o1653:0",
+      "uid": "23528",
+      "title": "Grove Badgers and Seamist Maidens",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2133.4652241112826,
+      "y": 2816.8675889328065
+    },
+    {
+      "id": "o1654:0",
+      "uid": "23512",
+      "title": "Lamia Thrashers + Lamia Deathsingers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2355.0417310664607,
+      "y": 531.7233201581028
+    },
+    {
+      "id": "o1655:0",
+      "uid": "17524",
+      "title": "MistCaller MischeffMakers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2557.6259659969087,
+      "y": 3063.7391304347825
+    },
+    {
+      "id": "o1656:0",
+      "uid": "23748",
+      "title": "faries and lots of them",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2557.6259659969087,
+      "y": 3063.7391304347825
+    },
+    {
+      "id": "o1657:0",
+      "uid": "23920",
+      "title": "fleetfin shark",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2671.579598145286,
+      "y": 3038.418972332016
+    },
+    {
+      "id": "o1658:0",
+      "uid": "23515",
+      "title": "Lamia Thrashers + Lamia Deathcallers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2829.8485316846986,
+      "y": 816.5750988142292
+    },
+    {
+      "id": "o1659:0",
+      "uid": "16358",
+      "title": "Twisted Nymphs",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2848.840803709428,
+      "y": 1291.3280632411067
+    },
+    {
+      "id": "o1660:0",
+      "uid": "26348",
+      "title": "a Mistcaller mischiefmaker",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2981.7867078825348,
+      "y": 2968.788537549407
+    },
+    {
+      "id": "o1661:0",
+      "uid": "23516",
+      "title": "Seamist Coast",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3089.4095826893354,
+      "y": 582.3636363636364
+    },
+    {
+      "id": "o1662:0",
+      "uid": "23517",
+      "title": "A Nightblood Scourge",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3310.986089644513,
+      "y": 582.3636363636364
+    },
+    {
+      "id": "o1663:0",
+      "uid": "23518",
+      "title": "A Nightblood Hatecaller + A Nightblood Cleaver",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 3532.562596599691,
+      "y": 784.9249011857708
+    },
+    {
+      "id": "o1664:0",
+      "uid": "16322",
+      "title": "NKzak the Unnatural",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2025.8423493044822,
+      "y": 297.5118577075099
+    },
+    {
+      "id": "o1665:0",
+      "uid": "21595",
+      "title": "Countess of Pain",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2412.018547140649,
+      "y": 1038.1264822134387
+    },
+    {
+      "id": "o1666:0",
+      "uid": "21688",
+      "title": "Haingr�ber Level 33 Heroic",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2532.3029366306027,
+      "y": 2791.5474308300395
+    },
+    {
+      "id": "o1667:0",
+      "uid": "31618",
+      "title": "The Death Usher",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2538.633693972179,
+      "y": 1436.9189723320158
+    },
+    {
+      "id": "o1668:0",
+      "uid": "22109",
+      "title": "The Grave Usher",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2551.2952086553323,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o1669:0",
+      "uid": "1210",
+      "title": "BazTarog the Corrupter",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2665.2488408037093,
+      "y": 829.2351778656126
+    },
+    {
+      "id": "o1670:0",
+      "uid": "26681",
+      "title": "High Warden Tessla",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2937.4714064914992,
+      "y": 2848.517786561265
+    },
+    {
+      "id": "o1671:0",
+      "uid": "29048",
+      "title": "Overseer Ix",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3285.663060278207,
+      "y": 683.6442687747035
+    },
+    {
+      "id": "o1672:0",
+      "uid": "20045",
+      "title": "General Bloodburn",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 3747.808346213292,
+      "y": 1424.2588932806325
+    },
+    {
+      "id": "o1673:0",
+      "uid": "30541",
+      "title": "Shalwyn Sparroweye",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2019.5115919629056,
+      "y": 962.1660079051384
+    },
+    {
+      "id": "o1674:0",
+      "uid": "16776",
+      "title": "Deputy Guzzlesea",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2057.496136012365,
+      "y": 1873.691699604743
+    },
+    {
+      "id": "o1675:0",
+      "uid": "20357",
+      "title": "Sarma Singebellows",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2063.826893353941,
+      "y": 2177.5335968379445
+    },
+    {
+      "id": "o1676:0",
+      "uid": "20403",
+      "title": "Deputy Farweed",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2082.8191653786707,
+      "y": 2139.5533596837945
+    },
+    {
+      "id": "o1677:0",
+      "uid": "16961",
+      "title": "Deputy Kegie",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2095.480680061824,
+      "y": 1987.6324110671937
+    },
+    {
+      "id": "o1678:0",
+      "uid": "20404",
+      "title": "Deputy Wicksnip",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2329.7187017001547,
+      "y": 2133.223320158103
+    },
+    {
+      "id": "o1679:0",
+      "uid": "26784",
+      "title": "Foomby Slopdigger",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3108.401854714065,
+      "y": 1379.9486166007905
+    },
+    {
+      "id": "o1680:0",
+      "uid": "23523",
+      "title": "Jubbs Tagglefoot",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3273.0015455950543,
+      "y": 1297.6581027667985
+    },
+    {
+      "id": "o1681:0",
+      "uid": "23519",
+      "title": "Tilly Tagglefoot",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3285.663060278207,
+      "y": 1316.6482213438735
+    },
+    {
+      "id": "o1682:0",
+      "uid": "23520",
+      "title": "Lula Tagglefoot",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o1684:0",
+      "uid": "35677",
+      "title": "чистая река с юркой форелью",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2462.6646058732613,
+      "y": 2702.9268774703555
+    },
+    {
+      "id": "o1685:0",
+      "uid": "1194",
+      "title": "Silence the Void Shrillers",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2266.4111282843896,
+      "y": 1557.189723320158
+    },
+    {
+      "id": "o1686:0",
+      "uid": "16118",
+      "title": "Bootstrutters Trail Guide to Fay Shire",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2481.656877897991,
+      "y": 1348.298418972332
+    },
+    {
+      "id": "o1687:0",
+      "uid": "22110",
+      "title": "Remains of Jartellin",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2494.3183925811436,
+      "y": 1411.598814229249
+    },
+    {
+      "id": "o1688:0",
+      "uid": "24268",
+      "title": "Elddar Tree",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2848.840803709428,
+      "y": 1177.3873517786562
+    },
+    {
+      "id": "o1689:0",
+      "uid": "24671",
+      "title": "Moss Covered Mound",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2956.463678516229,
+      "y": 1031.796442687747
+    },
+    {
+      "id": "o1690:0",
+      "uid": "28937",
+      "title": "Page 3",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3019.771251931994,
+      "y": 715.294466403162
+    },
+    {
+      "id": "o1691:0",
+      "uid": "1190",
+      "title": "Ferocious Fish",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3102.0710973724886,
+      "y": 1386.2786561264822
+    },
+    {
+      "id": "o1692:0",
+      "uid": "1189",
+      "title": "Heritage",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3108.401854714065,
+      "y": 1379.9486166007905
+    },
+    {
+      "id": "o1693:0",
+      "uid": "31240",
+      "title": "Map of Tanglefoot Farms",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3266.6707882534774,
+      "y": 1310.3181818181818
+    },
+    {
+      "id": "o1694:0",
+      "uid": "28938",
+      "title": "Page 4",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3256.624260034659,
+      "y": 1293.4659147540985
+    },
+    {
+      "id": "o1694:1",
+      "uid": "200802286",
+      "title": "'Пастухи Бурь. Таммин Випервилоу', стр. 4",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": true,
+      "x": 3266.6707882534774,
+      "y": 1316.6482213438735
+    },
+    {
+      "id": "o1695:0",
+      "uid": "17841",
+      "title": "Barrel",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3285.663060278207,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o1696:0",
+      "uid": "19834",
+      "title": "Tinmizer Part B",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o1697:0",
+      "uid": "19817",
+      "title": "Overturned Bench",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 696.304347826087
+    },
+    {
+      "id": "o1698:0",
+      "uid": "28939",
+      "title": "Page 12",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 3405.947449768161,
+      "y": 1101.4268774703557
+    },
+    {
+      "id": "o1700:0",
+      "uid": "30617",
+      "title": "Entrance mound to Tangled Weeds Zone",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2753.8794435857803,
+      "y": 1038.1264822134387
+    },
+    {
+      "id": "o1701:0",
+      "uid": "22160",
+      "title": "Cavern of Tangled Weeds",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3019.771251931994,
+      "y": 1228.0276679841897
+    },
+    {
+      "id": "o1702:0",
+      "uid": "1191",
+      "title": "Obelisk of Lost Souls",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 683.6442687747035
+    },
+    {
+      "id": "o1703:1",
+      "uid": "19775",
+      "title": "Рудокоп Гаргин",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1822.9106186715849,
+      "y": 351.92988823142616
+    },
+    {
+      "id": "o1703:2",
+      "uid": "17842",
+      "title": "сундук",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1812.7403217978117,
+      "y": 333.5879224194608
+    },
+    {
+      "id": "o1703:3",
+      "uid": "17856",
+      "title": "LoVolonus",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1799.6821628487694,
+      "y": 336.93622616699514
+    },
+    {
+      "id": "o1704:1",
+      "uid": "16779",
+      "title": "Пограничник Хоппл",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1240.8284389489954,
+      "y": 1709.110671936759
+    },
+    {
+      "id": "o1704:2",
+      "uid": "16780",
+      "title": "Пограничник Стаутгат",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1237.2396338849744,
+      "y": 1692.0305522682445
+    },
+    {
+      "id": "o1704:3",
+      "uid": "31595",
+      "title": "Пограничник Хоппл Нобходим для квеста",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1238.8509772168275,
+      "y": 1693.1045364891518
+    },
+    {
+      "id": "o1705:1",
+      "uid": "17885",
+      "title": "canvas sack",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1156.3167161671117,
+      "y": 2167.995088757396
+    },
+    {
+      "id": "o1706:1",
+      "uid": "17526",
+      "title": "Пограничник Бламбл",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1125.8476786193467,
+      "y": 1701.5279421433268
+    },
+    {
+      "id": "o1706:2",
+      "uid": "20402",
+      "title": "Пограничник Крукфеллоу",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1102.682002406863,
+      "y": 1738.0855226824456
+    },
+    {
+      "id": "o1706:3",
+      "uid": "200802276",
+      "title": "Великий Стражник",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1107.8825347758886,
+      "y": 1753.4209486166008
+    },
+    {
+      "id": "o1706:4",
+      "uid": "200802275",
+      "title": "Доббинс Фолвэйл [Отряд 'Старая Болотная Гора'] Предлагает квест",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1107.8825347758886,
+      "y": 1753.4209486166008
+    },
+    {
+      "id": "o1706:5",
+      "uid": "33145",
+      "title": "Лари Найф",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1107.8825347758886,
+      "y": 1753.4209486166008
+    },
+    {
+      "id": "o1707:2",
+      "uid": "16537",
+      "title": "Норрат-Экспресс",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1513.448992808706,
+      "y": 2778.3550624589084
+    },
+    {
+      "id": "o1707:3",
+      "uid": "20249",
+      "title": "Пограничник Неттлбрайн",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1537.38895088195,
+      "y": 2751.94768573307
+    },
+    {
+      "id": "o1707:4",
+      "uid": "200800343",
+      "title": "Тобел Патадаш [Пророк Брислбэйна] Предлагает квесты на поклонение Брислбэйну",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1544.7047913446677,
+      "y": 2772.5573122529645
+    },
+    {
+      "id": "o1707:5",
+      "uid": "34579",
+      "title": "Аше Бодерра Для 1-го квеста из линейки 'Эпическое оружие",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1544.7047913446677,
+      "y": 2772.5573122529645
+    },
+    {
+      "id": "o1707:6",
+      "uid": "33140",
+      "title": "Жерран Тзиззинк [Частный сыщик]",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1544.7047913446677,
+      "y": 2772.5573122529645
+    },
+    {
+      "id": "o1708:2",
+      "uid": "33685",
+      "title": "[*] 'Легенды и предания",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1012.9211746522411,
+      "y": 2209.183794466403
+    },
+    {
+      "id": "o1708:3",
+      "uid": "33144",
+      "title": "Карли Бессер",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1012.9211746522411,
+      "y": 2209.183794466403
+    },
+    {
+      "id": "o1709:1",
+      "uid": "16768",
+      "title": "сирены Зова туманов",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 996.1031506000165,
+      "y": 2739.7126890203813
+    },
+    {
+      "id": "o1709:2",
+      "uid": "20664",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 996.1031506000165,
+      "y": 2739.7126890203813
+    },
+    {
+      "id": "o1710:1",
+      "uid": "24113",
+      "title": "Markable Dirty JumJum Jar",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1003.7831895972898,
+      "y": 2192.549316239316
+    },
+    {
+      "id": "o1710:2",
+      "uid": "1199",
+      "title": "Сеер Бинбрюер",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 991.8341370974451,
+      "y": 2262.08452991453
+    },
+    {
+      "id": "o1710:3",
+      "uid": "20401",
+      "title": "Пограничник Фузграут",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 984.5935553724955,
+      "y": 2218.577639710716
+    },
+    {
+      "id": "o1711:1",
+      "uid": "24062",
+      "title": "Elusive Hatecrawlers",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 866.1493572129136,
+      "y": 2256.5882577251805
+    },
+    {
+      "id": "o1711:2",
+      "uid": "24126",
+      "title": "Krankee",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 915.8289555222506,
+      "y": 2292.745726495726
+    },
+    {
+      "id": "o1712:1",
+      "uid": "24656",
+      "title": "Келбри Моссборн",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1541.7207439948534,
+      "y": 2810.3008284023667
+    },
+    {
+      "id": "o1712:3",
+      "uid": "200800221",
+      "title": "Бидди Боббик Необходим для квеста",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1712:4",
+      "uid": "200800345",
+      "title": "Хопперт Барбинстил Предлагает квест на поклонение Брислбэйну",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1712:5",
+      "uid": "200800356",
+      "title": "Розелия Голденкраст [Пекарь] Необходима для квестов на поклонение Брислбэйну",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1712:6",
+      "uid": "200800357",
+      "title": "Лана Газзлси [Различные товары]",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1712:7",
+      "uid": "1204",
+      "title": "Desk",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1489.1323570734703,
+      "y": 2790.863819855358
+    },
+    {
+      "id": "o1712:8",
+      "uid": "31471",
+      "title": "Strange Cabbage",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1470.1310616796716,
+      "y": 2739.754806048652
+    },
+    {
+      "id": "o1712:9",
+      "uid": "200800344",
+      "title": "Смехотун Гарби Гингем [Пророк Брислбэйна] Необходим для квестов на поклонение Брислбэйну",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1713:1",
+      "uid": "24151",
+      "title": "Squire Rustbucket",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1572.629238814942,
+      "y": 1402.8339776462851
+    },
+    {
+      "id": "o1713:2",
+      "uid": "20065",
+      "title": "Тридин Мерриторн",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1594.811367798892,
+      "y": 1396.8744181459565
+    },
+    {
+      "id": "o1713:3",
+      "uid": "20153",
+      "title": "Boat Schematic + Map",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1572.629238814942,
+      "y": 1402.8339776462851
+    },
+    {
+      "id": "o1713:4",
+      "uid": "31238",
+      "title": "Squire Rustbucket (The Flag)",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": false,
+      "x": 1569.5111848351228,
+      "y": 1436.2327810650884
+    },
+    {
+      "id": "o1713:5",
+      "uid": "31864",
+      "title": "Приболотная мельница",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1576.3585780525502,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o1713:6",
+      "uid": "34585",
+      "title": "page 8 - bird watching pt. II",
+      "layer": "icons",
+      "category": "cluster",
+      "uncertain": true,
+      "x": 1576.3585780525502,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o1714:0",
+      "uid": "30662",
+      "title": "Нора (открытие)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1291.4744976816073,
+      "y": 1614.1600790513835
+    },
+    {
+      "id": "o1715:0",
+      "uid": "32175",
+      "title": "'Пастухи Бурь. Гремиус Хаззенграв', стр.7",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1475.0664605873262,
+      "y": 1000.1462450592885
+    },
+    {
+      "id": "o1716:0",
+      "uid": "34405",
+      "title": "кучки грязи",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1487.7279752704792,
+      "y": 968.49604743083
+    },
+    {
+      "id": "o1717:0",
+      "uid": "25781",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1601.6816074188562,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o1718:0",
+      "uid": "25780",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2019.5115919629056,
+      "y": 1690.1205533596838
+    },
+    {
+      "id": "o1719:0",
+      "uid": "1483",
+      "title": "Misty Ridge",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2019.5115919629056,
+      "y": 1728.100790513834
+    },
+    {
+      "id": "o1720:0",
+      "uid": "1492",
+      "title": "Lamia Cave",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1652.3276661514683,
+      "y": 373.47233201581025
+    },
+    {
+      "id": "o1721:0",
+      "uid": "27792",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2342.3802163833075,
+      "y": 2728.2470355731225
+    },
+    {
+      "id": "o1722:0",
+      "uid": "27288",
+      "title": "шпиль",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2399.357032457496,
+      "y": 2886.498023715415
+    },
+    {
+      "id": "o1723:0",
+      "uid": "27819",
+      "title": "телепорт в Небесное королевство",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2399.357032457496,
+      "y": 2892.8280632411065
+    },
+    {
+      "id": "o1724:0",
+      "uid": "27793",
+      "title": "точка обновления",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2443.6723338485317,
+      "y": 2671.276679841897
+    },
+    {
+      "id": "o1725:0",
+      "uid": "26785",
+      "title": "камень, после осмотра которого начинается квест Похоронить Мальтену",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2456.333848531685,
+      "y": 1443.2490118577075
+    },
+    {
+      "id": "o1726:0",
+      "uid": "27354",
+      "title": "Misty Grove",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 2506.979907264297,
+      "y": 816.5750988142292
+    },
+    {
+      "id": "o1727:0",
+      "uid": "25788",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1608.0123647604328,
+      "y": 1405.2687747035573
+    },
+    {
+      "id": "o1728:0",
+      "uid": "25861",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1614.3431221020094,
+      "y": 1405.2687747035573
+    },
+    {
+      "id": "o1729:0",
+      "uid": "16187",
+      "title": "The Guppy",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1759.950540958269,
+      "y": 3038.418972332016
+    },
+    {
+      "id": "o1730:0",
+      "uid": "25789",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1386.435857805255,
+      "y": 898.8656126482214
+    },
+    {
+      "id": "o1731:0",
+      "uid": "1511",
+      "title": "Foul Stench",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1380.1051004636786,
+      "y": 905.195652173913
+    },
+    {
+      "id": "o1732:0",
+      "uid": "1510",
+      "title": "Bog Mountain",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1342.1205564142194,
+      "y": 993.8162055335969
+    },
+    {
+      "id": "o1733:0",
+      "uid": "28839",
+      "title": "Midwater Bridge",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1272.482225656878,
+      "y": 1962.312252964427
+    },
+    {
+      "id": "o1734:0",
+      "uid": "28549",
+      "title": "Ограждение Плачущего Ока",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1253.4899536321484,
+      "y": 1823.0513833992095
+    },
+    {
+      "id": "o1735:0",
+      "uid": "27069",
+      "title": "Goblin Ward",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1240.8284389489954,
+      "y": 1791.401185770751
+    },
+    {
+      "id": "o1736:0",
+      "uid": "26703",
+      "title": "Goblin Pass",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1196.51313755796,
+      "y": 1120.4169960474308
+    },
+    {
+      "id": "o1737:0",
+      "uid": "1581",
+      "title": "The Granary Hill",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1171.1901081916537,
+      "y": 2215.513833992095
+    },
+    {
+      "id": "o1738:0",
+      "uid": "26043",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1171.1901081916537,
+      "y": 2183.8636363636365
+    },
+    {
+      "id": "o1739:0",
+      "uid": "25992",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1152.1978361669242,
+      "y": 2177.5335968379445
+    },
+    {
+      "id": "o1740:0",
+      "uid": "27562",
+      "title": "Bumblethorn Patch",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1012.9211746522411,
+      "y": 2481.375494071146
+    },
+    {
+      "id": "o1741:0",
+      "uid": "27557",
+      "title": "Bramblethorn Patch",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1012.9211746522411,
+      "y": 2481.375494071146
+    },
+    {
+      "id": "o1742:0",
+      "uid": "1478",
+      "title": "Goblin Pass",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 943.2828438948995,
+      "y": 1253.3478260869565
+    },
+    {
+      "id": "o1743:0",
+      "uid": "25777",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 911.629057187017,
+      "y": 2297.804347826087
+    },
+    {
+      "id": "o1744:0",
+      "uid": "28672",
+      "title": "Lookout Stump",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 911.629057187017,
+      "y": 1867.3616600790515
+    },
+    {
+      "id": "o1745:0",
+      "uid": "16037",
+      "title": "Fellowship Tree",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 879.9752704791345,
+      "y": 759.604743083004
+    },
+    {
+      "id": "o1746:0",
+      "uid": "19819",
+      "title": "деревня полуросликов и Ламия Искусительница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 766.0216383307574,
+      "y": 1664.800395256917
+    },
+    {
+      "id": "o1747:0",
+      "uid": "1476",
+      "title": "Shortwine Burrow",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 759.6908809891809,
+      "y": 2012.9525691699605
+    },
+    {
+      "id": "o1748:0",
+      "uid": "26541",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 759.6908809891809,
+      "y": 582.3636363636364
+    },
+    {
+      "id": "o1749:0",
+      "uid": "29020",
+      "title": "Seamist Plains Village (дает опыт)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 753.3601236476044,
+      "y": 1696.4505928853755
+    },
+    {
+      "id": "o1750:0",
+      "uid": "25778",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1506.7202472952088,
+      "y": 765.9347826086956
+    },
+    {
+      "id": "o1751:0",
+      "uid": "21712",
+      "title": "Shortwine Burrow",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 671.0602782071097,
+      "y": 2126.893280632411
+    },
+    {
+      "id": "o1752:0",
+      "uid": "29019",
+      "title": "Seamist Plains (дает опыт)",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 645.7372488408037,
+      "y": 1829.3814229249012
+    },
+    {
+      "id": "o1753:0",
+      "uid": "1479",
+      "title": "Seridd Sanctum",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 620.4142194744977,
+      "y": 1044.4565217391305
+    },
+    {
+      "id": "o1754:0",
+      "uid": "1475",
+      "title": "Berrybrook Field",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 601.4219474497681,
+      "y": 2114.2332015810275
+    },
+    {
+      "id": "o1755:0",
+      "uid": "1477",
+      "title": "Honeybugger Burrow",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 582.4296754250387,
+      "y": 1449.5790513833992
+    },
+    {
+      "id": "o1756:0",
+      "uid": "25775",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1487.7279752704792,
+      "y": 2791.5474308300395
+    },
+    {
+      "id": "o1757:0",
+      "uid": "25776",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 493.79907264296753,
+      "y": 2006.6225296442688
+    },
+    {
+      "id": "o1758:0",
+      "uid": "28502",
+      "title": "The Orb of Darkness.",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 468.4760432766615,
+      "y": 1455.909090909091
+    },
+    {
+      "id": "o1759:0",
+      "uid": "25895",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 341.8608964451314,
+      "y": 2152.213438735178
+    },
+    {
+      "id": "o1760:0",
+      "uid": "25779",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "location",
+      "uncertain": false,
+      "x": 1430.7511591962905,
+      "y": 810.2450592885375
+    },
+    {
+      "id": "o1761:0",
+      "uid": "30526",
+      "title": "взбешенная ламия (#2)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 525.4528593508501,
+      "y": 1006.4762845849802
+    },
+    {
+      "id": "o1762:0",
+      "uid": "30527",
+      "title": "взбешенная ламия (#1)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 436.822256568779,
+      "y": 1196.3774703557312
+    },
+    {
+      "id": "o1763:0",
+      "uid": "30529",
+      "title": "взбешенная ламия (#3)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 500.1298299845441,
+      "y": 791.2549407114625
+    },
+    {
+      "id": "o1764:0",
+      "uid": "30530",
+      "title": "взбешенная ламия (#4)",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 677.3910355486862,
+      "y": 538.0533596837945
+    },
+    {
+      "id": "o1765:0",
+      "uid": "32083",
+      "title": "Defiled villagers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 493.79907264296753,
+      "y": 1734.4308300395257
+    },
+    {
+      "id": "o1766:0",
+      "uid": "32176",
+      "title": "Fog Grimmin whelps",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 816.6676970633694,
+      "y": 2323.124505928854
+    },
+    {
+      "id": "o1767:0",
+      "uid": "32177",
+      "title": "Fog Grimmins and Fog Grimmin watchers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 449.483771251932,
+      "y": 2247.1640316205535
+    },
+    {
+      "id": "o1768:0",
+      "uid": "35494",
+      "title": "разведчики Плачущего Ока",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1304.1360123647605,
+      "y": 1519.209486166008
+    },
+    {
+      "id": "o1769:0",
+      "uid": "35495",
+      "title": "разведчики Плачущего Ока",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1570.0278207109736,
+      "y": 1696.4505928853755
+    },
+    {
+      "id": "o1770:0",
+      "uid": "35659",
+      "title": "Mistcaller Sirens",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1025.5826893353942,
+      "y": 2620.6363636363635
+    },
+    {
+      "id": "o1771:0",
+      "uid": "200800565",
+      "title": "гигантские каймановые черепахи",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 759.6908809891809,
+      "y": 500.07312252964425
+    },
+    {
+      "id": "o1772:0",
+      "uid": "1159",
+      "title": "Briarpaw Bears",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1835.919629057187,
+      "y": 2247.1640316205535
+    },
+    {
+      "id": "o1773:0",
+      "uid": "16767",
+      "title": "Vanished Explorers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1848.58114374034,
+      "y": 2968.788537549407
+    },
+    {
+      "id": "o1774:0",
+      "uid": "21196",
+      "title": "Grove badgers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1620.6738794435857,
+      "y": 2278.814229249012
+    },
+    {
+      "id": "o1776:0",
+      "uid": "29081",
+      "title": "пискуны пустоты",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1981.5270479134467,
+      "y": 1842.0415019762845
+    },
+    {
+      "id": "o1777:0",
+      "uid": "28482",
+      "title": "A Mischievous maiden",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2013.1808346213293,
+      "y": 2310.4644268774705
+    },
+    {
+      "id": "o1778:0",
+      "uid": "29210",
+      "title": "грязеплав",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1639.6661514683153,
+      "y": 1607.8300395256917
+    },
+    {
+      "id": "o1779:0",
+      "uid": "26369",
+      "title": "Giant Spearfish",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2063.826893353941,
+      "y": 88.6205533596838
+    },
+    {
+      "id": "o1780:0",
+      "uid": "29159",
+      "title": "Spearfish",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2114.4729520865535,
+      "y": 3044.7490118577075
+    },
+    {
+      "id": "o1781:0",
+      "uid": "29211",
+      "title": "грязеплав",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2177.7805255023186,
+      "y": 1500.2193675889328
+    },
+    {
+      "id": "o1782:0",
+      "uid": "16604",
+      "title": "Mistcaller Mischiefmakers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 2203.1035548686245,
+      "y": 3076.399209486166
+    },
+    {
+      "id": "o1783:0",
+      "uid": "22103",
+      "title": "void shrieker",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1608.0123647604328,
+      "y": 1854.701581027668
+    },
+    {
+      "id": "o1784:0",
+      "uid": "27607",
+      "title": "Mischievous Maidens",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1753.6197836166925,
+      "y": 2500.3656126482215
+    },
+    {
+      "id": "o1785:0",
+      "uid": "1202",
+      "title": "множество ос",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1221.8361669242659,
+      "y": 2513.0256916996045
+    },
+    {
+      "id": "o1786:0",
+      "uid": "21590",
+      "title": "Ламия Искусительница",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1215.5054095826893,
+      "y": 620.3438735177865
+    },
+    {
+      "id": "o1787:0",
+      "uid": "24173",
+      "title": "большая вэйлтейловая форель",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1190.1823802163833,
+      "y": 1949.6521739130435
+    },
+    {
+      "id": "o1788:0",
+      "uid": "19942",
+      "title": "Ламия Искусительница",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1120.5440494590418,
+      "y": 519.0632411067194
+    },
+    {
+      "id": "o1789:0",
+      "uid": "28057",
+      "title": "сирены Зова туманов",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 962.275115919629,
+      "y": 3158.689723320158
+    },
+    {
+      "id": "o1790:0",
+      "uid": "17527",
+      "title": "Lamia Carvers and Charmers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 962.275115919629,
+      "y": 1481.2292490118577
+    },
+    {
+      "id": "o1791:0",
+      "uid": "24064",
+      "title": "Suffering Lashers и Bloodthirsty Lashers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 829.3292117465224,
+      "y": 1886.3517786561265
+    },
+    {
+      "id": "o1792:0",
+      "uid": "28664",
+      "title": "Fear Feeders",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 791.3446676970634,
+      "y": 955.8359683794466
+    },
+    {
+      "id": "o1793:0",
+      "uid": "24270",
+      "title": "Feral Lashers",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 740.6986089644513,
+      "y": 2164.8735177865615
+    },
+    {
+      "id": "o1794:0",
+      "uid": "24001",
+      "title": "Withering Villagers и Threatening Commoners",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 715.3755795981452,
+      "y": 1474.899209486166
+    },
+    {
+      "id": "o1795:0",
+      "uid": "25130",
+      "title": "spearfish",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 645.7372488408037,
+      "y": 2424.405138339921
+    },
+    {
+      "id": "o1796:0",
+      "uid": "28500",
+      "title": "Seed of Obscurity",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 614.0834621329212,
+      "y": 1709.110671936759
+    },
+    {
+      "id": "o1797:0",
+      "uid": "23762",
+      "title": "a giant sand snapper",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 493.79907264296753,
+      "y": 848.2252964426877
+    },
+    {
+      "id": "o1798:0",
+      "uid": "28501",
+      "title": "a seed of darkness",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 468.4760432766615,
+      "y": 1455.909090909091
+    },
+    {
+      "id": "o1799:0",
+      "uid": "26509",
+      "title": "Heroic Tainted Gliders",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 436.822256568779,
+      "y": 664.6541501976285
+    },
+    {
+      "id": "o1800:0",
+      "uid": "25680",
+      "title": "a gnarled creeper",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 386.1761978361669,
+      "y": 1468.5691699604743
+    },
+    {
+      "id": "o1801:0",
+      "uid": "26508",
+      "title": "Heroic Tainted Gliders",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 348.1916537867079,
+      "y": 1114.0869565217392
+    },
+    {
+      "id": "o1802:0",
+      "uid": "16733",
+      "title": "Solo Lamias",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1475.0664605873262,
+      "y": 405.12252964426875
+    },
+    {
+      "id": "o1803:0",
+      "uid": "26507",
+      "title": "Tainted Gliders, негероические",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 202.58423493044822,
+      "y": 1512.8794466403162
+    },
+    {
+      "id": "o1804:0",
+      "uid": "16049",
+      "title": "mudclaw crabs2 ( BIG )",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 145.60741885625967,
+      "y": 1392.608695652174
+    },
+    {
+      "id": "o1805:0",
+      "uid": "26063",
+      "title": "giant spearfish",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 88.6306027820711,
+      "y": 2044.602766798419
+    },
+    {
+      "id": "o1807:0",
+      "uid": "26810",
+      "title": "Void Observer",
+      "layer": "icons",
+      "category": "monster",
+      "uncertain": false,
+      "x": 1430.7511591962905,
+      "y": 829.2351778656126
+    },
+    {
+      "id": "o1808:0",
+      "uid": "30921",
+      "title": "Душа тьмы",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 633.0757341576507,
+      "y": 1031.796442687747
+    },
+    {
+      "id": "o1809:0",
+      "uid": "31658",
+      "title": "Капитан Шерсейл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1854.9119010819165,
+      "y": 2962.4584980237155
+    },
+    {
+      "id": "o1810:0",
+      "uid": "31823",
+      "title": "Шайдра Нечестивая",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 892.6367851622874,
+      "y": 765.9347826086956
+    },
+    {
+      "id": "o1811:0",
+      "uid": "32612",
+      "title": "Страж Смрада",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1702.9737248840804,
+      "y": 784.9249011857708
+    },
+    {
+      "id": "o1812:0",
+      "uid": "34749",
+      "title": "Муугу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1658.658423493045,
+      "y": 1436.9189723320158
+    },
+    {
+      "id": "o1813:0",
+      "uid": "34948",
+      "title": "Giant Octopus",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1759.950540958269,
+      "y": 3038.418972332016
+    },
+    {
+      "id": "o1814:0",
+      "uid": "35177",
+      "title": "Старый Панцирь",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 810.3369397217929,
+      "y": 449.4328063241107
+    },
+    {
+      "id": "o1815:0",
+      "uid": "200800032",
+      "title": "Н'Кзак Неестественный",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2032.1731066460588,
+      "y": 341.82213438735175
+    },
+    {
+      "id": "o1816:0",
+      "uid": "200800346",
+      "title": "Пограничник Бамблфут",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 886.3060278207109,
+      "y": 1335.6383399209485
+    },
+    {
+      "id": "o1817:0",
+      "uid": "1481",
+      "title": "Жевун",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2127.1344667697063,
+      "y": 1614.1600790513835
+    },
+    {
+      "id": "o1818:0",
+      "uid": "24158",
+      "title": "лесной копатель",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2329.7187017001547,
+      "y": 2975.118577075099
+    },
+    {
+      "id": "o1819:0",
+      "uid": "29213",
+      "title": "Баз'Тарог Вредитель",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 2601.941267387944,
+      "y": 822.905138339921
+    },
+    {
+      "id": "o1820:0",
+      "uid": "24055",
+      "title": "Разящий огнем",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1234.4976816074188,
+      "y": 2386.424901185771
+    },
+    {
+      "id": "o1821:0",
+      "uid": "16370",
+      "title": "Шайдра Нечестивая",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1031.9134466769706,
+      "y": 689.9743083003953
+    },
+    {
+      "id": "o1822:0",
+      "uid": "24266",
+      "title": "Вугу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 981.2673879443586,
+      "y": 1196.3774703557312
+    },
+    {
+      "id": "o1823:0",
+      "uid": "29171",
+      "title": "Нерри Кравто",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1519.3817619783617,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1824:0",
+      "uid": "16589",
+      "title": "Крагшелл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 822.998454404946,
+      "y": 493.74308300395256
+    },
+    {
+      "id": "o1825:0",
+      "uid": "24159",
+      "title": "Шипокоготь",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1589.0200927357032,
+      "y": 2114.2332015810275
+    },
+    {
+      "id": "o1826:0",
+      "uid": "30398",
+      "title": "Element of Water",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 690.0525502318393,
+      "y": 430.44268774703556
+    },
+    {
+      "id": "o1827:0",
+      "uid": "26477",
+      "title": "Крагшелл",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 677.3910355486862,
+      "y": 2386.424901185771
+    },
+    {
+      "id": "o1828:0",
+      "uid": "25771",
+      "title": "Зуугу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1494.0587326120556,
+      "y": 1050.7865612648222
+    },
+    {
+      "id": "o1829:0",
+      "uid": "28980",
+      "title": "душа тьмы",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 620.4142194744977,
+      "y": 1044.4565217391305
+    },
+    {
+      "id": "o1830:0",
+      "uid": "28112",
+      "title": "Пограничник Бамблфут.",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 607.7527047913446,
+      "y": 1278.6679841897233
+    },
+    {
+      "id": "o1831:0",
+      "uid": "28339",
+      "title": "Freeport Bounty",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 588.7604327666152,
+      "y": 2050.9328063241105
+    },
+    {
+      "id": "o1832:0",
+      "uid": "28111",
+      "title": "Вождь Мермок",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 430.4914992272025,
+      "y": 2329.4545454545455
+    },
+    {
+      "id": "o1833:0",
+      "uid": "19667",
+      "title": "Скорпупин",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 405.16846986089644,
+      "y": 1968.6422924901185
+    },
+    {
+      "id": "o1834:0",
+      "uid": "26009",
+      "title": "Пограничник Бамблфут",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 386.1761978361669,
+      "y": 1468.5691699604743
+    },
+    {
+      "id": "o1835:0",
+      "uid": "19953",
+      "title": "Крагшелл ур.39^^^ Эпический x2, ищите его под водой",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 265.8918083462133,
+      "y": 1550.8596837944665
+    },
+    {
+      "id": "o1836:0",
+      "uid": "20064",
+      "title": "Вождь Мермок",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 126.61514683153014,
+      "y": 1873.691699604743
+    },
+    {
+      "id": "o1837:0",
+      "uid": "16360",
+      "title": "Ильневый ползун",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1582.6893353941268,
+      "y": 905.195652173913
+    },
+    {
+      "id": "o1838:0",
+      "uid": "28113",
+      "title": "Зуугу",
+      "layer": "icons",
+      "category": "named",
+      "uncertain": false,
+      "x": 1430.7511591962905,
+      "y": 835.5652173913044
+    },
+    {
+      "id": "o1839:0",
+      "uid": "30951",
+      "title": "Sir Fetz",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1006.5904173106646,
+      "y": 2481.375494071146
+    },
+    {
+      "id": "o1840:0",
+      "uid": "33141",
+      "title": "Земп Вардо",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2025.8423493044822,
+      "y": 2000.292490118577
+    },
+    {
+      "id": "o1841:0",
+      "uid": "33143",
+      "title": "Мо Зорвис",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1500.3894899536322,
+      "y": 1880.0217391304348
+    },
+    {
+      "id": "o1842:0",
+      "uid": "34910",
+      "title": "Charvis Drunkhoof [Brewer] Для квеста",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1405.4281298299845,
+      "y": 1266.00790513834
+    },
+    {
+      "id": "o1843:1",
+      "uid": "20371",
+      "title": "Шэлвин Спарровай",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1951.3158483371667,
+      "y": 951.1709664694278
+    },
+    {
+      "id": "o1844:0",
+      "uid": "20358",
+      "title": "Барашек",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1981.5270479134467,
+      "y": 1968.6422924901185
+    },
+    {
+      "id": "o1845:0",
+      "uid": "23508",
+      "title": "Пограничник Газзлси",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1994.1885625965997,
+      "y": 1873.691699604743
+    },
+    {
+      "id": "o1846:0",
+      "uid": "1158",
+      "title": "Сарма Синжбеллоус",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2000.5193199381763,
+      "y": 2177.5335968379445
+    },
+    {
+      "id": "o1847:0",
+      "uid": "16962",
+      "title": "Пограничник Кеги",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2025.8423493044822,
+      "y": 1987.6324110671937
+    },
+    {
+      "id": "o1848:0",
+      "uid": "29253",
+      "title": "A Gate Caller Scion",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 2386.695517774343,
+      "y": 2886.498023715415
+    },
+    {
+      "id": "o1849:0",
+      "uid": "1205",
+      "title": "Пытливый Авгур",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1608.0123647604328,
+      "y": 2867.50790513834
+    },
+    {
+      "id": "o1850:0",
+      "uid": "1206",
+      "title": "Губбо Чейли",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1683.9814528593508,
+      "y": 2829.5276679841895
+    },
+    {
+      "id": "o1851:0",
+      "uid": "21016",
+      "title": "Хобс Быстрые Ноги",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1690.3122102009274,
+      "y": 2392.7549407114625
+    },
+    {
+      "id": "o1852:0",
+      "uid": "27419",
+      "title": "Грикс",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1797.935085007728,
+      "y": 1576.1798418972332
+    },
+    {
+      "id": "o1853:0",
+      "uid": "22306",
+      "title": "Д'низ",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1348.451313755796,
+      "y": 2791.5474308300395
+    },
+    {
+      "id": "o1854:0",
+      "uid": "26977",
+      "title": "Пограничник Хоппл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1247.1591962905718,
+      "y": 1728.100790513834
+    },
+    {
+      "id": "o1855:0",
+      "uid": "26976",
+      "title": "Пограничник Стаутгат",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1247.1591962905718,
+      "y": 1709.110671936759
+    },
+    {
+      "id": "o1856:0",
+      "uid": "16777",
+      "title": "Пограничник Сурлип",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1557.3663060278207,
+      "y": 1778.7411067193675
+    },
+    {
+      "id": "o1857:0",
+      "uid": "1208",
+      "title": "Беллендис Буревестник",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1177.5208655332303,
+      "y": 2183.8636363636365
+    },
+    {
+      "id": "o1858:0",
+      "uid": "28161",
+      "title": "Бану Корест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": true,
+      "x": 1164.8593508500774,
+      "y": 2215.513833992095
+    },
+    {
+      "id": "o1858:1",
+      "uid": "32149",
+      "title": "Бану Корест",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": true,
+      "x": 1164.8593508500774,
+      "y": 2215.513833992095
+    },
+    {
+      "id": "o1859:0",
+      "uid": "1198",
+      "title": "Лилав Йекл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1139.5363214837712,
+      "y": 2620.6363636363635
+    },
+    {
+      "id": "o1860:0",
+      "uid": "21711",
+      "title": "Пограничник Бамблфут",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1139.5363214837712,
+      "y": 1487.5592885375495
+    },
+    {
+      "id": "o1861:0",
+      "uid": "27005",
+      "title": "Пограничник Бламбл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1133.2055641421948,
+      "y": 1715.4407114624505
+    },
+    {
+      "id": "o1862:0",
+      "uid": "1183",
+      "title": "Келбри Моссборн",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1544.7047913446677,
+      "y": 2829.5276679841895
+    },
+    {
+      "id": "o1863:0",
+      "uid": "16966",
+      "title": "Пограничник Юмбелли",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1063.5672333848531,
+      "y": 1962.312252964427
+    },
+    {
+      "id": "o1864:0",
+      "uid": "1186",
+      "title": "Сэр Таттерс",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1012.9211746522411,
+      "y": 2481.375494071146
+    },
+    {
+      "id": "o1865:0",
+      "uid": "1200",
+      "title": "Капеллан Грейвгаззл",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1000.2596599690881,
+      "y": 2209.183794466403
+    },
+    {
+      "id": "o1866:0",
+      "uid": "24114",
+      "title": "Сеер Бинбрюер",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1000.2596599690881,
+      "y": 2278.814229249012
+    },
+    {
+      "id": "o1867:0",
+      "uid": "29086",
+      "title": "Camfred",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 968.6058732612056,
+      "y": 2107.903162055336
+    },
+    {
+      "id": "o1868:0",
+      "uid": "16965",
+      "title": "Капитан Галлишэнк",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 936.952086553323,
+      "y": 1861.0316205533597
+    },
+    {
+      "id": "o1869:0",
+      "uid": "1184",
+      "title": "Оджин Дродо",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1500.3894899536322,
+      "y": 2785.217391304348
+    },
+    {
+      "id": "o1870:0",
+      "uid": "16778",
+      "title": "Пограничник Хакфор",
+      "layer": "icons",
+      "category": "npc",
+      "uncertain": false,
+      "x": 1500.3894899536322,
+      "y": 1861.0316205533597
+    },
+    {
+      "id": "o1871:0",
+      "uid": "32147",
+      "title": "Статуэтка сэра Дидиуса",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 766.0216383307574,
+      "y": 765.9347826086956
+    },
+    {
+      "id": "o1872:0",
+      "uid": "34880",
+      "title": "бочонок лагера",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1582.6893353941268,
+      "y": 1639.4802371541502
+    },
+    {
+      "id": "o1873:0",
+      "uid": "200800534",
+      "title": "бочонок лагера",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1627.0046367851623,
+      "y": 1006.4762845849802
+    },
+    {
+      "id": "o1874:0",
+      "uid": "200800535",
+      "title": "бочонок лагера",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1519.3817619783617,
+      "y": 759.604743083004
+    },
+    {
+      "id": "o1875:0",
+      "uid": "28936",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1892.8964451313757,
+      "y": 531.7233201581028
+    },
+    {
+      "id": "o1876:0",
+      "uid": "28858",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1962.5347758887171,
+      "y": 2639.6264822134385
+    },
+    {
+      "id": "o1877:0",
+      "uid": "1214",
+      "title": "локация для квеста Путеводитель Бутстраттера по Южным Туманам",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1994.1885625965997,
+      "y": 2614.306324110672
+    },
+    {
+      "id": "o1878:0",
+      "uid": "1482",
+      "title": "ведро с рыбой",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2196.7727975270477,
+      "y": 1550.8596837944665
+    },
+    {
+      "id": "o1879:0",
+      "uid": "1211",
+      "title": "локация для квеста Путеводитель Бутстраттера по Краю Фей",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2412.018547140649,
+      "y": 1341.9683794466403
+    },
+    {
+      "id": "o1880:0",
+      "uid": "20025",
+      "title": "останки Яртеллин",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 2424.680061823802,
+      "y": 1411.598814229249
+    },
+    {
+      "id": "o1881:0",
+      "uid": "29285",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1721.96599690881,
+      "y": 1614.1600790513835
+    },
+    {
+      "id": "o1882:0",
+      "uid": "16350",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1778.9428129829985,
+      "y": 873.5454545454545
+    },
+    {
+      "id": "o1883:0",
+      "uid": "28940",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1785.2735703245748,
+      "y": 892.5355731225296
+    },
+    {
+      "id": "o1884:0",
+      "uid": "28990",
+      "title": "Lovolonus",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1804.2658423493044,
+      "y": 354.4822134387352
+    },
+    {
+      "id": "o1885:0",
+      "uid": "29286",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1576.3585780525502,
+      "y": 1398.9387351778655
+    },
+    {
+      "id": "o1886:0",
+      "uid": "1485",
+      "title": "Бочонок с замками",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1323.1282843894899,
+      "y": 1677.4604743083005
+    },
+    {
+      "id": "o1887:0",
+      "uid": "29009",
+      "title": "Осмотрите мешки с зерном около входа на мельницу для начала квеста Охота за сумой Вересковой лапы.",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1164.8593508500774,
+      "y": 2190.193675889328
+    },
+    {
+      "id": "o1888:0",
+      "uid": "1212",
+      "title": "локация для квеста Путеводитель Бутстраттера по Дальнему Краю",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1025.5826893353942,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o1889:0",
+      "uid": "1201",
+      "title": "книжный шкаф",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1012.9211746522411,
+      "y": 2209.183794466403
+    },
+    {
+      "id": "o1890:0",
+      "uid": "25896",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 993.9289026275115,
+      "y": 2728.2470355731225
+    },
+    {
+      "id": "o1891:0",
+      "uid": "17677",
+      "title": "груда дерева",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 974.9366306027821,
+      "y": 2114.2332015810275
+    },
+    {
+      "id": "o1892:0",
+      "uid": "19029",
+      "title": "бочки с юм-юмом",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 936.952086553323,
+      "y": 1936.99209486166
+    },
+    {
+      "id": "o1893:0",
+      "uid": "28942",
+      "title": "книжная страница",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1525.712519319938,
+      "y": 2215.513833992095
+    },
+    {
+      "id": "o1894:0",
+      "uid": "16352",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1519.3817619783617,
+      "y": 1272.3379446640315
+    },
+    {
+      "id": "o1895:0",
+      "uid": "19030",
+      "title": "начало квеста Проблема рудокопов",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 778.6831530139103,
+      "y": 740.6146245059289
+    },
+    {
+      "id": "o1896:0",
+      "uid": "25699",
+      "title": "Туманная Шахта",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 766.0216383307574,
+      "y": 563.3735177865613
+    },
+    {
+      "id": "o1897:0",
+      "uid": "1203",
+      "title": "карта на стене",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1506.7202472952088,
+      "y": 2829.5276679841895
+    },
+    {
+      "id": "o1898:0",
+      "uid": "1213",
+      "title": "локация для квеста Путеводитель Бутстраттера по Землям Гоблинов",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 728.0370942812983,
+      "y": 727.9545454545455
+    },
+    {
+      "id": "o1899:0",
+      "uid": "1319",
+      "title": "Сундук, обросший ракушками",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 658.3987635239567,
+      "y": 2297.804347826087
+    },
+    {
+      "id": "o1900:0",
+      "uid": "16351",
+      "title": "бочка с лагером",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1487.7279752704792,
+      "y": 1006.4762845849802
+    },
+    {
+      "id": "o1901:0",
+      "uid": "16115",
+      "title": "Большой лагер Лендела",
+      "layer": "icons",
+      "category": "quest",
+      "uncertain": false,
+      "x": 1582.6893353941268,
+      "y": 740.6146245059289
+    },
+    {
+      "id": "o1904:0",
+      "uid": "28554",
+      "title": "Пещера Спутанных Стеблей",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2481.656877897991,
+      "y": 1050.7865612648222
+    },
+    {
+      "id": "o1905:0",
+      "uid": "23647",
+      "title": "Пещеры Чудес",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1095.2210200927357,
+      "y": 670.9841897233201
+    },
+    {
+      "id": "o1906:0",
+      "uid": "26413",
+      "title": "Gibble Giggler Hideout Entrance",
+      "layer": "icons",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1525.712519319938,
+      "y": 2981.4486166007905
+    },
+    {
+      "id": "o9272:base",
+      "uid": "",
+      "title": "Лагерь Гоббера",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 3165.3786707882537,
+      "y": 740.6146245059289
+    },
+    {
+      "id": "o9273:base",
+      "uid": "",
+      "title": "Пруд Жевуна",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2234.757341576507,
+      "y": 1582.509881422925
+    },
+    {
+      "id": "o9274:base",
+      "uid": "",
+      "title": "Остров Фей",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2975.4559505409584,
+      "y": 2854.8478260869565
+    },
+    {
+      "id": "o9275:base",
+      "uid": "",
+      "title": "Терновые Холмы",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2310.726429675425,
+      "y": 645.6640316205534
+    },
+    {
+      "id": "o9276:base",
+      "uid": "",
+      "title": "Пещера Ламий",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2399.357032457496,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o9277:base",
+      "uid": "",
+      "title": "Туманная Роща",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2867.833075734158,
+      "y": 1215.3675889328063
+    },
+    {
+      "id": "o9278:base",
+      "uid": "",
+      "title": "Ультеранские Шпили - (перемещают к порталу в Костяной Трясине - портирует в Зачарованные Земли или Фиррот)",
+      "layer": "under",
+      "category": "spire",
+      "uncertain": false,
+      "x": 2538.633693972179,
+      "y": 2842.187747035573
+    },
+    {
+      "id": "o9279:base",
+      "uid": "",
+      "title": "Речной Дозор",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 2127.1344667697063,
+      "y": 1974.9723320158103
+    },
+    {
+      "id": "o9280:base",
+      "uid": "",
+      "title": "Ферма Тэгглфутов",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 3260.340030911901,
+      "y": 1354.6284584980237
+    },
+    {
+      "id": "o9281:base",
+      "uid": "",
+      "title": "в Речной Дол",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2405.6877897990726,
+      "y": 2152.213438735178
+    },
+    {
+      "id": "o9282:base",
+      "uid": "",
+      "title": "Башня Племени Ночи",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 3291.993817619784,
+      "y": 651.994071146245
+    },
+    {
+      "id": "o9283:base",
+      "uid": "",
+      "title": "Водопад",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2563.9567233384855,
+      "y": 2595.316205533597
+    },
+    {
+      "id": "o9284:base",
+      "uid": "",
+      "title": "Ягодное Поле",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 411.499227202473,
+      "y": 2025.6126482213438
+    },
+    {
+      "id": "o9285:base",
+      "uid": "",
+      "title": "Приболотная Мельница",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1620.6738794435857,
+      "y": 1443.2490118577075
+    },
+    {
+      "id": "o9286:base",
+      "uid": "",
+      "title": "Пруд Жевуна",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2165.1190108191654,
+      "y": 1582.509881422925
+    },
+    {
+      "id": "o9287:base",
+      "uid": "",
+      "title": "Блистающая Шахта",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1715.6352395672334,
+      "y": 417.7826086956522
+    },
+    {
+      "id": "o9288:base",
+      "uid": "",
+      "title": "Проход Гоблинов",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 1228.1669242658425,
+      "y": 1101.4268774703557
+    },
+    {
+      "id": "o9289:base",
+      "uid": "",
+      "title": "Амбарный Холм",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1202.8438948995363,
+      "y": 2209.183794466403
+    },
+    {
+      "id": "o9290:base",
+      "uid": "",
+      "title": "Терновые Холмы",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2234.757341576507,
+      "y": 639.3339920948616
+    },
+    {
+      "id": "o9291:base",
+      "uid": "",
+      "title": "Равнины Моря Туманов",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 645.7372488408037,
+      "y": 1639.4802371541502
+    },
+    {
+      "id": "o9292:base",
+      "uid": "",
+      "title": "Пещера Ламий",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2329.7187017001547,
+      "y": 1417.9288537549407
+    },
+    {
+      "id": "o9293:base",
+      "uid": "",
+      "title": "Дозорный Пень (Сторожевой пост полуросликов)",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 962.275115919629,
+      "y": 1892.6818181818182
+    },
+    {
+      "id": "o9294:base",
+      "uid": "",
+      "title": "Туманная Шахта",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 772.3523956723338,
+      "y": 601.3537549407115
+    },
+    {
+      "id": "o9295:base",
+      "uid": "",
+      "title": "Пограничный аванпост",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 1557.3663060278207,
+      "y": 1886.3517786561265
+    },
+    {
+      "id": "o9296:base",
+      "uid": "",
+      "title": "Ультеранские Шпили - (перемещают к порталу в Костяной Трясине - портирует в Зачарованные Земли или Фиррот)",
+      "layer": "under",
+      "category": "spire",
+      "uncertain": false,
+      "x": 2468.9953632148377,
+      "y": 2854.8478260869565
+    },
+    {
+      "id": "o9297:base",
+      "uid": "",
+      "title": "Речной Дозор",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 2051.1653786707884,
+      "y": 1981.302371541502
+    },
+    {
+      "id": "o9298:base",
+      "uid": "",
+      "title": "Ограждение Плачущего Ока",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 1297.805255023184,
+      "y": 1823.0513833992095
+    },
+    {
+      "id": "o9299:base",
+      "uid": "",
+      "title": "Нора Виноделов",
+      "layer": "under",
+      "category": "needs_clarification",
+      "uncertain": false,
+      "x": 892.6367851622874,
+      "y": 2183.8636363636365
+    },
+    {
+      "id": "o9300:base",
+      "uid": "",
+      "title": "Пристань Зачарованных Земель -   Лес Нектулос",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1639.6661514683153,
+      "y": 2943.4683794466405
+    },
+    {
+      "id": "o9301:base",
+      "uid": "",
+      "title": "в Речной Дол",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 2329.7187017001547,
+      "y": 2158.5434782608695
+    },
+    {
+      "id": "o9302:base",
+      "uid": "",
+      "title": "в Цитадель Плачущего Ока",
+      "layer": "under",
+      "category": "transition",
+      "uncertain": false,
+      "x": 1392.7666151468316,
+      "y": 740.6146245059289
+    },
+    {
+      "id": "o9303:base",
+      "uid": "",
+      "title": "Водопад",
+      "layer": "under",
+      "category": "location",
+      "uncertain": false,
+      "x": 2487.987635239567,
+      "y": 2607.97628458498
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "record": {
+    "node": "commonlands",
+    "title": "Свободные земли",
+    "master": "Atlas_AC_dense/commonlands_dense_candidate.png",
+    "source_sha256": "7b6a767e7e13a496002d25441cd97b21fd054513a09db5b69490433f7588ecff",
+    "width": 4096,
+    "height": 2779,
+    "source_rows": 461,
+    "matched": 443,
+    "missing_current": 18,
+    "outside": 3,
+    "hidden": 3,
+    "review_points": 437,
+    "current_without_projection": 0,
+    "current_total": 443,
+    "matrix_max_error_hd_px": 9.184434834456014e-13,
+    "tiles": 65,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      3260.0,
+      2210.0
+    ],
+    "status": "experimental",
+    "note": "Художественная геометрия: P95 3,47; проверить ориентиры и 18 отсутствующих ID."
+  },
+  "source_to_hd": {
+    "commonlands_0": [
+      [
+        5.504136882985311,
+        0,
+        0.0
+      ],
+      [
+        0,
+        5.4931995775127715,
+        0.0
+      ]
+    ],
+    "commonlands_1": [
+      [
+        5.475319412393764,
+        0,
+        1708.7607361963192
+      ],
+      [
+        0,
+        5.4931995775127715,
+        0.0
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "commonlands",
+      "style_id": "commonlands_0",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "width": 1910.0,
+      "height": 2210.0,
+      "available_rect": "-1620.0,-1090.0,41.0,1120.0",
+      "priority": "-1",
+      "png_path": "graphics/04aba972950808ab30d7a9c1454c5131fcfa376eea14d59fc965ae6f98f95be3.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.22827225130890053,
+      "sy": 0.22895927601809954,
+      "tx": 369.80104712041884,
+      "ty": 249.5656108597285,
+      "zone_l": -1620.0,
+      "zone_t": -1090.0,
+      "zone_r": 290.0,
+      "zone_b": 1120.0
+    },
+    {
+      "node_id": "commonlands",
+      "style_id": "commonlands_1",
+      "origin_x": 1360.0,
+      "origin_y": 0.0,
+      "width": 1900.0,
+      "height": 2210.0,
+      "available_rect": "41.0,-1090.0,1640.0,1120.0",
+      "priority": null,
+      "png_path": "graphics/cdb7ac89296a4188ac72a3bb8306cf1d3897412bf7556180f0ad6d4d166087a7.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.2294736842105263,
+      "sy": 0.22895927601809954,
+      "tx": 59.66315789473684,
+      "ty": 249.5656108597285,
+      "zone_l": -260.0,
+      "zone_t": -1090.0,
+      "zone_r": 1640.0,
+      "zone_b": 1120.0
+    }
+  ]
+}

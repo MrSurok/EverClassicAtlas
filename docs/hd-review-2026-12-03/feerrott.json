@@ -1,0 +1,102 @@
+{
+  "record": {
+    "node": "feerrott",
+    "title": "Фиррот",
+    "master": "feerrott_remaster/feerrott_HD_4096.png",
+    "source_sha256": "c1a353d7b89b9a7590aa77ca2e75a2ffb305cfd9593b04782733d2abeba24dd7",
+    "width": 4096,
+    "height": 2797,
+    "source_rows": 275,
+    "matched": 273,
+    "missing_current": 2,
+    "outside": 0,
+    "hidden": 0,
+    "review_points": 273,
+    "current_without_projection": 0,
+    "current_total": 273,
+    "matrix_max_error_hd_px": 9.094947017729282e-13,
+    "tiles": 65,
+    "canonical_bounds": [
+      0.0,
+      0.0,
+      2450.0,
+      1624.0
+    ],
+    "status": "experimental",
+    "note": "Исходная калибровка сохранена; P95 расхождения мировых проекций 12,15."
+  },
+  "source_to_hd": {
+    "feerrott_0": [
+      [
+        5.505376344086022,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        5.505905511811024,
+        -0.0
+      ]
+    ],
+    "feerrott_1": [
+      [
+        5.493482881105451,
+        -0.020179808841331356,
+        1698.7275836057072
+      ],
+      [
+        0.040002579812102444,
+        5.486658479096227,
+        0.6891665491249475
+      ]
+    ]
+  },
+  "original_part_geometry": [
+    {
+      "node_id": "feerrott",
+      "style_id": "feerrott_0",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "width": 1403.0,
+      "height": 1623.0,
+      "available_rect": "-299.0,-309.0,912.0,1314.0",
+      "priority": null,
+      "png_path": "graphics/94064d27dccd6b0cad84c63abbad49cfebcb36dd1a11cd581b484bff0fb203af.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.31076265146115467,
+      "sy": 0.31176833025261863,
+      "tx": 92.91803278688525,
+      "ty": 96.33641404805915,
+      "zone_l": -299.0,
+      "zone_t": -309.0,
+      "zone_r": 1104.0,
+      "zone_b": 1314.0
+    },
+    {
+      "node_id": "feerrott",
+      "style_id": "feerrott_1",
+      "origin_x": 1020.0,
+      "origin_y": 0.0,
+      "width": 1430.0,
+      "height": 1624.0,
+      "available_rect": "912.0,-309.0,2151.0,1315.0",
+      "priority": null,
+      "png_path": "graphics/a20e7eb1c2ecc4c13e084bbc865c8f8cf39560f4469f25643df1825c05730c70.png",
+      "crop_l": 0.0,
+      "crop_t": 0.0,
+      "crop_r": 436.0,
+      "crop_b": 506.0,
+      "sx": -0.3048951048951049,
+      "sy": 0.31157635467980294,
+      "tx": -219.82937062937063,
+      "ty": 96.2770935960591,
+      "zone_l": 721.0,
+      "zone_t": -309.0,
+      "zone_r": 2151.0,
+      "zone_b": 1315.0
+    }
+  ]
+}

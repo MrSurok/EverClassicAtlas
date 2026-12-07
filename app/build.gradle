@@ -1,0 +1,58 @@
+plugins { id 'com.android.application' }
+
+def signingEnv = ['ATLAS_KEYSTORE', 'ATLAS_KEYSTORE_PASSWORD', 'ATLAS_KEY_ALIAS', 'ATLAS_KEY_PASSWORD'].collectEntries { name -> [(name): System.getenv(name)] }
+def signingReady = signingEnv.values().every { value -> value != null && !value.isEmpty() }
+def trustFile = file('src/main/assets/update_trust/manifest_p256.spki')
+
+tasks.register('verifyReleaseTrust') {
+    doLast {
+        if (!signingReady) throw new GradleException('Release signing credentials are required')
+        def keystore = new File(signingEnv.ATLAS_KEYSTORE).canonicalFile
+        if (!keystore.isFile() || keystore.toPath().startsWith(rootProject.projectDir.canonicalFile.toPath())) throw new GradleException('Release keystore must be outside the project')
+        if (!trustFile.isFile() || trustFile.length() != 91 || java.nio.file.Files.isSymbolicLink(trustFile.toPath()) || java.nio.file.Files.isSymbolicLink(trustFile.parentFile.toPath())) throw new GradleException('A pinned P-256 manifest public key is required')
+        if (trustFile.parentFile.list().toList() != [trustFile.name]) throw new GradleException('Unexpected manifest trust assets')
+        def key = java.security.KeyFactory.getInstance('EC').generatePublic(new java.security.spec.X509EncodedKeySpec(trustFile.bytes))
+        def params = java.security.AlgorithmParameters.getInstance('EC')
+        params.init(new java.security.spec.ECGenParameterSpec('secp256r1'))
+        def expected = params.getParameterSpec(java.security.spec.ECParameterSpec.class)
+        if (!(key instanceof java.security.interfaces.ECPublicKey) || key.params.curve != expected.curve || key.params.generator != expected.generator || key.params.order != expected.order || key.params.cofactor != expected.cofactor || !java.util.Arrays.equals(key.encoded, trustFile.bytes)) throw new GradleException('Invalid manifest public key')
+    }
+}
+
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach { dependsOn tasks.named('verifyReleaseTrust') }
+dependencies {
+    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:2.0.3"
+}
+android {
+    namespace 'ru.everclassic.atlas'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.everclassic.atlas'
+        minSdk 23
+        targetSdk 34
+        versionCode 22
+        versionName '0.9.3'
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    signingConfigs {
+        release {
+            if (signingReady) {
+                storeFile new File(signingEnv.ATLAS_KEYSTORE).canonicalFile
+                storePassword signingEnv.ATLAS_KEYSTORE_PASSWORD
+                keyAlias signingEnv.ATLAS_KEY_ALIAS
+                keyPassword signingEnv.ATLAS_KEY_PASSWORD
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (signingReady) signingConfig signingConfigs.release
+        }
+    }
+}
