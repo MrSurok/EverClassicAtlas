@@ -1,6 +1,0 @@
-# Norrath Stage14.1 — initial integration
-2026-12-04. Base: f46db8d8346d840458bba97731afa132b589884c (test07, POI 0.1.5). Separate branch build/norrath-stage14.
-Sources: Stage13.11/13.12 handoff and Stage12.4 specification. 50 Python tests rerun PASS; 14 candidate asset hashes match. All 34 exact node/map pairs exist in the SHA-256 verified test07 SQLite. 29 original map paths exist in the Git tree; 5 use the existing HD review directories instead. This is static evidence, not Android mapAvailable verification. Do not enable any link yet.
-Implemented: isolated Java registry/state controller, strict thresholds, disabled default flag, polygon holes and multi-region hit testing, gesture guard, explicit async completion token, separate hierarchy and travel history, failure cancellation, regression workflow.
-Not yet implemented: runtime JSON parser and full topology validation, asset/geometry verification at runtime, state serialization, viewport adapter, two-layer renderer/animation, WORLD_SCREEN wiring, actual Android resource probes, Android 6/14 acceptance. No art, technical maps, masks or Python models added to APK. Existing game renderer, POI, database and navigation unchanged.
-Pilot: norrath_world -> qeynos_region -> game:antonica:antonica_0. Remains disabled. Zek missing art; Neriak special; five Kunark areas incomplete. No fallback substitution.
