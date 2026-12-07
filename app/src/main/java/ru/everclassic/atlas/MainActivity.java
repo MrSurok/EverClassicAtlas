@@ -124,7 +124,7 @@ public final class MainActivity extends Activity {
         content.addView(text("Личный кабинет",19,GOLD,true));
         toggle(content,"При открытии задач показывать выполненные","default_done",false);
         content.addView(text("Обновления",19,GOLD,true));
-        content.addView(text("Источник: GitHub Releases · MrSurok/EverClassic-Atlas",14,MUTED,false));
+        content.addView(text("Источник: GitHub Releases · MrSurok/EverClassicAtlas",14,MUTED,false));
         choice(content,"Проверка обновлений",UpdatePreferences.CHECK_KEY,new String[]{"Вручную","При запуске","Ежедневно","Еженедельно"},new int[]{UpdatePreferences.CHECK_MANUAL,UpdatePreferences.CHECK_START,UpdatePreferences.CHECK_DAILY,UpdatePreferences.CHECK_WEEKLY},UpdatePreferences.DEFAULT_CHECK);
         choice(content,"Загрузка обновлений",UpdatePreferences.DOWNLOAD_KEY,new String[]{"Вручную","Автоматически по Wi-Fi","Автоматически через любую сеть"},new int[]{UpdatePreferences.DOWNLOAD_MANUAL,UpdatePreferences.DOWNLOAD_WIFI,UpdatePreferences.DOWNLOAD_ANY},UpdatePreferences.DEFAULT_DOWNLOAD);
         toggle(content,"Уведомления об обновлениях",UpdatePreferences.NOTIFY_KEY,UpdatePreferences.DEFAULT_NOTIFY);
@@ -216,6 +216,7 @@ public final class MainActivity extends Activity {
                     try{AndroidUpdateStatus.publish(getApplicationContext(),result);}catch(Exception e){android.util.Log.w("Atlas","Update status unavailable",e);}
                 }
             }
+            catch(ReleaseNetwork.NoStableRelease e){status="Стабильный релиз пока не опубликован. Бета-версии доступны в GitHub Releases.";}
             catch(Exception e){android.util.Log.w("Atlas","Update check failed",e);status="Не удалось проверить обновления. Возможные причины: сеть, недоступный репозиторий, подпись или состояние локальных данных.";}
             finally{UpdateCheckGate.release();}
             java.util.Set<String> assets=java.util.Collections.emptySet();
@@ -404,7 +405,7 @@ public final class MainActivity extends Activity {
     }
     private void renderUpdates(LinearLayout content){
         catalogRow(content,"История обновлений",this::showUpdateJournal);
-        updateText(content,"Источник: GitHub Releases\nMrSurok/EverClassic-Atlas · стабильные релизы",MUTED);
+        updateText(content,"Источник: GitHub Releases\nMrSurok/EverClassicAtlas · стабильные релизы",MUTED);
         long last=prefs.getLong("updates_last_success",0);
         updateText(content,"Последняя успешная проверка: "+(last==0?"нет данных":java.text.DateFormat.getDateTimeInstance().format(new java.util.Date(last))),MUTED);
         if(!updateBusy&&updateModel!=null&&updateRevision!=ContentMutations.revision()){updateModel=null;updateSnapshot=null;updateRequested.clear();updateStatus="Локальные данные изменились. Повторите проверку.";}

@@ -8,7 +8,7 @@ on:
       - 'app/**'
       - 'tools/**'
 env:
-  BUILD_LABEL: 0.9.3-beta1-check
+  BUILD_LABEL: 0.9.4-beta-check
 permissions:
   contents: read
 jobs:
@@ -24,8 +24,8 @@ jobs:
           test -f app/src/main/AndroidManifest.xml
           test -s app/src/main/assets/content/atlas_content.sqlite
           echo '73c2db77df132383b624b04c188d277a28ae7784b97cc2f3bcd0ab6ea0be27dd  app/src/main/res/mipmap-xxhdpi/ic_launcher.webp' | sha256sum -c -
-          grep -Eq "versionCode[[:space:]]+22" app/build.gradle
-          grep -Eq "versionName[[:space:]]+'0\.9\.3'" app/build.gradle
+          grep -Eq "versionCode[[:space:]]+23" app/build.gradle
+          grep -Eq "versionName[[:space:]]+'0\.9\.4'" app/build.gradle
           grep -Eq "minSdk[[:space:]]+23" app/build.gradle
           git rev-parse HEAD
       - name: Audit bundled catalog and content
@@ -165,7 +165,7 @@ jobs:
           test -n "$icon"
           unzip -p "$APK" "$icon" > apk-launcher.webp
           cmp app/src/main/res/mipmap-xxhdpi/ic_launcher.webp apk-launcher.webp
-          grep -F "package: name='ru.everclassic.atlas' versionCode='22' versionName='0.9.3'" apk-info.txt
+          grep -F "package: name='ru.everclassic.atlas' versionCode='23' versionName='0.9.4'" apk-info.txt
           unzip -p "$APK" assets/build_identity.properties > apk-build-identity.txt
           grep -Fx "build=$BUILD_LABEL" apk-build-identity.txt
           grep -Fx "commit=$(git rev-parse HEAD)" apk-build-identity.txt
@@ -173,7 +173,7 @@ jobs:
           sha256sum EverClassic_Atlas_${{ env.BUILD_LABEL }}.apk > apk-sha256.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: EverClassic-Atlas-${{ env.BUILD_LABEL }}
+          name: EverClassicAtlas-${{ env.BUILD_LABEL }}
           path: |
             EverClassic_Atlas_${{ env.BUILD_LABEL }}.apk
             apk-info.txt

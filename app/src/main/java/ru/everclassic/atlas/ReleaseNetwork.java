@@ -9,9 +9,12 @@ import javax.net.ssl.HttpsURLConnection;
 
 
 final class ReleaseNetwork {
- static final String BASE="https://github.com/MrSurok/EverClassic-Atlas/releases/download/";
- static final String LATEST="https://api.github.com/repos/MrSurok/EverClassic-Atlas/releases/latest";
+ static final String BASE="https://github.com/MrSurok/EverClassicAtlas/releases/download/";
+ static final String LATEST="https://api.github.com/repos/MrSurok/EverClassicAtlas/releases/latest";
  static final Set<String> HOSTS=Collections.unmodifiableSet(new HashSet<>(Arrays.asList("api.github.com","github.com","release-assets.githubusercontent.com","objects.githubusercontent.com")));
+ static final class NoStableRelease extends IOException {
+  NoStableRelease(){super("No stable release published");}
+ }
  interface Cancel {boolean cancelled();}
  interface Progress {void update(long received,long total);}
  interface Transport {InputStream open(String url,Cancel cancel)throws IOException;}
@@ -27,8 +30,9 @@ final class ReleaseNetwork {
  static InputStream https(String url,Cancel cancel)throws IOException {return https(url,cancel,URL::openConnection);}
  static InputStream https(String url,Cancel cancel,Connection connection)throws IOException {
   for(int hops=0;hops<=5;hops++){check(cancel);URI uri=trusted(url);URLConnection opened=connection.open(uri.toURL());if(!(opened instanceof HttpsURLConnection))throw new IOException("HTTPS required");HttpsURLConnection c=(HttpsURLConnection)opened;boolean handed=false;
-   try{c.setInstanceFollowRedirects(false);c.setConnectTimeout(30000);c.setReadTimeout(30000);c.setUseCaches(false);c.setRequestProperty("User-Agent","EverClassic-Atlas-Updater/0.9.3");c.setRequestProperty("Accept-Encoding","identity");int status=c.getResponseCode();check(cancel);
+   try{c.setInstanceFollowRedirects(false);c.setConnectTimeout(30000);c.setReadTimeout(30000);c.setUseCaches(false);c.setRequestProperty("User-Agent","EverClassicAtlas-Updater/" + BuildConfig.VERSION_NAME);c.setRequestProperty("Accept-Encoding","identity");int status=c.getResponseCode();check(cancel);
     if(redirectCode(status)){url=redirect(url,c.getHeaderField("Location"));continue;}
+    if(status==404&&LATEST.equals(url))throw new NoStableRelease();
     if(status!=200)throw new IOException("HTTP "+status);String encoding=c.getContentEncoding();if(encoding!=null&&!"identity".equalsIgnoreCase(encoding))throw new IOException("Unexpected content encoding");InputStream in=c.getInputStream();handed=true;return new FilterInputStream(in){public void close()throws IOException{try{super.close();}finally{c.disconnect();}}};
    }finally{if(!handed)c.disconnect();}}
   throw new IOException("Too many redirects");
